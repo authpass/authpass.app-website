@@ -62,6 +62,7 @@ mainMenu:
     url: https://forum.authpass.app/
 
 headInject: |
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik&amp;display=swap">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXFKFQSWDG"></script>
   <script>

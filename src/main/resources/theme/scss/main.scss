@@ -1,32 +1,46 @@
-@import url('https://fonts.googleapis.com/css2?family=Rubik&display=swap');
+@use 'sass:color';
+@use 'vendor/fa/variables' with ($fa-font-path: "../../vendor/fa/webfonts");
+@use 'vendor/fa/fontawesome';
+@use 'vendor/fa/brands';
+@use 'vendor/fa/solid';
 
 $primary: #626BC6;
-$secondary: #97c965;
+@use 'node_modules/bulma/sass/utilities' with (
+  $primary: $primary,
+  $family-sans-serif: ('Rubik', BlinkMacSystemFont, -apple-system, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif)
+);
+@use 'node_modules/bulma/sass/themes/light';
+@use 'node_modules/bulma/sass/themes/setup';
+@use 'node_modules/bulma/sass/base' with ($body-size: 18px);
+@use 'node_modules/bulma/sass/elements';
+@use 'node_modules/bulma/sass/form';
+@use 'node_modules/bulma/sass/components';
+@use 'node_modules/bulma/sass/grid';
+@use 'node_modules/bulma/sass/layout' with ($hero-body-padding-medium: 6rem 1.5rem);
+@use 'node_modules/bulma/sass/helpers';
+@use 'admonition';
+@use 'gh-fork-ribbon';
 
-$primary-light: #FBF3E5;
+:root {
+  @include light.light-theme;
+  @include setup.setup-theme;
+  // Bulma defines this on .navbar, but the fixed-header offset uses it on body.
+  --bulma-navbar-padding-vertical: #{components.$navbar-padding-vertical};
+}
 
-$body-size: 18px;
-$hero-body-padding-medium: 6rem 1.5rem;
+.has-background-primary-light {
+  background-color: #FBF3E5 !important;
+}
 
-$family-sans-serif: 'Rubik', BlinkMacSystemFont, -apple-system, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Helvetica", "Arial", sans-serif !default;
+.navbar-burger:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
 
-
-$fa-font-path: "../../vendor/fa/webfonts";
-@import 'vendor/fa/fontawesome';
-@import 'vendor/fa/brands';
-@import 'vendor/fa/solid';
-
-@import 'node_modules/bulma/sass/utilities/initial-variables';
-
-$custom-colors: ("primary-light": ($primary-light, $grey-dark));
-
-@import 'node_modules/bulma/bulma';
-@import 'node_modules/bulma-extensions/bulma-pricingtable/src/sass/index';
-@import 'node_modules/bulma-extensions/bulma-divider/src/sass/index';
-//@import 'node_modules/aos/src/sass/aos';
-@import 'admonition';
-
-@import 'gh-fork-ribbon';
+.main-navbar .navbar-item.is-active {
+  color: #fff;
+  background-color: color.adjust($primary, $lightness: -10%, $space: hsl);
+}
 
 .columns-reversed {
   flex-direction: row-reverse;
@@ -80,8 +94,6 @@ $custom-colors: ("primary-light": ($primary-light, $grey-dark));
     background-position: center;
     background-size:cover;
     overflow: hidden;
-    //background: #000;
-    //background: darken($primary, 30%);
 
     position: absolute;
     top: 0;
@@ -96,7 +108,7 @@ $custom-colors: ("primary-light": ($primary-light, $grey-dark));
     &::before {
       content: ' ';
       opacity: 0.5;
-      background: darken($primary, 30%);
+      background: color.adjust($primary, $lightness: -30%, $space: hsl);
       position: absolute;
       top: 0;
       right: 0;

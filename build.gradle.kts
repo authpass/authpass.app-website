@@ -41,8 +41,8 @@ repositories {
     mavenCentral()
 }
 
-val dc2fVersion = "0.3.1"
-val dc2fCommonVersion = "0.3.0"
+val dc2fVersion = "0.3.2"
+val dc2fCommonVersion = "0.3.2"
 
 dependencies {
     //kapt("com.github.therapi:therapi-runtime-javadoc-scribe:0.9.0")
@@ -57,10 +57,12 @@ dependencies {
 
     implementation("io.github.microutils:kotlin-logging:1.4.9")
 
-    // utils
-    implementation("org.apache.commons:commons-text:1.6")
-    implementation("org.apache.commons:commons-lang3:3.8.1")
-    implementation("commons-io:commons-io:2.6")
+    implementation("org.apache.commons:commons-text:1.15.0")
+    constraints {
+        // Keep the older transitive Commons libraries off the site's classpath.
+        implementation("org.apache.commons:commons-lang3:3.22.0")
+        implementation("commons-io:commons-io:2.22.0")
+    }
 
 
     // Use the Kotlin test library.

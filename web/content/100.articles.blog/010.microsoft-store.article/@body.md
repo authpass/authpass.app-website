@@ -26,7 +26,7 @@ from the Microsoft Store!
         <div id="msProductBadge" class="mspb-fallback">
           <div class="mspb-primary-image">
            <a href="https://www.microsoft.com/store/apps/9p5n6znpsfbn?ocid=periscope" target="_blank">
-              <img src="https://store-images.s-microsoft.com/image/apps.43378.14570429597835811.ea54fc90-e181-4d15-98e6-48e68b4b4806.7fe142cf-5132-4a38-b58b-2faa6fb84f15?w=200&h=300&format=jpg">
+              <img alt="Get AuthPass from the Microsoft Store" src="https://store-images.s-microsoft.com/image/apps.43378.14570429597835811.ea54fc90-e181-4d15-98e6-48e68b4b4806.7fe142cf-5132-4a38-b58b-2faa6fb84f15?w=200&h=300&format=jpg">
             </a>
           </div>
           <div class="mspb-details">

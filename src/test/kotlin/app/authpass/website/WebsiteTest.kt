@@ -48,6 +48,11 @@ class WebsiteTest {
             val page = Jsoup.parse(localFile(URI(url).path), "UTF-8", url)
             assertTrue(page.title().isNotBlank(), url)
             assertEquals(url, page.select("link[rel=canonical]").single().attr("href"))
+            assertTrue(page.select("img:not([alt])").isEmpty(), "Image without alt on $url")
+            val toggle = page.select("nav button.navbar-burger[type=button]").single()
+            assertEquals("false", toggle.attr("aria-expanded"), url)
+            assertTrue(toggle.attr("aria-label").isNotBlank(), url)
+            assertEquals(page.select("nav .navbar-menu").single().id(), toggle.attr("aria-controls"), url)
 
             checkLinks(page)
             checkIntegrity(page, "link[rel=stylesheet][href^=/styles/]", "href")

@@ -8,8 +8,7 @@
   },
   "author": "",
   "dependencies": {
-    "bulma": "^0.9.4",
-    "bulma-extensions": "^6.2.7"
+    "bulma": "^1.0.4"
   },
   "devDependencies": {
     "ts-loader": "^9.6.2",

@@ -1,36 +1,24 @@
 function init() {
-    console.log('init.');
+    document.querySelectorAll<HTMLButtonElement>('button.navbar-burger').forEach(button => {
+        const menu = document.getElementById(button.getAttribute('aria-controls') || '');
+        if (!menu) return;
 
-    // Get all "navbar-burger" elements
-    const navbarBurgers = document.querySelectorAll('.navbar-burger');
+        const setExpanded = (expanded: boolean) => {
+            button.setAttribute('aria-expanded', String(expanded));
+            button.classList.toggle('is-active', expanded);
+            menu.classList.toggle('is-active', expanded);
+        };
 
-    // Check if there are any navbar burgers
-    if (navbarBurgers.length > 0) {
-
-        // Add a click event on each of them
-        navbarBurgers.forEach(el => {
-            if (!(el instanceof HTMLElement)) {
-                console.log('Unknown element', el);
-                return;
-            }
-            el.addEventListener('click', () => {
-
-                // Get the target from the "data-target" attribute
-                const target = el.dataset.target;
-                if (!target) {
-                    console.log('Error: undefined target for element', el);
-                    return;
-                }
-                const $target = document.getElementById(target);
-
-                // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
-                el.classList.toggle('is-active');
-                $target?.classList.toggle('is-active');
-
-            });
+        button.addEventListener('click', () => {
+            setExpanded(button.getAttribute('aria-expanded') !== 'true');
         });
-    }
-
+        button.closest('nav')?.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+                setExpanded(false);
+                button.focus();
+            }
+        });
+    });
 }
 
 if (document.readyState !== 'loading') {
