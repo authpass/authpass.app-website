@@ -3,6 +3,9 @@ embed:
     linuxRelease: /docs/install/linux-installation/
     windowsRelease: /docs/install/windows-installation/
   figures:
+    appStore:
+      image: download-app-store.svg
+      alt: Download on the App Store
     macAppStore:
       image: download-mac-app-store.svg
-      inlineImage: true
+      alt: Download on the Mac App Store

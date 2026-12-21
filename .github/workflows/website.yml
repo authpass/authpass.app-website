@@ -1,0 +1,27 @@
+name: Website
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Build and verify the production site
+        run: DRY_RUN=1 _tools/build_and_deploy.sh
+      - name: Check the committed webpack bundle
+        run: git diff --exit-code -- src/main/resources/theme/script/main.js

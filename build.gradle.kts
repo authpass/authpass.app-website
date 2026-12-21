@@ -37,27 +37,12 @@ kotlin {
     jvmToolchain(17)
 }
 
-allprojects {
-    repositories {
-        // jcenter() dropped: shut down in 2021 and removed in Gradle 9.
-        mavenCentral()
-        maven("https://jitpack.io")
-        maven("https://oss.sonatype.org/content/groups/public/")
-    }
-}
-//
-//sourceSets {
-//    main {
-//        resources {
-//            srcDir("web/content")
-//        }
-//    }
-//}
-
 repositories {
-    // jcenter() dropped: shut down in 2021 and removed in Gradle 9.
     mavenCentral()
 }
+
+val dc2fVersion = "0.3.1"
+val dc2fCommonVersion = "0.3.0"
 
 dependencies {
     //kapt("com.github.therapi:therapi-runtime-javadoc-scribe:0.9.0")
@@ -67,10 +52,8 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.3.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-jdk8:1.3.1")
-//    implementation(project("dc2f"))
-    //implementation("com.dc2f:dc2f:0.0.1-SNAPSHOT")
-    //implementation("com.dc2f:dc2f:master-SNAPSHOT")
-    implementation("com.dc2f:dc2f:0.1.3-SNAPSHOT")
+    implementation("com.dc2f:dc2f:$dc2fVersion")
+    implementation("com.dc2f:dc2f-common:$dc2fCommonVersion")
 
     implementation("io.github.microutils:kotlin-logging:1.4.9")
 
@@ -80,15 +63,12 @@ dependencies {
     implementation("commons-io:commons-io:2.6")
 
 
-    implementation("com.dc2f:dc2f-common:+")
-
-
-
     // Use the Kotlin test library.
     testImplementation("org.jetbrains.kotlin:kotlin-test")
 
     // Use the Kotlin JUnit integration.
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit")
+    testImplementation("org.jsoup:jsoup:1.21.2")
 }
 
 // The RatpackContinuousRun block that lived here went with the plugin. It only
@@ -116,3 +96,16 @@ application {
     )
 }
 
+// Test the exact production output that the deployment script will sync.
+val renderSite by tasks.registering(JavaExec::class) {
+    classpath = sourceSets.main.get().runtimeClasspath
+    mainClass.set(application.mainClass)
+    jvmArgs(application.applicationDefaultJvmArgs)
+    environment("DC2F_ENV", "production")
+    args("build")
+}
+
+tasks.test {
+    dependsOn(renderSite)
+    inputs.dir("public")
+}

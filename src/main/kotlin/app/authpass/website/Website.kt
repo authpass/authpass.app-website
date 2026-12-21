@@ -9,6 +9,7 @@ import com.dc2f.common.contentdef.PageSeo
 import com.dc2f.common.theme.BaseTheme
 import com.dc2f.render.*
 import com.dc2f.util.Dc2fConfig
+import com.fasterxml.jackson.annotation.JsonIgnore
 import kotlinx.html.*
 import org.apache.commons.text.StringEscapeUtils
 import org.w3c.dom.Document
@@ -124,6 +125,9 @@ private fun renderSurveySparrow(renderContext: RenderContext<*>): String {
 @Suppress("unused")
 abstract class AuthPassWebsite : BaseWebsite {
     abstract val storeUrls: StoreUrls
+
+    // Template helper, not a field in the editable YAML schema.
+    @get:JsonIgnore
     open val surveySparrow = SurveySparrow()
 
     override fun createLinkedData(context: RenderContext<*>): Map<String, Any?>? =

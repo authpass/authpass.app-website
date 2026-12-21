@@ -2,39 +2,22 @@
 
 # requires jq: https://stedolan.github.io/jq/
 
-set -xeu
+# Sourcing the credentials also expands secret values in a shell trace.
+set +x
+set -eu
 
 dir="${0%/*}"
-cd $dir/..
+cd "$dir/.."
 
 source _tools/secrets/_purgecache_secrets.sh
 
-data=$(cat public/allsites.json | jq '{files: [.pages[].url, "https://authpass.app/sitemap.xml"]}')
+# Read the header from stdin to keep the token out of the process list.
+result=$(curl -fsS "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
+    -H @- -H "Content-Type: application/json" \
+    --data '{"purge_everything":true}' <<< "Authorization: Bearer $CF_API_TOKEN")
 
-
-# we don't want secrets to be echo'd
-set +x
-
-result=$(
-curl -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
-     -H "Authorization: Bearer $CF_API_TOKEN" \
-     -H "Content-Type: application/json" \
-     --data '{"purge_everything":true}'
-)
-#
-#
-#result=$(
-#curl -X POST "https://api.cloudflare.com/client/v4/zones/$CF_ZONE_ID/purge_cache" \
-#     -H "Authorization: Bearer $CF_API_TOKEN" \
-#     -H "Content-Type: application/json" \
-#     --data "$data"
-#)
-
-set -x
-
-if test "$(echo "$result" | jq '.success')" != "true" ; then
+if ! jq -e '.success == true' <<< "$result" > /dev/null ; then
   echo "Unsuccessful purge cache request."
-  echo "Response: $result"
   exit 1
 fi
 

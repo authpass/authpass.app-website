@@ -2,20 +2,54 @@
 
 As deployed at https://authpass.app/ based on [DC2F](https://github.com/dc2f/dc2f.kt).
 
-## Managing content/data types/templates
+## Local development
 
-* Start server:
-  > ./dc2f.sh -t serve
-* Content: `web/content`
-* Data Types: `src/main/kotlin/app/authpass/website`
-* Templates: Right now does not contain customized templates.
-  Based on [dc2f-common](https://github.com/dc2f/dc2f-common)
+Install JDK 17, Node.js 20.9 or newer, and npm. From the repository root, run
 
-## Build production website
-
+```bash
+npm ci
+npm run build
+./dc2f.sh serve
 ```
-DC2F_ENV=production ./dc2f.sh build
+
+The server watches `web/content` for changes. Restart it after editing the
+Kotlin types or theme in `src/main/kotlin/app/authpass/website`. Run
+`npm run build` after changing `web/src` to refresh the bundled JavaScript.
+
+## Choosing the dc2f version
+
+The default build resolves dc2f from Maven Central. The core library and
+[dc2f-common](https://github.com/dc2f/dc2f-common) are pinned separately in
+`build.gradle.kts` so they can receive independent patches. The common library
+brings in the matching `dc2f-edit-api`. To check the resolved versions, run
+
+```bash
+./gradlew dependencyInsight --configuration runtimeClasspath --dependency com.dc2f
 ```
+
+To develop against local sources, check out `../dc2f.kt`, `../dc2f-common`
+and `../dc2f-edit-api` alongside this repository and opt in for that command.
+
+```bash
+GRADLE_ARGS=-PuseLocalDc2f=true ./dc2f.sh serve
+GRADLE_ARGS=-PuseLocalDc2f=true npm test
+```
+
+## Build and verify the production site
+
+```bash
+npm ci
+npm test
+```
+
+`npm test` rebuilds the JavaScript, generates `public/` in production mode
+and runs the Gradle tests against that output. The tests check the editable
+schema, sitemap, internal links, canonical URLs, asset integrity and Apple
+download badges. Commit the rebuilt `src/main/resources/theme/script/main.js`
+when it changes. CI checks it against the webpack output.
+
+Run `DRY_RUN=1 _tools/build_and_deploy.sh` to exercise the same build and
+checks as deployment without syncing files or purging the cache.
 
 ## Deploying to https://authpass.app/
 

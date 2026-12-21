@@ -1,14 +1,9 @@
 rootProject.name = "authpass.app-site"
 
-//include("dc2f")
-//project(":dc2f").projectDir = file("deps/dc2f.kt")
-
-includeBuild("../dc2f.kt")
-includeBuild("../dc2f-common")
-includeBuild("../dc2f-edit-api") {
-
-//    dependencySubstitution {
-//        substitute(module("com.dc2f:dc2f")).with(project(":authpass.app-site:dc2f"))
-//    }
+// Use the published release unless explicitly developing dc2f alongside the site.
+if (providers.gradleProperty("useLocalDc2f").orNull == "true") {
+    includeBuild("../dc2f.kt")
+    includeBuild("../dc2f-common")
+    includeBuild("../dc2f-edit-api")
 }
 

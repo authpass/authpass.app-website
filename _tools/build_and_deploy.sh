@@ -7,9 +7,10 @@ export DRY_RUN=${DRY_RUN:-}
 dir="${0%/*}"
 basedir="$dir/.."
 
-cd $basedir
+cd "$basedir"
 
-DC2F_ENV=production ./dc2f.sh build
+npm ci
+npm test
 
 if test -z "${DRY_RUN}" ; then
 	./_tools/_deploy_web_sphene_net.sh

@@ -1,0 +1,102 @@
+package app.authpass.website
+
+import com.dc2f.common.contentdef.ResizeConfig
+import com.dc2f.loader.ContentDefPropertyReflectionPrimitive
+import com.dc2f.loader.ContentDefReflection
+import com.dc2f.loader.PrimitiveType
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
+import org.jsoup.parser.Parser
+import java.io.File
+import java.net.URI
+import java.security.MessageDigest
+import java.util.Base64
+import kotlin.test.*
+
+class WebsiteTest {
+    private val output = File("public")
+    private val origin = "https://authpass.app"
+
+    @Test
+    fun editableSchema() {
+        val website = ContentDefReflection(AuthPassWebsite::class).property
+        assertTrue("storeUrls" in website)
+        assertFalse("surveySparrow" in website)
+        val resize = ContentDefReflection(ResizeConfig::class).property
+        for (name in listOf("width", "height")) {
+            val field = assertIs<ContentDefPropertyReflectionPrimitive>(resize[name])
+            assertEquals(PrimitiveType.Integer, field.type)
+        }
+    }
+
+    private fun localFile(path: String): File {
+        val file = output.resolve(path.removePrefix("/")).normalize()
+        require(file.startsWith(output)) { "Path outside public directory: $path" }
+        return if (file.isDirectory) file.resolve("index.html") else file
+    }
+
+    @Test
+    fun productionPagesAndAssets() {
+        val sitemap = Jsoup.parse(output.resolve("sitemap.xml").readText(), origin, Parser.xmlParser())
+        val urls = sitemap.select("url > loc").eachText()
+        assertTrue(urls.containsAll(listOf("$origin/", "$origin/docs/", "$origin/articles/")))
+        assertEquals(urls.distinct(), urls)
+        assertTrue(output.resolve("robots.txt").readText().contains("Sitemap: $origin/sitemap.xml"))
+
+        for (url in urls + "$origin/404.html") {
+            assertTrue(url.startsWith("$origin/"), url)
+            val page = Jsoup.parse(localFile(URI(url).path), "UTF-8", url)
+            assertTrue(page.title().isNotBlank(), url)
+            assertEquals(url, page.select("link[rel=canonical]").single().attr("href"))
+
+            checkLinks(page)
+            checkIntegrity(page, "link[rel=stylesheet][href^=/styles/]", "href")
+            checkIntegrity(page, "script[src^=/script/]", "src")
+            checkStoreBadges(page)
+        }
+    }
+
+    private fun checkLinks(page: Document) {
+        val base = URI(page.baseUri())
+        val links = page.select("[href]").eachAttr("href") + page.select("[src]").eachAttr("src")
+        val sources = page.select("[srcset]").eachAttr("srcset").flatMap { set ->
+            set.split(",").map { it.trim().substringBefore(" ") }
+        }
+        for (link in links + sources) {
+            val target = base.resolve(link)
+            if (target.host == base.host) {
+                assertTrue(localFile(target.path).isFile, "Broken link on $base to $link")
+            }
+        }
+    }
+
+    private fun checkIntegrity(page: Document, selector: String, attr: String) {
+        val assets = page.select(selector)
+        assertTrue(assets.isNotEmpty(), "Missing $selector on ${page.baseUri()}")
+        for (asset in assets) {
+            val bytes = localFile(asset.attr(attr)).readBytes()
+            assertTrue(bytes.isNotEmpty(), asset.attr(attr))
+            val hash = MessageDigest.getInstance("SHA-256").digest(bytes)
+            assertEquals("sha256-" + Base64.getEncoder().encodeToString(hash), asset.attr("integrity"), asset.attr(attr))
+        }
+    }
+
+    private fun checkStoreBadges(page: Document) {
+        val url = page.baseUri()
+        val badges = page.select(".store-badges")
+        if (url == "$origin/") assertTrue(badges.isNotEmpty())
+        for (group in badges) {
+            for ((platform, id) in mapOf("ios" to "1479297675", "macos" to "1478552452")) {
+                val link = group.select("a.$platform").single()
+                val store = URI(link.attr("href"))
+                assertEquals("apps.apple.com", store.host)
+                assertTrue(store.path.endsWith("/id$id"), url)
+                val image = link.select("img").single()
+                assertTrue(image.attr("alt").isNotBlank(), url)
+                val source = image.attr("src")
+                assertTrue(source.startsWith("/partials/store-badges/"), url)
+                assertTrue(localFile(source).readText().contains("<svg"), url)
+            }
+        }
+    }
+}

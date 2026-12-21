@@ -1,7 +1,7 @@
 <div class="store-badges">
+<a class="ios" href="{{ renderContext.rootNode.storeUrls.ios }}"><img alt="{{ node.embed.figures.appStore.alt }}" src="{{ render(node.embed.figures.appStore.image.hrefRenderable) }}"></a>
 <a class="android" href='{{ renderContext.rootNode.storeUrls.android }}'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
-<a href="{{ renderContext.rootNode.storeUrls.ios }}" style="display:inline-block;overflow:hidden;background:url(https://linkmaker.itunes.apple.com/en-us/badge-lrg.svg?releaseDate=2018-12-18&kind=iossoftware&bubble=ios_apps) no-repeat;width:135px;height:40px;"></a>
-<a class="macos" href="{{ renderContext.rootNode.storeUrls.macos }}" target="_blank">{{render(node.embed.figures.macAppStore)}}</a>
+<a class="macos" href="{{ renderContext.rootNode.storeUrls.macos }}" target="_blank"><img alt="{{ node.embed.figures.macAppStore.alt }}" src="{{ render(node.embed.figures.macAppStore.image.hrefRenderable) }}"></a>
 <a href='//www.microsoft.com/store/apps/9P5N6ZNPSFBN?cid=storebadge&ocid=badge'><img src='https://developer.microsoft.com/store/badges/images/English_get-it-from-MS.png' alt='English badge' style='width: 109px; height: 40px;'/></a>
 <br />
     <a href="{{render(renderContext.node.embed.references.linuxRelease.hrefRenderable)}}"><img alt="Linux Desktop" src="https://img.shields.io/badge/Linux-snap_%26_tar.gz_%26_flatpak_%26_deb-e95420" /></a>
