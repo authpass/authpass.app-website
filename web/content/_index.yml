@@ -29,6 +29,8 @@ footerMenu:
         ref: '/'
       - name: 'Blog & News'
         ref: '/articles'
+      - name: 'Release history'
+        ref: '/docs/release-history'
       - name: 'Documentation & Help'
         ref: '/docs'
       - name: 'Stay connected: Newsletter'

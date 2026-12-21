@@ -10,6 +10,8 @@ Getting started managing your passwords with AuthPass.
 ## Documentation
 
 * [About & Getting in touch](../about-authpass)
+* [Release history](../release-history)
+* [Import codes from Google Authenticator](/articles/google-authenticator)
 * [Getting Started](../getting-started)\
   Installation on your device, difference between each version.
   * 🗃 **Downloads**

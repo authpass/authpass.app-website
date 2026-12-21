@@ -6,11 +6,14 @@ Works similar to Google Authenticator, but your secret is stored in your
 
 <!--more-->
 
+Already using Google Authenticator? Follow our guide to
+[import an existing account into AuthPass](/articles/google-authenticator).
+
 ## Time-based One Time Tokens
 
 Just like with Google Authenticator, when presented with a QR Code for your
 2fa (2nd Factor Authentication) secret, simply scan it with the app by
-selecting `Add Field` -> `One Time Token`.
+selecting **Add Field → One Time Password (Time Based)**.
 
 {{render content=node.embed.figures.totpGif /}}
 

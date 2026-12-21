@@ -36,6 +36,26 @@ class WebsiteTest {
     }
 
     @Test
+    fun publishedNewsAndHistory() {
+        val blog = Jsoup.parse(localFile("/articles/"), "UTF-8")
+        val stories = blog.select("a:has(h3.title)").eachAttr("href")
+        assertTrue("/articles/authpass-1-9-13/" in stories)
+        assertTrue("/articles/google-authenticator/" in stories)
+
+        val history = Jsoup.parse(localFile("/docs/release-history/"), "UTF-8")
+        val versions = history.select(".content h2").eachText()
+        assertEquals(versions.distinct(), versions)
+        assertTrue("AuthPass 1.9.13" in versions)
+        val android = history.getElementById("authpass-1913")!!
+        val release = android.nextElementSibling()!!
+        assertTrue(release.text().contains("2026-12-20"))
+        assertEquals("play.google.com", URI(release.selectFirst("a")!!.attr("href")).host)
+        val notes = release.nextElementSibling()!!.text()
+        assertTrue("Quick Unlock" in notes)
+        assertFalse("Safari" in notes)
+    }
+
+    @Test
     fun productionPagesAndAssets() {
         val sitemap = Jsoup.parse(output.resolve("sitemap.xml").readText(), origin, Parser.xmlParser())
         val urls = sitemap.select("url > loc").eachText()

@@ -1,0 +1,9 @@
+seo:
+  title: 'How to import Google Authenticator codes into AuthPass'
+  description: 'Use an export QR code to add a time-based one-time password to an AuthPass entry on Android or iPhone, then verify it before switching.'
+date: 2026-12-21
+slug: google-authenticator
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: /articles/release-1-4-0-one-time-token-totp/time-based-authentication.jpg
+title: 'How to import Google Authenticator codes into AuthPass'

@@ -10,6 +10,7 @@ basedir="$dir/.."
 cd "$basedir"
 
 npm ci
+node _tools/release-history.mjs
 npm test
 
 if test -z "${DRY_RUN}" ; then

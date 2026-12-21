@@ -107,7 +107,8 @@ $primary: #626BC6;
 
     &::before {
       content: ' ';
-      opacity: 0.5;
+      // Keep white titles and dates readable over light screenshots.
+      opacity: 0.7;
       background: color.adjust($primary, $lightness: -30%, $space: hsl);
       position: absolute;
       top: 0;

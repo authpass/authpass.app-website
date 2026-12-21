@@ -51,6 +51,24 @@ when it changes. CI checks it against the webpack output.
 Run `DRY_RUN=1 _tools/build_and_deploy.sh` to exercise the same build and
 checks as deployment without syncing files or purging the cache.
 
+## Release history and drafts
+
+The deployment script refreshes the marked section of
+`web/content/110.docs.folder/release-history.content/@body.md` before rendering.
+It uses public GitHub release dates and the app's `authpass/CHANGELOG.md` on
+main. Store-only releases need a confirmed date, listing and platform in
+`_tools/release-history.mjs`. Unreleased changelog sections are skipped.
+The older summaries below the marker are edited by hand.
+
+Run `node _tools/release-history.mjs` to refresh separately. Set
+`AUTHPASS_CHANGELOG` to a local changelog path to preview edits. Review and
+commit changes to the generated Markdown to keep local builds current when
+GitHub is unavailable. Ordinary `npm test` uses that checked-in copy.
+
+Keep unpublished articles in the ignored `drafts/` directory. To publish,
+set the article date and move its folder into `web/content/100.articles.blog/`
+with the next numeric prefix.
+
 ## Deploying to https://authpass.app/
 
 ```bash
