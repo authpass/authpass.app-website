@@ -69,6 +69,24 @@ Keep unpublished articles in the ignored `drafts/` directory. To publish,
 set the article date and move its folder into `web/content/100.articles.blog/`
 with the next numeric prefix.
 
+## Website statistics
+
+The production bundle in `web/src/analytics.ts` sends cookieless page views
+to Matomo site 6 on stats.codeux.dev. It runs only on the public origin.
+A canonical path identifies the landing page. Page titles group views into
+Home, Installation, Documentation, Release history, News, Legal and Other.
+Use `?mtm_campaign=newsletter` for example. Only newsletter, github, forum,
+release, social, mastodon and reddit are accepted from mtm_campaign,
+utm_campaign or utm_source, in that order. Other query values are discarded.
+
+In Events, category is the intent (store, install, download, launch or community),
+action is the destination and name is the source page category. Count these
+as clicks. A GitHub release click does not confirm an installation. Web vault
+launch clicks are measured here only. Keep site 2 for the native app.
+
+Run `npm test` to exercise the compiled bundle with a simulated browser and
+check the generated pages. Never send test events to the production property.
+
 ## Deploying to https://authpass.app/
 
 ```bash

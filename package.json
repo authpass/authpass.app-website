@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "build": "webpack",
-    "test": "npm run build && ./gradlew $GRADLE_ARGS test"
+    "test": "npm run build && node --test _tools/analytics.test.mjs && ./gradlew $GRADLE_ARGS test"
   },
   "author": "",
   "dependencies": {

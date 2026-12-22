@@ -66,6 +66,8 @@ class WebsiteTest {
         for (url in urls + "$origin/404.html") {
             assertTrue(url.startsWith("$origin/"), url)
             val page = Jsoup.parse(localFile(URI(url).path), "UTF-8", url)
+            assertFalse(page.html().contains("googletagmanager.com"), url)
+            assertFalse(page.html().contains("gtag("), url)
             assertTrue(page.title().isNotBlank(), url)
             assertEquals(url, page.select("link[rel=canonical]").single().attr("href"))
             assertTrue(page.select("img:not([alt])").isEmpty(), "Image without alt on $url")

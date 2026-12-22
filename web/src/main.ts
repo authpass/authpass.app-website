@@ -1,3 +1,5 @@
+import { startAnalytics } from './analytics';
+
 function init() {
     document.querySelectorAll<HTMLButtonElement>('button.navbar-burger').forEach(button => {
         const menu = document.getElementById(button.getAttribute('aria-controls') || '');
@@ -19,6 +21,7 @@ function init() {
             }
         });
     });
+    startAnalytics();
 }
 
 if (document.readyState !== 'loading') {

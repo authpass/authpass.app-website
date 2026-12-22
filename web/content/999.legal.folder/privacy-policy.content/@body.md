@@ -12,15 +12,23 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.
 
-The app does use third party services that may collect information used to identify you.
+**Website statistics**
 
-Link to privacy policy of third party service providers used by the app
+We use our own Matomo service at stats.codeux.dev to see which pages people read and which downloads, stores and help links they choose. On authpass.app we send the published page address, a page category and, for selected links, a destination category such as Google Play or Windows download. We also recognise a short list of campaign names such as newsletter and GitHub. We strip other query parameters, URL fragments and the referring address. A click on a link to the web app tells us someone chose that link. It tells us nothing about what they did inside the vault.
 
-* [Google Analytics](https://marketingplatform.google.com/about/analytics/terms/us/)
+This website's analytics use no cookies or persistent browser identifier. To skip these requests, enable Do Not Track or Global Privacy Control in your browser. The public website and the vault at web.authpass.app are separate applications.
 
-**Log Data**
+**App statistics**
 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+AuthPass uses Matomo to understand which app releases are in use and where features fail. In native versions with **Preferences → Share usage statistics**, reporting is on by default. Turn it off there to stop future requests on that device. F-Droid builds do not send these statistics.
+
+Versions with this switch send the app version and build, platform, processor architecture, distribution and release track when known. They count selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. A random identifier lasts for the app session. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
+
+Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
+
+**Log data**
+
+Like other web services, our servers receive an IP address, request time and client information when a device connects. Matomo on stats.codeux.dev is configured to remove detailed visit data after 180 days during scheduled cleanup. Aggregate reports can be kept longer. This setting applies to Matomo analytics, separate from hosting logs.
 
 **Cookies**
 

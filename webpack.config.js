@@ -2,6 +2,7 @@ const path = require('path');
 
 module.exports = {
     entry: './web/src/main.ts',
+    resolve: { extensions: ['.ts', '...'] },
     module: {
         rules: [
             {
