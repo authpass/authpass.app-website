@@ -1,4 +1,5 @@
 import { startAnalytics } from './analytics';
+import { openExtension } from './chrome';
 
 function init() {
     document.querySelectorAll<HTMLButtonElement>('button.navbar-burger').forEach(button => {
@@ -22,6 +23,7 @@ function init() {
         });
     });
     startAnalytics();
+    openExtension();
 }
 
 if (document.readyState !== 'loading') {

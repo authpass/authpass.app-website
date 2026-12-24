@@ -1,0 +1,83 @@
+// Pictures on /docs/chrome-autofill/. Drawn in CSS so they stay sharp.
+.chrome-help {
+    max-width: 34rem;
+    margin: 0 0 1.5rem;
+    border: 1px solid #cfd4e8;
+    border-radius: 12px;
+    background: white;
+    color: #202441;
+    font-size: 0.875rem;
+    overflow: hidden;
+    user-select: none;
+}
+
+.chrome-help-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #eceffa;
+}
+
+.chrome-help-address {
+    flex: 1;
+    height: 14px;
+    border-radius: 7px;
+    background: white;
+}
+
+.chrome-help-icon {
+    display: grid;
+    place-items: center;
+    padding: 4px;
+    border: 2px solid #4a50aa;
+    border-radius: 9px;
+    background: white;
+
+    img {
+        display: block;
+        width: 20px;
+        height: 20px;
+        margin: 0;
+    }
+}
+
+.chrome-help-menu {
+    width: 190px;
+    margin: 6px 12px 14px auto;
+    padding: 6px;
+    border: 1px solid #cfd4e8;
+    border-radius: 10px;
+
+    span, b {
+        display: block;
+        padding: 5px 10px;
+        border-radius: 6px;
+        color: #6a708c;
+    }
+
+    b {
+        background: #4a50aa;
+        color: white;
+    }
+}
+
+.chrome-help-page {
+    padding: 20px;
+
+    strong {
+        display: block;
+        margin-bottom: 10px;
+        color: inherit;
+        font-size: 1.125rem;
+    }
+}
+
+.chrome-help-button {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 9px;
+    background: #4a50aa;
+    color: white;
+    font-weight: 600;
+}
