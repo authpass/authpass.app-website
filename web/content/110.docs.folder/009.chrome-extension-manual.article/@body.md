@@ -1,0 +1,39 @@
+The AuthPass extension isn’t in the Chrome Web Store yet. Until then you can download it and load it in Chrome yourself.
+
+<!--more-->
+
+!!! note "Chrome doesn’t update this copy"
+    AuthPass tells you when it’s out of date. Once the extension is in the Chrome Web Store, move to that version. It updates by itself.
+
+# Install it
+
+1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.5.1/authpass-autofill-chrome-0.5.1-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.5.1).
+2. Extract the ZIP into a folder that you keep, for example `AuthPass Chrome extension` in your documents. Chrome loads the extension from there each time it starts.
+3. In Chrome, enter `chrome://extensions` in the address bar.
+4. Turn on **Developer mode** at the top right.
+5. Click **Load unpacked** and select the folder you extracted. It’s the one that contains `manifest.json`.
+6. Check that the ID of the extension is `ihihmaghjcnhlgihikkiopeikigoicli`.
+
+Chrome opens the AuthPass page. To see AuthPass in the toolbar, click the puzzle piece and then the pin next to AuthPass.
+
+Now connect it: [Fill logins in Chrome on Windows](../chrome-extension-windows). On a Mac the steps are the same, except that AuthPass asks once for a folder and uses Touch ID, Apple Watch or your Mac password.
+
+!!! warning "Only download it from here"
+    Developer mode lets Chrome load any extension from your computer. Only load extensions you trust. Chrome may remind you of this from time to time.
+
+# Update it
+
+1. Download the current version with the link above.
+2. Replace the files in your folder with the new ones.
+3. Open `chrome://extensions` and click the round arrow on the AuthPass extension.
+
+Your connection to AuthPass stays.
+
+# Move to the Chrome Web Store version
+
+Once it’s available, this page links to it. Then:
+
+1. In AuthPass, open **Preferences → Chrome autofill** and choose **Disconnect Chrome**.
+2. Open `chrome://extensions`, remove the AuthPass extension and turn off **Developer mode**, unless you need it for another extension.
+3. Install the extension from the Chrome Web Store.
+4. Pair Chrome again.

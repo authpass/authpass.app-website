@@ -1,0 +1,36 @@
+seo:
+  title: 'Fill passwords in Chrome on Windows with AuthPass'
+  description: 'Connect the AuthPass extension for Google Chrome to AuthPass on Windows 11 and fill logins from your KeePass database.'
+date: 2026-12-24
+categories: ['Documentation']
+author: 'Herbert Poul'
+teaser: authpass-platform-composition.png
+title: 'Fill logins in Chrome on Windows'
+slug: chrome-extension-windows
+subTitle: 'Connect the AuthPass extension to your password database'
+embed:
+  figures:
+    connect:
+      title: 'Preferences → Chrome autofill in AuthPass'
+      image: ./connect.png
+    chromeCode:
+      title: 'Chrome shows a code after you click Compare codes'
+      image: ./chrome-code.png
+    compare:
+      title: 'AuthPass shows the same code and asks which databases Chrome may use'
+      image: ./compare.png
+    question:
+      title: 'Choose whether the button appears in login fields'
+      image: ./question.png
+    button:
+      title: 'The AuthPass button in a login field'
+      image: ./button.png
+    choose:
+      title: 'Check the website, then choose a login'
+      image: ./choose.png
+    unlock:
+      title: 'AuthPass asks you to unlock Chrome access after each start'
+      image: ./unlock.png
+    paired:
+      title: 'Settings for a connected Chrome'
+      image: ./paired.png

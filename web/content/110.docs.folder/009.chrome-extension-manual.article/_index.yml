@@ -1,0 +1,10 @@
+seo:
+  title: 'Install the AuthPass extension for Chrome by hand'
+  description: 'Download the AuthPass extension beta, load it in Google Chrome on Windows or Mac, and update or replace it later.'
+date: 2026-12-24
+categories: ['Documentation']
+author: 'Herbert Poul'
+teaser: authpass-platform-composition.png
+title: 'Install the Chrome extension by hand'
+slug: chrome-extension-manual
+subTitle: 'Until it’s in the Chrome Web Store'

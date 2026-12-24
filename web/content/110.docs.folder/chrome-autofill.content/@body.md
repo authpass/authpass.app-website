@@ -18,6 +18,7 @@ AuthPass then shows a code. If Chrome shows the same one, choose your databases 
 ## No AuthPass icon in Chrome?
 
 The extension isn’t in this Chrome profile. Add it to this profile, or switch to the one that has it.
+It isn’t in the Chrome Web Store yet, but you can [install it by hand](../chrome-extension-manual).
 Then choose **Pair Chrome** in AuthPass again.
 
 Chrome autofill is in beta and needs the AuthPass beta for Mac or Windows.
