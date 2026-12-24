@@ -1,0 +1,91 @@
+A passkey lets you sign in without a password. AuthPass keeps the private key in
+your encrypted database. The website only gets the matching public key, which
+nobody can use to sign in.
+
+<!--more-->
+
+Each passkey only works for the website it was created for, so a fake login page
+can’t use it.
+
+You need AuthPass 1.10.0 on **Android 14 or later**, and a screen lock on your
+phone. AuthPass can’t create or use passkeys on other systems yet.
+
+## 1. Turn on passkeys
+
+1. In AuthPass, open the **⋮** menu and choose **Preferences**.
+2. Tap **Passkeys**. Android’s settings open.
+3. Turn on AuthPass, then go back.
+
+AuthPass doesn’t have to be your preferred service. You can keep another
+password manager there and turn on AuthPass as an additional one. This setting is
+separate from [Android autofill](/docs/android-autofill).
+
+## 2. Create a passkey
+
+1. Sign in to the website and look for passkeys in its security settings.
+2. Choose to create a passkey. Chrome shows Google’s password manager first. Don’t
+   tap **Continue**, because that saves the passkey in your Google account. Tap
+   **More options** instead.
+3. Pick **AuthPass**. If another password manager such as Samsung Pass is shown,
+   choose to save the passkey another way first.
+4. Android may ask whether to use AuthPass for everything. You can choose to use
+   it once.
+5. Unlock your database, or confirm with your fingerprint or screen lock.
+
+AuthPass adds a new entry with the website and your account name. The website is
+told about the passkey only after your database is saved. If the database is in
+the cloud, you need a connection for that.
+
+Keep another way to sign in, such as a password or recovery codes. Without your
+database, you can’t use the passkeys in it. Keep a backup.
+
+## 3. Sign in
+
+Choose to sign in with a passkey on the website and pick your account. Confirm
+with your fingerprint or screen lock. If your database is locked, choose
+**Unlock AuthPass** first.
+
+## Several accounts on one website
+
+Each account has its own passkey, and each passkey has its own entry. When you
+sign in, Android lists them all and you pick one. AuthPass keeps one passkey per
+account and refuses to create a second one.
+
+## See or remove a passkey
+
+Open an entry with a passkey to see its website and account name. Tap the row to
+read more about it. Changing the entry’s website or username doesn’t change the
+passkey.
+
+To remove it, tap the trash icon next to it, confirm and save the entry. Before
+you do, make sure you can sign in another way. Remove the passkey in your account
+settings on the website too, because AuthPass can’t do that for you.
+
+Your database may keep the old version of the entry, including the passkey, in
+the entry’s history.
+
+## If something goes wrong
+
+* **AuthPass isn’t offered.** Look under **More options** first. Then check
+  **Passkeys** in the AuthPass preferences and update your browser. A few websites
+  ask for a type of passkey that AuthPass can’t create.
+* **“AuthPass couldn’t verify that this app may use passkeys for this site.”** In
+  a browser, this means AuthPass doesn’t know the browser. Try Chrome. In an app,
+  AuthPass asks the website whether the app belongs to it. Check your connection.
+  If it still fails, sign in to the website in your browser.
+* **“None of the open databases can store a new passkey.”** Save your changes in
+  AuthPass first. Also check that the database isn’t read-only and that its
+  **AutoFill** switch is on.
+* **“Your database already has a passkey for this account.”** Use that one. If
+  the website doesn’t know it, remove it from the entry and try again.
+* **“This passkey is incomplete, damaged or not supported.”** AuthPass can’t use
+  the passkey in this entry. If another app created it, try signing in there
+  before you remove it.
+
+## Passkeys from KeePassXC
+
+AuthPass stores passkeys in the same entry fields as KeePassXC, so a database
+with passkeys from KeePassXC can be used in AuthPass too.
+
+Questions? Ask on the [forum](https://forum.authpass.app/c/user-help/5). Please
+leave out passwords and database files.

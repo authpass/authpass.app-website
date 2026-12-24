@@ -1,0 +1,24 @@
+seo:
+  title: 'Fill logins on Android with AuthPass'
+  description: 'Set up Android autofill, search your KeePass database from a login field and choose which logins AuthPass suggests.'
+date: 2026-12-24
+slug: android-autofill
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: default-docs-teaser.png
+title: 'Fill logins on Android'
+subTitle: 'Set up autofill for apps and browsers'
+embed:
+  figures:
+    search:
+      title: 'Search AuthPass finds logins by title or username.'
+      image: ./search.png
+      resize: { width: 300, fillType: Fit }
+    confirm:
+      title: 'AuthPass shows where the login was saved and which app is asking for it.'
+      image: ./confirm.png
+      resize: { width: 300, fillType: Fit }
+    suggestions:
+      title: 'With Show matching accounts on, up to two logins appear above Search AuthPass.'
+      image: ./suggestions.png
+      resize: { width: 300, fillType: Fit }
