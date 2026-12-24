@@ -7,7 +7,7 @@ The AuthPass extension isn’t in the Chrome Web Store yet. Until then you can d
 
 # Install it
 
-1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.5.2/authpass-autofill-chrome-0.5.2-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.5.2).
+1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.6.0/authpass-autofill-chrome-0.6.0-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.6.0).
 2. Extract the ZIP into a folder that you keep, for example `AuthPass Chrome extension` in your documents. Chrome loads the extension from there each time it starts.
 3. In Chrome, enter `chrome://extensions` in the address bar.
 4. Turn on **Developer mode** at the top right.
@@ -28,6 +28,9 @@ Now connect it: [Fill logins in Chrome on Windows](../chrome-extension-windows).
 3. Open `chrome://extensions` and click the round arrow on the AuthPass extension.
 
 Your connection to AuthPass stays.
+
+!!! note "Update AuthPass too"
+    Extension 0.6.0 pairs only with the newest AuthPass, and the newest AuthPass pairs only with extension 0.6.0 or later. If you tried an earlier test version, update both: [download AuthPass for Windows](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). A Chrome that’s already paired stays connected.
 
 # Move to the Chrome Web Store version
 
