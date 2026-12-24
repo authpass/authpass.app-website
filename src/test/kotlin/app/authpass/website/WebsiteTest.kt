@@ -83,6 +83,10 @@ class WebsiteTest {
         assertEquals("post", form.attr("method"))
         assertEquals("EMAIL", form.select("input[type=email][required]").single().attr("name"))
         assertEquals(1, form.select("[role=status]").size)
+        // Autofill must not reach the bot trap, or Brevo drops the signup.
+        val trap = form.select("input[name=email_address_check]").single()
+        assertEquals("", trap.attr("value"))
+        assertTrue(trap.parent()!!.attr("style").contains("display: none"))
         assertFalse(page.html().contains("list-manage.com"))
     }
 

@@ -28,7 +28,9 @@ Older app and web vault versions may still use earlier analytics code, including
 
 **Newsletter**
 
-If you subscribe to our newsletter, we use your email address to send you news about AuthPass. We only add you to the list after you click the link in a confirmation email. The newsletter is sent by [Brevo](https://www.brevo.com/legal/privacypolicy/), which stores your address and signup details for us. Brevo counts how often emails are opened and links are clicked. We have set it up so that these counts are not linked to individual subscribers. To leave, use the unsubscribe link in any newsletter or write to hello@authpass.app.
+If you subscribe to our newsletter, we use your email address to send you news about AuthPass. The newsletter is sent by [Brevo](https://www.brevo.com/legal/privacypolicy/), which stores your address and signup details for us. Brevo receives your address when you submit the form, but we only add you to the list after you click the link in a confirmation email. Your browser connects directly to Brevo when you sign up and confirm, so Brevo also receives your IP address and browser details.
+
+Brevo counts how often emails are opened and links are clicked. To do this, emails can contain a small image loaded from Brevo, and links pass through Brevo before they reach the page. We have set it up so that these counts are not linked to individual subscribers. To leave, use the unsubscribe link in any newsletter or write to hello@authpass.app.
 
 **Log data**
 

@@ -21,6 +21,10 @@ export function startNewsletter() {
                     body: new FormData(form)
                 });
                 const result = await response.json();
+                if (result.errors?.EMAIL) {
+                    show('Please check your email address and try again.', false);
+                    return;
+                }
                 if (!response.ok || !result.success) throw new Error('Rejected');
                 form.reset();
                 show('Almost done! Please check your inbox and click the link to confirm.', true);
