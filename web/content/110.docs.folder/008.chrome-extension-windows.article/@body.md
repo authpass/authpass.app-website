@@ -4,7 +4,7 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 
 !!! note "This is a beta"
     Start with a test database while you try it out. The extension is coming to the
-    Chrome Web Store, but you can’t install it there yet.
+    Chrome Web Store. Until then you can [install it by hand](../chrome-extension-manual).
 
 # What you need
 
@@ -20,7 +20,7 @@ Open your database in AuthPass. Then choose **Preferences** in the menu at the t
 
 {{render content=node.embed.figures.connect/}}
 
-If you don’t have the extension yet, click **Get the extension**. Chrome opens and leads you through it.
+If you don’t have the extension yet, [install it by hand](../chrome-extension-manual). It isn’t in the Chrome Web Store yet.
 
 # 2. Pair Chrome
 
