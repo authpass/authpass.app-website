@@ -15,7 +15,7 @@ embed:
       image: ./preferred.png
       resize: { width: 300, fillType: Fit }
     google:
-      title: 'Chrome shows Google’s password manager first. Tap More options.'
+      title: 'If Chrome shows Google’s password manager first, tap More options.'
       image: ./google-first.png
       resize: { width: 300, fillType: Fit }
     create:
