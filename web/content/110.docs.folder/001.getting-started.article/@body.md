@@ -15,6 +15,11 @@ First, start by installing AuthPass on your device.
 
 {{render content=rootNode.embed.references.storeBadges /}}
 
+# Fill logins and use passkeys
+
+On Android, AuthPass can [fill logins in apps and browsers](../android-autofill)
+and [sign you in with passkeys](../passkeys).
+
 # Encryption / Security
 
 All passwords in AuthPass are fully encrypted. Your passwords **never** leave your device unencrypted and
