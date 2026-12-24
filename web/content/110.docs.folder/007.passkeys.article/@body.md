@@ -16,6 +16,10 @@ phone. AuthPass can’t create or use passkeys on other systems yet.
 2. Tap **Passkeys**. Android’s settings open.
 3. Turn on **AuthPass Autofill**, then go back.
 
+**Brave needs one more step.** Otherwise it doesn’t offer AuthPass when you create
+a passkey. In Brave’s settings, tap **Autofill and passwords**, then **Autofill
+services**. Select **Autofill using another service** and restart Brave.
+
 **Fewer taps later:** choose AuthPass as your preferred service in Android. To do
 that, switch on **Use AuthPass for Android autofill** in the same preferences and
 pick **AuthPass Autofill**. Android then uses it for passkeys and for
@@ -27,12 +31,9 @@ pick **AuthPass Autofill**. Android then uses it for passkeys and for
 You can also keep another password manager as the preferred one. Passkeys still
 work, but creating one takes a few more taps.
 
-**In Chrome,** also open Chrome’s settings and select **Autofill using another
-service**. Chrome then skips Google’s password manager when you create a passkey.
-Chrome uses AuthPass for filling logins too, instead of Google’s password manager.
-
-**In Brave,** you need to select **Autofill using another service** in Brave’s
-settings. Otherwise Brave doesn’t offer AuthPass when you create a passkey.
+**To skip Google’s password manager in Chrome,** open Chrome’s settings and tap
+**Autofill and passwords**, then **Autofill services**. Select **Autofill using another service** and restart Chrome. Chrome then also
+fills logins from your preferred service instead of Google’s password manager.
 
 ## 2. Create a passkey
 
@@ -104,7 +105,8 @@ the entry’s history.
 
 ## If something goes wrong
 
-* **AuthPass isn’t offered.** Look under **More options** first. Then check
+* **AuthPass isn’t offered.** In Chrome, look under **More options** first. In
+  Brave, check **Autofill using another service** (step 1). Then check
   **Passkeys** in the AuthPass preferences and update your browser. A few websites
   ask for a type of passkey that AuthPass can’t create.
 * **“AuthPass couldn’t verify that this app may use passkeys for this site.”** In

@@ -30,9 +30,12 @@ Chrome uses its own password manager until you change that.
 2. Select **Autofill using another service**.
 3. Restart Chrome.
 
-If the preferences only show **Chrome**, open Chrome’s own settings and select
-**Autofill using another service** there. Brave needs the same change in its own
-settings. Restart Firefox after you choose AuthPass.
+**Brave** needs the same change, but AuthPass has no shortcut for it. In Brave’s
+settings, tap **Autofill and passwords**, then **Autofill services**. Select
+**Autofill using another service** and restart Brave. If AuthPass can’t check
+Chrome’s setting, you find it in the same place in Chrome.
+
+**Firefox** only needs a restart after you choose AuthPass.
 
 ## 3. Fill a login
 
@@ -100,8 +103,8 @@ offered.
 
 ## If something goes wrong
 
-* **Nothing appears in Chrome.** Check **Autofill using another service** again
-  and restart Chrome.
+* **Nothing appears in Chrome or Brave.** Check **Autofill using another service**
+  in the browser’s settings again and restart the browser.
 * **Nothing appears in Edge or Samsung Internet.** Samsung Internet didn’t ask
   AuthPass for logins in our tests, and Edge didn’t keep the setting for another
   service. Use Chrome, Firefox or Brave, or copy the password from AuthPass.
