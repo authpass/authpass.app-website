@@ -26,6 +26,12 @@ Versions with this switch send the app version and build, platform, processor ar
 
 Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
 
+**AuthPass extension for Chrome**
+
+The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements. The extension uses page and login information only to fill the login you choose, or to save it in your own database when you ask for that. Nobody at AuthPass can read it.
+
+The [privacy notice for the extension](https://github.com/authpass/authpass/blob/main/browser_extensions/autofill/chrome/store/PRIVACY.md) has all the details.
+
 **Newsletter**
 
 If you subscribe to our newsletter, we use your email address to send you news about AuthPass. The newsletter is sent by [Brevo](https://www.brevo.com/legal/privacypolicy/), which stores your address and signup details for us. Brevo receives your address when you submit the form, but we only add you to the list after you click the link in a confirmation email. Your browser connects directly to Brevo when you sign up and confirm, so Brevo also receives your IP address and browser details.
