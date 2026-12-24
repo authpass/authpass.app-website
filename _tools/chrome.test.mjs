@@ -6,7 +6,7 @@ import { runInNewContext } from 'node:vm';
 const bundle = readFileSync('src/main/resources/theme/script/main.js', 'utf8');
 const extension = 'chrome-extension://ihihmaghjcnhlgihikkiopeikigoicli/';
 
-async function open(pathname, installed) {
+async function open(pathname, installed, hash = '') {
     const visits = [];
     const probes = [];
     const listeners = {};
@@ -18,7 +18,7 @@ async function open(pathname, installed) {
             probes.push(target);
             if (!installed) throw new TypeError('Failed to fetch');
         },
-        location: { origin: 'https://authpass.app', pathname, search: '', replace: target => visits.push(target) },
+        location: { origin: 'https://authpass.app', pathname, search: '', hash, replace: target => visits.push(target) },
     });
     await new Promise(resolve => setImmediate(resolve));
     return { visits, probes, listeners };
@@ -35,6 +35,13 @@ test('it stays open without the extension and looks again on return', async () =
     listeners.focus();
     assert.equal(probes.length, 2);
     assert.deepEqual(visits, []);
+});
+
+test('the download section stays open with the extension', async () => {
+    const { visits, probes, listeners } = await open('/docs/chrome-autofill/', true, '#download');
+    listeners.focus();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.deepEqual([visits, probes], [[], []]);
 });
 
 test('no other page looks for the extension', async () => {

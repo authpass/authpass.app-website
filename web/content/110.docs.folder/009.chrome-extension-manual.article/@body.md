@@ -7,7 +7,7 @@ The AuthPass extension isn’t in the Chrome Web Store yet. Until then you can d
 
 # Install it
 
-1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.5.1/authpass-autofill-chrome-0.5.1-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.5.1).
+1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.5.2/authpass-autofill-chrome-0.5.2-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.5.2).
 2. Extract the ZIP into a folder that you keep, for example `AuthPass Chrome extension` in your documents. Chrome loads the extension from there each time it starts.
 3. In Chrome, enter `chrome://extensions` in the address bar.
 4. Turn on **Developer mode** at the top right.

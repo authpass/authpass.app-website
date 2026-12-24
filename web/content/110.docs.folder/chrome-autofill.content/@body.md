@@ -21,4 +21,11 @@ The extension isn’t in this Chrome profile. Add it to this profile, or switch 
 It isn’t in the Chrome Web Store yet, but you can [install it by hand](../chrome-extension-manual).
 Then choose **Pair Chrome** in AuthPass again.
 
-Chrome autofill is in beta and needs the AuthPass beta for Mac or Windows.
+<h2 id="download">Get AuthPass</h2>
+
+The extension fills in logins from the AuthPass app on the same computer. You need AuthPass 1.10.0 or later:
+
+* **Windows 11:** [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**. You also need [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) and Chrome installed for all users.
+* **Mac with Apple silicon, macOS 15 or later:** [Mac App Store](https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&at=11l8ru). If it still shows an older version there, 1.10.0 isn’t out for the Mac yet.
+
+Then open or create your database in AuthPass and choose **Preferences → Chrome autofill → Pair Chrome**. The [Windows guide](../chrome-extension-windows) shows every step with pictures.
