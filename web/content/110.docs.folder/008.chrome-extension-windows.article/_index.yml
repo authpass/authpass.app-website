@@ -1,6 +1,6 @@
 seo:
   title: 'Fill passwords in Chrome on Windows with AuthPass'
-  description: 'Connect the AuthPass extension for Google Chrome to AuthPass on Windows 11 and fill logins from your KeePass database.'
+  description: 'Connect the AuthPass extension for Google Chrome to AuthPass on Windows 11 and fill in your logins without copying passwords.'
 date: 2026-12-24
 categories: ['Documentation']
 author: 'Herbert Poul'

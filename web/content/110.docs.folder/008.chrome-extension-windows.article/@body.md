@@ -2,17 +2,13 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 
 <!--more-->
 
-!!! note "This is a beta"
-    Start with a test database while you try it out. The extension is coming to the
-    Chrome Web Store. Until then you can [install it by hand](../chrome-extension-manual).
-
 # What you need
 
 * Windows 11 (64-bit) with [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) set up, for example with a PIN
 * Google Chrome, installed for all users
-* The AuthPass beta for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe)
+* AuthPass for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe)
 
-The beta installer isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
+The installer isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
 
 # 1. Open the Chrome settings in AuthPass
 
@@ -61,7 +57,7 @@ The login is filled in, and you decide when to sign in. If nothing is saved for 
 
 # Try it with a test login
 
-1. In a test database, add an entry with the website `https://web.authpass.app/autofill-test.html`, the user name `sam@example.invalid` and a made-up password. Save it and keep the database open.
+1. In AuthPass, add an entry with the website `https://web.authpass.app/autofill-test.html`, the user name `sam@example.invalid` and a made-up password. Save it and keep your database open.
 2. Open the [test page](https://web.authpass.app/autofill-test.html) and click AuthPass in Chrome’s toolbar.
 3. Choose the login in AuthPass. Both fields are filled, and nothing is sent.
 
