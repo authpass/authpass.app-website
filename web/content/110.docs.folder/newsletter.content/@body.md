@@ -7,27 +7,32 @@
 
 # AuthPass Newsletter
 
-Be part of our newsletter to stay connected about the latest releases,
-news and developments related to AuthPass.
+Get an occasional email about new AuthPass releases, features and
+security updates.
 
-<!-- Begin Mailchimp Signup Form -->
-<form action="https://app.us10.list-manage.com/subscribe/post?u=34b59d340b6aaab1098e77c1f&amp;id=65d9c591fe" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-    <div id="mc_embed_signup_scroll" class="field">
-        <label for="mce-EMAIL" class="label">Email Address  <span class="asterisk">*</span></label>
+<form action="https://bca2796b.sibforms.com/serve/MUIFABG0pyH15eIC6ATCPOz2_W7HigeTL7iCUmaoaabZpP-XkHiGeNEPb2BWCfyT_0w0bREphACD_2DVJ_1I1cZdoql8_LvKgDpS4L1sMyJvSnQcDO2Yjgo8vAAhfSXycpGjrqrSwCMD9n6s-W-lqKG8d2ZbCPTzGAWoQBEu-SLXV7Om3pQfY0eJpJ5R2YBBcTv0XYu776HXg_7L1Q==" method="post" class="newsletter-form">
+    <div class="field">
+        <label for="newsletter-email" class="label">Email address</label>
         <div class="control">
-            <input type="email" value="" name="EMAIL" class="required email input" id="mce-EMAIL" placeholder="e.g. name@example.com" autofocus="autofocus" required="required">
+            <input type="email" name="EMAIL" id="newsletter-email" class="input" placeholder="name@example.com" autocomplete="email" required="required" />
         </div>
     </div>
-    <div class="field">
-    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_34b59d340b6aaab1098e77c1f_65d9c591fe" tabindex="-1" value="" /></div>
-        <input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button is-primary" />
-    </div>
+    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off" value="" /></div>
+    <input type="hidden" name="locale" value="en" />
+    <input type="hidden" name="html_type" value="simple" />
+    <button type="submit" class="button is-primary">Subscribe</button>
+    <p role="status" class="mt-4 mb-4 has-text-weight-bold"></p>
 </form>
 
-<br /><br />
+We will send you an email to confirm your address. You can unsubscribe at any
+time. We use Brevo to send the newsletter, see our
+[privacy policy](/legal/privacy-policy) for details.
 
-We will never spam you, and you will only receive occasional, news
-as it relates to AuthPass.
+## Prefer not to share your email?
+
+* [Subscribe to our RSS feed](https://authpass.app/articles/feed-rss.xml)
+* [Watch "What's New" in the forum](https://forum.authpass.app/c/whats-new/16)
+* [Follow the releases on GitHub](https://github.com/authpass/authpass/releases)
 
 </div>
 </div>

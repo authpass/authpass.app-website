@@ -10,6 +10,8 @@ import org.jsoup.parser.Parser
 import java.io.File
 import java.net.URI
 import java.security.MessageDigest
+import java.time.ZonedDateTime
+import java.time.format.DateTimeFormatter
 import java.util.Base64
 import kotlin.test.*
 
@@ -53,6 +55,35 @@ class WebsiteTest {
         val notes = release.nextElementSibling()!!.text()
         assertTrue("Quick Unlock" in notes)
         assertFalse("Safari" in notes)
+    }
+
+    @Test
+    fun blogFeed() {
+        val path = "/articles/feed-rss.xml"
+        val feed = Jsoup.parse(localFile(path).readText(), origin, Parser.xmlParser())
+        val items = feed.select("rss > channel > item")
+        val links = items.map { it.selectFirst("link")!!.text() }
+        val blog = Jsoup.parse(localFile("/articles/"), "UTF-8", "$origin/articles/")
+        assertEquals(blog.select("a:has(h3.title)").map { it.absUrl("href") }.toSet(), links.toSet())
+        val dates = items.map {
+            ZonedDateTime.parse(it.selectFirst("pubDate")!!.text(), DateTimeFormatter.RFC_1123_DATE_TIME).toInstant()
+        }
+        assertEquals(dates.sortedDescending(), dates)
+        assertTrue(items.all { it.selectFirst("description")!!.text().isNotBlank() })
+
+        val home = Jsoup.parse(localFile("/"), "UTF-8")
+        assertEquals(path, home.select("head link[rel=alternate][type=application/rss+xml]").single().attr("href"))
+    }
+
+    @Test
+    fun newsletterForm() {
+        val page = Jsoup.parse(localFile("/docs/newsletter/"), "UTF-8")
+        val form = page.select("form.newsletter-form").single()
+        assertTrue(URI(form.attr("action")).host.endsWith(".sibforms.com"))
+        assertEquals("post", form.attr("method"))
+        assertEquals("EMAIL", form.select("input[type=email][required]").single().attr("name"))
+        assertEquals(1, form.select("[role=status]").size)
+        assertFalse(page.html().contains("list-manage.com"))
     }
 
     @Test

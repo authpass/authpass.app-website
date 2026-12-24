@@ -35,6 +35,8 @@ footerMenu:
         ref: '/docs'
       - name: 'Stay connected: Newsletter'
         ref: '/docs/newsletter'
+      - name: 'RSS feed'
+        url: https://authpass.app/articles/feed-rss.xml
   - name: 'Social'
     children:
       - name: 'Forum'

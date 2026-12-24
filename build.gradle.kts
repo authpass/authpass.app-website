@@ -58,6 +58,9 @@ dependencies {
     implementation("io.github.microutils:kotlin-logging:1.4.9")
 
     implementation("org.apache.commons:commons-text:1.15.0")
+
+    // Writes the blog's RSS feed. Same version as dc2f-common uses.
+    implementation("com.rometools:rome:1.12.2")
     constraints {
         // Keep the older transitive Commons libraries off the site's classpath.
         implementation("org.apache.commons:commons-lang3:3.22.0")

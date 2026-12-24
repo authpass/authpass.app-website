@@ -26,6 +26,10 @@ Versions with this switch send the app version and build, platform, processor ar
 
 Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
 
+**Newsletter**
+
+If you subscribe to our newsletter, we use your email address to send you news about AuthPass. We only add you to the list after you click the link in a confirmation email. The newsletter is sent by [Brevo](https://www.brevo.com/legal/privacypolicy/), which stores your address and signup details for us. Brevo counts how often emails are opened and links are clicked. We have set it up so that these counts are not linked to individual subscribers. To leave, use the unsubscribe link in any newsletter or write to hello@authpass.app.
+
 **Log data**
 
 Like other web services, our servers receive an IP address, request time and client information when a device connects. Matomo on stats.codeux.dev is configured to remove detailed visit data after 180 days during scheduled cleanup. Aggregate reports can be kept longer. This setting applies to Matomo analytics, separate from hosting logs.

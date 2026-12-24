@@ -5,18 +5,46 @@ import com.dc2f.Renderable
 import com.dc2f.common.Generator
 import com.dc2f.common.contentdef.Article
 import com.dc2f.common.contentdef.BaseWebsite
+import com.dc2f.common.contentdef.Blog
 import com.dc2f.common.contentdef.PageSeo
 import com.dc2f.common.theme.BaseTheme
 import com.dc2f.render.*
 import com.dc2f.util.Dc2fConfig
 import com.fasterxml.jackson.annotation.JsonIgnore
+import com.rometools.rome.feed.synd.SyndContentImpl
+import com.rometools.rome.feed.synd.SyndEntryImpl
+import com.rometools.rome.feed.synd.SyndFeedImpl
+import com.rometools.rome.io.SyndFeedOutput
 import kotlinx.html.*
 import org.apache.commons.text.StringEscapeUtils
 import org.w3c.dom.Document
+import java.util.Date
 
 class WebsiteTheme : BaseTheme() {
-    @Suppress("RedundantOverride")
     override fun configure(config: ThemeConfig) {
+        // The first matching renderer wins, so this has to come before the
+        // default feed, which is oldest first and has no summaries.
+        config.pageRenderer<Blog>(OutputType.rssFeed) {
+            val feed = SyndFeedImpl()
+            feed.feedType = "rss_2.0"
+            feed.language = "en"
+            feed.title = node.seo.title
+            feed.description = node.seo.description
+            feed.link = href(node, true)
+            feed.entries = node.children.sortedByDescending { it.date }.map { article ->
+                SyndEntryImpl().apply {
+                    title = article.title
+                    link = href(article, true)
+                    uri = link
+                    publishedDate = Date.from(article.date.toInstant())
+                    description = SyndContentImpl().apply {
+                        type = "text/plain"
+                        value = article.seo.description
+                    }
+                }
+            }
+            out.appendln(SyndFeedOutput().outputString(feed))
+        }
         super.configure(config)
     }
 
@@ -32,7 +60,13 @@ class WebsiteTheme : BaseTheme() {
           tc,
           context,
           seo,
-          headInject,
+          {
+              headInject()
+              link(rel = "alternate", type = "application/rss+xml") {
+                  href = "/articles/feed-rss.xml"
+                  attributes["title"] = "AuthPass news and guides"
+              }
+          },
           navbarMenuOverride
         ) {
             mainContent()
