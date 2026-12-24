@@ -13,7 +13,9 @@ as Autofill Provider in third party apps to easily fill in usernames and passwor
 
 To enable Autofill please head into the Preferences of AuthPass. It requires one time permissions.
 
-**Note**: Autofill service is only supported on Android Oreo (9.0) and later!
+**Note**: Autofill service is only supported on Android Oreo (8.0) and later!
+
+Autofill has changed a lot since this release. Read [how to set it up today](/docs/android-autofill).
 
 ## Support for OwnCloud, NextCloud, etc.
 

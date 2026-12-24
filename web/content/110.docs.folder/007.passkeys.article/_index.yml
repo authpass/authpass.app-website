@@ -1,0 +1,10 @@
+seo:
+  title: 'Use passkeys with AuthPass on Android'
+  description: 'Create passkeys on Android 14 or later, keep them in your KeePass database and sign in with them.'
+date: 2026-12-24
+slug: passkeys
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: default-docs-teaser.png
+title: 'Use passkeys with AuthPass'
+subTitle: 'Create passkeys and sign in with them on Android'
