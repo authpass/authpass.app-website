@@ -44,7 +44,7 @@ last build was in 2020. AuthPass is now published through an
 
 ```shell script
 # Add repository
-curl -s https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo bash
+curl -fsSL https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo env os=any dist=any bash
 # Install authpass
 sudo apt-get install authpass
 ```

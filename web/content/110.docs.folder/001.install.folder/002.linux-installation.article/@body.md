@@ -18,16 +18,16 @@ Especially for Ubuntu this might be the easiest way. Download from the Snap Stor
 
 ## Debian Apt repository
 
-Debian package a distributed through an [apt repository on package.io](https://packagecloud.io/authpass/authpass)
+For Debian, Ubuntu, Linux Mint and other Debian based distributions (64-bit x86) there is an [apt repository on packagecloud.io](https://packagecloud.io/authpass/authpass).
 
 ```shell
 # Add repository
-curl -s https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo bash
+curl -fsSL https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo env os=any dist=any bash
 # Install authpass
 sudo apt-get install authpass
 ```
 
-For details or manual installation check the [documentation on packagecloud.io](https://packagecloud.io/authpass/authpass/install#manual).
+`os=any dist=any` selects the repository which works on every distribution. If you have previously added the repository and see `Unable to locate package authpass`, run both commands again.
 
 ## Manual Downloads
 
