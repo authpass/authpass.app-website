@@ -17,9 +17,10 @@ security updates.
             <input type="email" name="EMAIL" id="newsletter-email" class="input" placeholder="name@example.com" autocomplete="email" required="required" />
         </div>
     </div>
-    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off" value="" /></div>
+    <div style="display: none;"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off" value="" /></div>
     <input type="hidden" name="locale" value="en" />
     <input type="hidden" name="html_type" value="simple" />
+    <noscript><p>JavaScript is off, so you will see a short technical reply after you subscribe. If it says <code>"success":true</code>, check your inbox for the confirmation email.</p></noscript>
     <button type="submit" class="button is-primary">Subscribe</button>
     <p role="status" class="mt-4 mb-4 has-text-weight-bold"></p>
 </form>

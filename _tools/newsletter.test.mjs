@@ -56,6 +56,15 @@ test('a signup is sent once and asks for confirmation', async () => {
     assert.equal(result.button.disabled, false);
 });
 
+test('a rejected address asks the visitor to check it', async () => {
+    const errors = { EMAIL: 'Invalid' };
+    const result = await submit(() => ({ ok: false, json: async () => ({ success: false, errors }) }));
+    assert.match(result.status.textContent, /check your email address/);
+    assert.deepEqual([...result.classes], ['has-text-danger-dark']);
+    assert.equal(result.resets, 0);
+    assert.equal(result.button.disabled, false);
+});
+
 test('a failed signup keeps the address and says so', async () => {
     const answers = [
         () => ({ ok: true, json: async () => ({ success: false }) }),
