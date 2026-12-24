@@ -23,10 +23,14 @@ separate from [Android autofill](/docs/android-autofill).
 ## 2. Create a passkey
 
 1. Sign in to the website and look for passkeys in its security settings.
-2. Choose to create a passkey. When Android asks where to save it, pick
-   **AuthPass**. If another password manager is shown first, look for the option
-   to save it somewhere else.
-3. Unlock your database, or confirm with your fingerprint or screen lock.
+2. Choose to create a passkey. Chrome shows Google’s password manager first. Don’t
+   tap **Continue**, because that saves the passkey in your Google account. Tap
+   **More options** instead.
+3. Pick **AuthPass**. If another password manager such as Samsung Pass is shown,
+   choose to save the passkey another way first.
+4. Android may ask whether to use AuthPass for everything. You can choose to use
+   it once.
+5. Unlock your database, or confirm with your fingerprint or screen lock.
 
 AuthPass adds a new entry with the website and your account name. The website is
 told about the passkey only after your database is saved. If the database is in
@@ -62,11 +66,11 @@ the entry’s history.
 
 ## If something goes wrong
 
-* **AuthPass isn’t offered.** Check **Passkeys** in the AuthPass preferences and
-  update your browser. AuthPass works with Chrome, Firefox, Edge, Brave and
-  Samsung Internet. A few websites ask for a type of passkey that AuthPass can’t
-  create.
-* **“AuthPass couldn’t verify that this app may use passkeys for this site.”**
+* **AuthPass isn’t offered.** Look under **More options** first. Then check
+  **Passkeys** in the AuthPass preferences and update your browser. A few websites
+  ask for a type of passkey that AuthPass can’t create.
+* **“AuthPass couldn’t verify that this app may use passkeys for this site.”** In
+  a browser, this means AuthPass doesn’t know the browser. Try Chrome. In an app,
   AuthPass asks the website whether the app belongs to it. Check your connection.
   If it still fails, sign in to the website in your browser.
 * **“None of the open databases can store a new passkey.”** Save your changes in
