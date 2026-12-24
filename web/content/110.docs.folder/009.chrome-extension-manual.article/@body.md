@@ -34,6 +34,6 @@ Your connection to AuthPass stays.
 Once it’s available, this page links to it. Then:
 
 1. In AuthPass, open **Preferences → Chrome autofill** and choose **Disconnect Chrome**.
-2. Open `chrome://extensions`, remove the AuthPass extension and turn off **Developer mode**.
+2. Open `chrome://extensions`, remove the AuthPass extension and turn off **Developer mode**, unless you need it for another extension.
 3. Install the extension from the Chrome Web Store.
 4. Pair Chrome again.
