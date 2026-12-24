@@ -21,6 +21,7 @@ Getting started managing your passwords with AuthPass.
     * **Linux (Ubuntu, etc.)**: [Linux Installation guide](../install/linux-installation)
     * **Windows**: [Download from Microsoft Store](https://www.microsoft.com/store/apps/9P5N6ZNPSFBN) or [Windows Installation guide](../install/windows-installation)
 * [Password database in NextCloud with WebDAV](../store-passwords-nextcloud)
+* [Fill logins in Chrome on Windows](../chrome-extension-windows)
 
 
 ## Support AuthPass & Get Involved
