@@ -14,7 +14,7 @@ there. The other settings on this page need Android 12.
 
 1. In AuthPass, open the **⋮** menu and choose **Preferences**.
 2. Switch on **Use AuthPass for Android autofill**.
-3. Choose AuthPass in the Android settings that open, then go back.
+3. Choose **AuthPass Autofill** in the Android settings that open, then go back.
 
 ## 2. Allow it in Chrome
 

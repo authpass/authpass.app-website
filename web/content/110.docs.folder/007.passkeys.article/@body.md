@@ -16,9 +16,15 @@ phone. AuthPass can’t create or use passkeys on other systems yet.
 2. Tap **Passkeys**. Android’s settings open.
 3. Turn on AuthPass, then go back.
 
-AuthPass doesn’t have to be your preferred service. You can keep another
-password manager there and turn on AuthPass as an additional one. This setting is
-separate from [Android autofill](/docs/android-autofill).
+**Fewer taps later:** choose AuthPass as your preferred service in Android. To do
+that, switch on **Use AuthPass for Android autofill** in the same preferences and
+pick **AuthPass Autofill**. Android then uses it for passkeys and for
+[filling logins](/docs/android-autofill).
+
+{{render content=node.embed.figures.preferred /}}
+
+You can also keep another password manager as the preferred one. Passkeys still
+work, but creating one takes a few more taps.
 
 ## 2. Create a passkey
 
@@ -26,13 +32,29 @@ separate from [Android autofill](/docs/android-autofill).
 2. Choose to create a passkey. Chrome shows Google’s password manager first. Don’t
    tap **Continue**, because that saves the passkey in your Google account. Tap
    **More options** instead.
-3. Pick **AuthPass**. If another password manager such as Samsung Pass is shown,
-   choose to save the passkey another way first.
-4. Android may ask whether to use AuthPass for everything. You can choose to use
-   it once.
-5. Unlock your database, or confirm with your fingerprint or screen lock. If
+3. Check that **AuthPass** is shown and tap **Create**.
+4. Unlock your database, or confirm with your fingerprint or screen lock. If
    several databases are open, AuthPass asks **Save passkey in**. Pick one you
    back up.
+
+{{render content=node.embed.figures.google /}}
+
+{{render content=node.embed.figures.create /}}
+
+Samsung Internet doesn’t show Google’s password manager first, so there is no
+**More options** step.
+
+**If another password manager is shown,** such as Samsung Pass, don’t tap
+**Create** yet:
+
+1. Tap **Save another way** and pick **AuthPass**.
+2. Android may ask whether to use AuthPass for all your sign-in information. You
+   can tap **Use once**.
+3. Check that **AuthPass** is shown now and tap **Create**.
+
+{{render content=node.embed.figures.another /}}
+
+The names of these buttons can differ on other phones.
 
 AuthPass adds a new entry with the website and your account name. The website is
 told about the passkey only after your database is saved. If the database is in
@@ -47,6 +69,8 @@ Choose to sign in with a passkey on the website and pick your account. Confirm
 with your fingerprint or screen lock. If your database is locked, choose
 **Unlock AuthPass** first.
 
+{{render content=node.embed.figures.signin /}}
+
 ## Several accounts on one website
 
 Each account has its own passkey, and each passkey has its own entry. When you
@@ -58,6 +82,8 @@ account and refuses to create a second one.
 Open an entry with a passkey to see its website and account name. Tap the row to
 read more about it. Changing the entry’s website or username doesn’t change the
 passkey.
+
+{{render content=node.embed.figures.entry /}}
 
 To remove it, tap the trash icon next to it, confirm and save the entry. Before
 you do, make sure you can sign in another way. Remove the passkey in your account
