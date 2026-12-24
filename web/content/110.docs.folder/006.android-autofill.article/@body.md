@@ -3,8 +3,8 @@ username and password.
 
 <!--more-->
 
-This page describes AuthPass 1.10.0 on Android 12 or later. It works in apps and
-in Chrome, Firefox, Brave, Edge and Samsung Internet.
+This page describes AuthPass 1.10.0 on Android 12 or later. It supports apps and
+these browsers: Chrome, Firefox, Brave, Edge and Samsung Internet.
 
 On Android 8 to 11, switch on **Enable autofill** in the preferences instead.
 AuthPass opens when you choose **Autofill with AuthPass**, and you pick the login
@@ -15,6 +15,10 @@ there. The other settings on this page need Android 12.
 1. In AuthPass, open the **⋮** menu and choose **Preferences**.
 2. Switch on **Use AuthPass for Android autofill**.
 3. Choose **AuthPass Autofill** in the Android settings that open, then go back.
+
+AuthPass then replaces the password manager you used for autofill before. On
+Android 14 or later, it can also become your preferred service for
+[passkeys](/docs/passkeys).
 
 ## 2. Allow it in Chrome
 

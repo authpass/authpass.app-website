@@ -14,12 +14,13 @@ phone. AuthPass can’t create or use passkeys on other systems yet.
 
 1. In AuthPass, open the **⋮** menu and choose **Preferences**.
 2. Tap **Passkeys**. Android’s settings open.
-3. Turn on AuthPass, then go back.
+3. Turn on **AuthPass Autofill**, then go back.
 
 **Fewer taps later:** choose AuthPass as your preferred service in Android. To do
 that, switch on **Use AuthPass for Android autofill** in the same preferences and
 pick **AuthPass Autofill**. Android then uses it for passkeys and for
-[filling logins](/docs/android-autofill).
+[filling logins](/docs/android-autofill). If the switch is already on, tap
+**Passkeys** and check that AuthPass is shown as the preferred service.
 
 {{render content=node.embed.figures.preferred /}}
 
@@ -36,6 +37,8 @@ work, but creating one takes a few more taps.
 4. Unlock your database, or confirm with your fingerprint or screen lock. If
    several databases are open, AuthPass asks **Save passkey in**. Pick one you
    back up.
+
+The pictures show a test website.
 
 {{render content=node.embed.figures.google /}}
 
@@ -65,9 +68,9 @@ database, you can’t use the passkeys in it. Keep a backup.
 
 ## 3. Sign in
 
-Choose to sign in with a passkey on the website and pick your account. Confirm
-with your fingerprint or screen lock. If your database is locked, choose
-**Unlock AuthPass** first.
+Choose to sign in with a passkey on the website. If your database is locked,
+choose **Unlock AuthPass** first. Then pick your account, tap **Sign in** and
+confirm with your fingerprint or screen lock if you’re asked.
 
 {{render content=node.embed.figures.signin /}}
 
