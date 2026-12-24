@@ -23,8 +23,8 @@ Getting started managing your passwords with AuthPass.
 * [Fill logins on Android](../android-autofill)
 * [Use passkeys on Android](../passkeys)
 * [Connect Chrome to AuthPass on Mac or Windows](../chrome-autofill) (beta)
+* [Fill logins in Chrome on Windows](../chrome-extension-windows) (beta)
 * [Password database in NextCloud with WebDAV](../store-passwords-nextcloud)
-* [Fill logins in Chrome on Windows](../chrome-extension-windows)
 
 
 ## Support AuthPass & Get Involved

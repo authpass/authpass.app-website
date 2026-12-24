@@ -3,7 +3,8 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 <!--more-->
 
 !!! note "This is a beta"
-    Start with a test database while you try it out.
+    Start with a test database while you try it out. The extension is coming to the
+    Chrome Web Store, but you can’t install it there yet.
 
 # What you need
 
@@ -57,6 +58,12 @@ AuthPass shows the logins saved for this website. Check the address at the top, 
 {{render content=node.embed.figures.choose/}}
 
 The login is filled in, and you decide when to sign in. If nothing is saved for the website yet, search all your logins or choose **New login**.
+
+# Try it with a test login
+
+1. In a test database, add an entry with the website `https://web.authpass.app/autofill-test.html`, the user name `sam@example.invalid` and a made-up password. Save it and keep the database open.
+2. Open the [test page](https://web.authpass.app/autofill-test.html) and click AuthPass in Chrome’s toolbar.
+3. Choose the login in AuthPass. Both fields are filled, and nothing is sent.
 
 # After restarting AuthPass
 
