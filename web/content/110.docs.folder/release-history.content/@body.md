@@ -6,6 +6,16 @@ Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [im
 
 <!-- Start of generated notes. -->
 
+## AuthPass 1.9.14
+
+2026-12-21 · [GitHub](https://github.com/authpass/authpass/releases/tag/v1.9.14)
+
+* android — AutoFill checks which app or browser is requesting a password and asks before filling an unverified destination.
+* Discard entry edits without changing the saved entry. Renaming a protected field keeps its value hidden.
+* Refresh cached vaults without losing drafts. If an entry is deleted elsewhere, you can still copy your edits.
+* Fix password generator character selection and copying one-time codes after editing an entry.
+* macos — Requires macOS 13 Ventura or later on Intel and Apple silicon.
+
 ## AuthPass 1.9.13
 
 2026-12-20 · [Google Play](https://play.google.com/store/apps/details?id=design.codeux.authpass)
