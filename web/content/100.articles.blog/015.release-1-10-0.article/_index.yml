@@ -1,0 +1,11 @@
+# Remove this line to publish the post. Preview drafts with DC2F_DRAFTS=true.
+draft: true
+seo:
+  title: 'AuthPass 1.10.0 – Passkeys and faster autofill on Android'
+  description: 'Create passkeys in your own KeePass database, sign in with them on Android and fill logins right from the login field.'
+date: 2026-12-25
+slug: authpass-1-10-0
+categories: ['Product']
+author: 'AuthPass Team'
+teaser: /docs/default-docs-teaser.png
+title: 'AuthPass 1.10.0 – Passkeys and faster autofill on Android'
