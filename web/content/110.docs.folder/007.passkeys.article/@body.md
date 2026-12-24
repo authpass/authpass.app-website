@@ -27,12 +27,19 @@ pick **AuthPass Autofill**. Android then uses it for passkeys and for
 You can also keep another password manager as the preferred one. Passkeys still
 work, but creating one takes a few more taps.
 
+**In Chrome,** also open Chrome’s settings and select **Autofill using another
+service**. Chrome then skips Google’s password manager when you create a passkey.
+Chrome uses AuthPass for filling logins too, instead of Google’s password manager.
+
+**In Brave,** you need to select **Autofill using another service** in Brave’s
+settings. Otherwise Brave doesn’t offer AuthPass when you create a passkey.
+
 ## 2. Create a passkey
 
 1. Sign in to the website and look for passkeys in its security settings.
-2. Choose to create a passkey. Chrome shows Google’s password manager first. Don’t
-   tap **Continue**, because that saves the passkey in your Google account. Tap
-   **More options** instead.
+2. Choose to create a passkey. If Chrome shows Google’s password manager first,
+   don’t tap **Continue**, because that saves the passkey in your Google account.
+   Tap **More options** instead.
 3. Check that **AuthPass** is shown and tap **Create**.
 4. Unlock your database, or confirm with your fingerprint or screen lock. If
    several databases are open, AuthPass asks **Save passkey in**. Pick one you
@@ -44,8 +51,8 @@ The pictures show a test website.
 
 {{render content=node.embed.figures.create /}}
 
-Samsung Internet doesn’t show Google’s password manager first, so there is no
-**More options** step.
+Firefox, Edge and Samsung Internet don’t show Google’s password manager first, so
+there is no **More options** step.
 
 **If another password manager is shown,** such as Samsung Pass, don’t tap
 **Create** yet:

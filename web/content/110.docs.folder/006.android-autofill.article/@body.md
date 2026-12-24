@@ -3,8 +3,10 @@ username and password.
 
 <!--more-->
 
-This page describes AuthPass 1.10.0 on Android 12 or later. It supports apps and
-these browsers: Chrome, Firefox, Brave, Edge and Samsung Internet.
+This page describes AuthPass 1.10.0 on Android 12 or later. It fills logins in
+apps and in Chrome, Firefox and Brave. In our tests on a Galaxy A54, it didn’t
+work in Edge and Samsung Internet. [Passkeys](/docs/passkeys) work in all five
+browsers.
 
 On Android 8 to 11, switch on **Enable autofill** in the preferences instead.
 AuthPass opens when you choose **Autofill with AuthPass**, and you pick the login
@@ -29,8 +31,8 @@ Chrome uses its own password manager until you change that.
 3. Restart Chrome.
 
 If the preferences only show **Chrome**, open Chrome’s own settings and select
-**Autofill using another service** there. Brave and Edge may need the same
-change. Restart Firefox after you choose AuthPass.
+**Autofill using another service** there. Brave needs the same change in its own
+settings. Restart Firefox after you choose AuthPass.
 
 ## 3. Fill a login
 
@@ -100,6 +102,9 @@ offered.
 
 * **Nothing appears in Chrome.** Check **Autofill using another service** again
   and restart Chrome.
+* **Nothing appears in Edge or Samsung Internet.** Samsung Internet didn’t ask
+  AuthPass for logins in our tests, and Edge didn’t keep the setting for another
+  service. Use Chrome, Firefox or Brave, or copy the password from AuthPass.
 * **Nothing appears in any app.** Open the AuthPass preferences and check that
   **Use AuthPass for Android autofill** is still on.
 * **Nothing appears on one website or in one app.** AuthPass stays out of
