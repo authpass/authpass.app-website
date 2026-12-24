@@ -8,3 +8,29 @@ author: 'AuthPass Team'
 teaser: default-docs-teaser.png
 title: 'Use passkeys with AuthPass'
 subTitle: 'Create passkeys and sign in with them on Android'
+embed:
+  figures:
+    preferred:
+      title: 'Pick AuthPass Autofill as the preferred service.'
+      image: ./preferred.png
+      resize: { width: 300, fillType: Fit }
+    google:
+      title: 'Chrome shows Google’s password manager first. Tap More options.'
+      image: ./google-first.png
+      resize: { width: 300, fillType: Fit }
+    create:
+      title: 'AuthPass is shown at the top. Tap Create.'
+      image: ./create.png
+      resize: { width: 300, fillType: Fit }
+    another:
+      title: 'Samsung Pass is shown at the top. Tap Save another way.'
+      image: ./save-another-way.png
+      resize: { width: 300, fillType: Fit }
+    signin:
+      title: 'Signing in with a passkey from AuthPass.'
+      image: ./sign-in.png
+      resize: { width: 300, fillType: Fit }
+    entry:
+      title: 'The passkey in its entry, with the trash icon next to it.'
+      image: ./entry.png
+      resize: { width: 300, fillType: Fit }
