@@ -3,9 +3,12 @@ username and password.
 
 <!--more-->
 
-This page describes AuthPass 1.10.0 on Android 12 or later. On Android 8 to 11,
-AuthPass opens when you choose **Autofill with AuthPass**, and you pick the
-login there.
+This page describes AuthPass 1.10.0 on Android 12 or later. It works in apps and
+in Chrome, Firefox, Brave, Edge and Samsung Internet.
+
+On Android 8 to 11, switch on **Enable autofill** in the preferences instead.
+AuthPass opens when you choose **Autofill with AuthPass**, and you pick the login
+there. The other settings on this page need Android 12.
 
 ## 1. Turn it on
 
@@ -21,17 +24,29 @@ Chrome uses its own password manager until you change that.
 2. Select **Autofill using another service**.
 3. Restart Chrome.
 
+If the preferences only show **Chrome**, open Chrome’s own settings and select
+**Autofill using another service** there. Brave and Edge may need the same
+change. Restart Firefox after you choose AuthPass.
+
 ## 3. Fill a login
 
 Tap the username or password field. Android shows one of these:
 
 * **Search AuthPass** lets you find a login by title or username.
-* **Unlock AuthPass** appears when AuthPass has no unlocked database to search.
+* **Unlock AuthPass** appears when your databases are locked, or when you have to
+  confirm again before filling.
 * **A matching login** appears if you switch on suggestions, described below.
 
 If you searched, or if you’re filling an app, AuthPass asks **Share this
-login?** before it hands anything over. Compare **Saved for** with **Requesting
-app**, then tap **Share once**. If you don’t recognize the app, tap **Cancel**.
+login?** before it hands anything over. Check who gets it:
+
+* **In an app,** compare **Saved for** with **Requesting app**. Apps are shown by
+  their technical name, such as `com.example.app`.
+* **In a browser,** compare **Saved for** with **Website reported by the app**.
+  **Requesting app** is the browser itself.
+
+If they belong together, tap **Share once**. If you don’t recognize the app or
+the website, tap **Cancel**.
 
 {{render content=node.embed.figures.search /}}
 
@@ -82,12 +97,19 @@ offered.
 * **Nothing appears in Chrome.** Check **Autofill using another service** again
   and restart Chrome.
 * **Nothing appears in any app.** Open the AuthPass preferences and check that
-  **Use AuthPass for Android autofill** is still on. Some login forms don’t tell
-  Android which fields they use. Copy the password from AuthPass there.
+  **Use AuthPass for Android autofill** is still on.
+* **Nothing appears on one website or in one app.** AuthPass stays out of
+  websites without `https://`, web pages shown inside an app, and forms for
+  signing up or changing a password. If a website asks for the username first,
+  type it and go on to the password. Some login forms don’t tell Android which
+  fields they use. Copy the password from AuthPass there.
 * **Your login isn’t suggested.** Check that **Show matching accounts** is on and
-  compare the entry’s website with the address in the browser.
-* **“Remember this app” is missing.** Open the database in AuthPass and save any
-  changes, then try again. AuthPass can’t add the link to a read-only database.
+  compare the entry’s website with the address in the browser. Very long titles
+  and titles with `@`, `/` or `\` aren’t suggested either. **Search AuthPass**
+  still finds them.
+* **“Remember this app” is missing.** It’s only for apps, not for websites. Open
+  the database in AuthPass and save any changes, then choose **Search AuthPass**
+  again. AuthPass can’t add the link to a read-only database.
 
 Still stuck? Ask on the [forum](https://forum.authpass.app/c/user-help/5) and
 include your phone, Android version and the app or browser. Please leave out

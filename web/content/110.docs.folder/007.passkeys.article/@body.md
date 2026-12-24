@@ -30,7 +30,9 @@ separate from [Android autofill](/docs/android-autofill).
    choose to save the passkey another way first.
 4. Android may ask whether to use AuthPass for everything. You can choose to use
    it once.
-5. Unlock your database, or confirm with your fingerprint or screen lock.
+5. Unlock your database, or confirm with your fingerprint or screen lock. If
+   several databases are open, AuthPass asks **Save passkey in**. Pick one you
+   back up.
 
 AuthPass adds a new entry with the website and your account name. The website is
 told about the passkey only after your database is saved. If the database is in
