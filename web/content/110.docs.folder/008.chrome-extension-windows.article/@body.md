@@ -6,7 +6,7 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 
 * Windows 11 (64-bit) with [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) set up, for example with a PIN
 * Google Chrome, installed for all users
-* AuthPass for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe)
+* AuthPass for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). The version from the Microsoft Store can’t connect to Chrome yet.
 
 The installer isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
 
