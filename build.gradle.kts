@@ -41,7 +41,7 @@ repositories {
     mavenCentral()
 }
 
-val dc2fVersion = "0.3.2"
+val dc2fVersion = "0.3.3"
 val dc2fCommonVersion = "0.3.2"
 
 dependencies {
@@ -107,6 +107,8 @@ val renderSite by tasks.registering(JavaExec::class) {
     mainClass.set(application.mainClass)
     jvmArgs(application.applicationDefaultJvmArgs)
     environment("DC2F_ENV", "production")
+    // Never publish drafts, even if a preview left this set in the shell.
+    environment("DC2F_DRAFTS", "false")
     args("build")
 }
 
