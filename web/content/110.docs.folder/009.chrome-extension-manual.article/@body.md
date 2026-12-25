@@ -1,9 +1,9 @@
-The AuthPass extension isn’t in the Chrome Web Store yet. Until then you can download it and load it in Chrome yourself.
+The easiest way is to [add AuthPass from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). If you can’t use the store, you can download the extension and load it in Chrome yourself.
 
 <!--more-->
 
 !!! note "Chrome doesn’t update this copy"
-    AuthPass tells you when it’s out of date. Once the extension is in the Chrome Web Store, move to that version. It updates by itself.
+    AuthPass tells you when it’s out of date. The version from the Chrome Web Store updates by itself. If you installed the extension by hand earlier, [move to that version](#move-to-the-chrome-web-store-version).
 
 # Install it
 
@@ -34,9 +34,7 @@ Your connection to AuthPass stays.
 
 # Move to the Chrome Web Store version
 
-Once it’s available, this page links to it. Then:
-
 1. In AuthPass, open **Preferences → Chrome autofill** and choose **Disconnect Chrome**.
 2. Open `chrome://extensions`, remove the AuthPass extension and turn off **Developer mode**, unless you need it for another extension.
-3. Install the extension from the Chrome Web Store.
+3. [Add AuthPass from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli).
 4. Pair Chrome again.

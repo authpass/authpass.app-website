@@ -17,8 +17,7 @@ AuthPass then shows a code. If Chrome shows the same one, choose your databases 
 
 ## No AuthPass icon in Chrome?
 
-The extension isn’t in this Chrome profile. Add it to this profile, or switch to the one that has it.
-It isn’t in the Chrome Web Store yet, but you can [install it by hand](../chrome-extension-manual).
+The extension isn’t in this Chrome profile. [Add it from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli), or switch to the profile that has it.
 Then choose **Pair Chrome** in AuthPass again.
 
 <h2 id="download">Get AuthPass</h2>
