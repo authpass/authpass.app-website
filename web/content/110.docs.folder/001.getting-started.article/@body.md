@@ -1,34 +1,42 @@
-# Installation & Getting started 
+AuthPass keeps your passwords in an encrypted vault. This guide takes you from the download to your first saved login.
 
-First, start by installing AuthPass on your device.
+## Install AuthPass
 
-{{render content=rootNode.embed.references.storeBadges /}}
+[Choose your devices on the download page](/download/). It shows where to get AuthPass for each of them, and how to set them up together.
 
-* **Mac Desktop**: [Mac App Store](https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&at=11l8ru) or [check the releases](https://github.com/authpass/authpass/releases)
-* **Android**: [Google Play Store](https://play.google.com/store/apps/details?id=design.codeux.authpass&referrer=utm_source%3Dwebsite) or [F-Droid](https://f-droid.org/packages/design.codeux.authpass.fdroid/)
-  !!! hint
-      The play store version is very much preferable, as it is the version updated the earliest
-      and contains support for Google Drive and Dropbox.
-* **iOS (iPhone & iPad)**: [App Store](https://apps.apple.com/app/authpass-password-manager/id1479297675?ls=1&ct=website&at=11l8ru)
-* **Linux (Ubuntu, etc.)**: [Linux Installation guide](../install/linux-installation)
-* **Windows 10**: Download installer: [![AuthPass-setup-stable.exe](https://data.authpass.app/data/artifact.download/AuthPass-setup-stable.exe/shield)](https://data.authpass.app/data/artifact.download/AuthPass-setup-stable.exe)
+## Create your vault
 
-{{render content=rootNode.embed.references.storeBadges /}}
+1. Open AuthPass and choose **I’m all new! Get me started.**
+2. Give your vault a name.
+3. Pick a master password. Several random words are easy to remember and hard to guess.
 
-# Fill logins and use passkeys
+!!! warning "Write your master password down"
+    Nobody can restore it, and that includes us. Keep a copy on paper in a safe place.
 
-On Android, AuthPass can [fill logins in apps and browsers](../android-autofill)
-and [sign you in with passkeys](../passkeys).
+Do you already have a vault or a KeePass file (`.kdbx`)? Choose **Yes, open my passwords** instead.
 
-# Encryption / Security
+## Save your first login
 
-All passwords in AuthPass are fully encrypted. Your passwords **never** leave your device unencrypted and
-are always stored encrypted. Make sure to remember your password as it is not recoverable.
+1. Add a new entry and name it after the website.
+2. Enter your username and the address of the website. AuthPass needs the address to fill the login later.
+3. Type your password, or let AuthPass generate a new one.
+4. Save the entry.
 
-AuthPass itself has absolutely no server component, so it will never store your passwords on a server.
-But we **highly recommend using a cloud storage service** like Dropbox, Google Drive or (your own)
-Web DAV. This way your password files are always backed up when your devices crashes or gets otherwise
-corrupted.
+Start with the accounts you use most. You can add the others whenever you sign in to them.
 
-!!! warning
-    Do not store your password files locally on a mobile device without a backup! 
+## Let AuthPass fill your logins
+
+Choose the guide for your device:
+
+* [Android](/docs/android-autofill/)
+* [iPhone and iPad](/docs/#h-iphone)
+* [Mac](/docs/#h-mac)
+* [Chrome on Windows](/docs/chrome-extension-windows/)
+
+There is no autofill on Linux yet. You can copy the username and password from AuthPass there.
+
+## Keep a second copy
+
+If your vault is only on your phone and you lose the phone, the vault is gone too. Keep it in Google Drive, Dropbox, OneDrive, on a WebDAV server or in [AuthPass Cloud](/docs/authpass-cloud/). You can then [open it on your other devices](/docs/#h-sync) as well.
+
+Your vault is encrypted before it leaves your device. Read [how AuthPass protects your passwords](/docs/security/).

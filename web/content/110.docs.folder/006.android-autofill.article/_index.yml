@@ -1,6 +1,6 @@
 seo:
   title: 'Fill logins on Android with AuthPass'
-  description: 'Set up Android autofill, search your KeePass database from a login field and choose which logins AuthPass suggests.'
+  description: 'Set up Android autofill, search your vault from a login field and choose which logins AuthPass suggests.'
 date: 2026-12-24
 slug: android-autofill
 categories: ['Guide']

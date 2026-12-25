@@ -1,21 +1,23 @@
-# Forum
+## Ask in the forum
 
-The easiest way to get in [contact and talk about AuthPass is via our Forum](https://forum.authpass.app/).
+The [forum](https://forum.authpass.app/) is the best place for most questions. Others can answer too, and the next person finds the answer.
 
-* [Get Help](https://forum.authpass.app/c/user-help/5)
-* [Suggestion Features](https://forum.authpass.app/c/feature-discussions/7)
-* [Tell us about your experience](https://forum.authpass.app/c/experience/8)
+* [Get help](https://forum.authpass.app/c/user-help/5)
 * [Look up common problems](https://forum.authpass.app/c/user-help/common-error-messages-and-problems/10)
+* [Suggest a feature](https://forum.authpass.app/c/feature-discussions/7)
+* [Tell us about your experience](https://forum.authpass.app/c/experience/8)
 
-# Chat
+## Write an email
 
-Do you want to chat about AuthPass or need some help? 
-[join the AuthPass discord channel](https://discord.gg/Nuraxmc) to hang out ;-)
+* Help with AuthPass, or a security problem: <support@authpass.app>
+* Everything else: <hello@authpass.app>
 
-# Email Contact
+Say which device and version of AuthPass you use. Never send us your vault or your passwords.
 
-<script type="text/javascript">
-(function(d, src, c) { var t=d.scripts[d.scripts.length - 1],s=d.createElement('script');s.id='la_x2s6df8d';s.async=true;s.src=src;s.onload=s.onreadystatechange=function(){var rs=this.readyState;if(rs&&(rs!='complete')&&(rs!='loaded')){return;}c(this);};t.parentElement.insertBefore(s,t.nextSibling);})(document,
-'https://codeuxdesign.ladesk.com/scripts/track.js',
-function(e){ LiveAgent.createForm('t2qwu2rw', e); });
-</script>
+## Chat
+
+[Join the AuthPass server on Discord](https://discord.gg/Nuraxmc).
+
+## Report a bug
+
+If you use GitHub, [open an issue](https://github.com/authpass/authpass/issues) there.

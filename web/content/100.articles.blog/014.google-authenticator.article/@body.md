@@ -1,5 +1,5 @@
 If you already use Google Authenticator, you can add its time-based codes to
-your AuthPass database without setting up two-step verification again on each
+your AuthPass vault without setting up two-step verification again on each
 website. You’ll need two devices and **one account per export**.
 
 <!--more-->
@@ -9,8 +9,8 @@ website. You’ll need two devices and **one account per export**.
 Use the device running Google Authenticator to display the QR code. On a
 second device, open AuthPass for Android or iOS, version 1.9.9 or later.
 
-Anyone who can open the database will be able to generate the codes you add.
-If you share a database or prefer to keep your second factor separate from
+Anyone who can open the vault will be able to generate the codes you add.
+If you share a vault or prefer to keep your second factor separate from
 your passwords, keep that in mind when choosing where to store the code.
 
 ## 1. Export one account from Google Authenticator
@@ -25,10 +25,10 @@ your passwords, keep that in mind when choosing where to store the code.
 
 ## 2. Scan it into the matching AuthPass entry
 
-1. On the second device, unlock your database and open the login for the same website and username.
+1. On the second device, unlock your vault and open the login for the same website and username.
 2. Tap **Add Field** and choose **One Time Password (Time Based)**.
 3. Allow camera access if prompted, then point the camera at the export QR code.
-4. Save the database. The entry now shows a **One Time Token** and a countdown.
+4. Save the vault. The entry now shows a **One Time Token** and a countdown.
 
 ## 3. Check that it works
 

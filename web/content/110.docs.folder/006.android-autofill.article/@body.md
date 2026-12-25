@@ -42,7 +42,7 @@ Chrome’s setting, you find it in the same place in Chrome.
 Tap the username or password field. Android shows one of these:
 
 * **Search AuthPass** lets you find a login by title or username.
-* **Unlock AuthPass** appears when your databases are locked, or when you have to
+* **Unlock AuthPass** appears when your vaults are locked, or when you have to
   confirm again before filling.
 * **A matching login** appears if you switch on suggestions, described below.
 
@@ -82,7 +82,7 @@ on `https://www.example.com`. You can still find it with **Search AuthPass**.
 2. Tick **Remember this app for this login**.
 3. Tap **Share and remember**.
 
-The link is saved in the entry, so it syncs with your database. AuthPass still
+The link is saved in the entry, so it syncs with your vault. AuthPass still
 asks before each fill in an app.
 
 ## Choose how often you unlock
@@ -93,11 +93,11 @@ Two settings in the preferences decide this:
   unlocking again after you leave AuthPass. It starts at 1 minute. You can choose
   30 seconds, 5 minutes or **Ask every time**.
 * **Lock AuthPass after inactivity** starts at 5 minutes. Turning off the screen
-  always locks your databases.
+  always locks your vaults.
 
-## Leave a database out
+## Leave a vault out
 
-Open the **⋮** menu, tap the name of the open database and switch off
+Open the **⋮** menu, tap the name of the open vault and switch off
 **AutoFill**. Its logins and [passkeys](/docs/passkeys) are then no longer
 offered.
 
@@ -120,9 +120,9 @@ offered.
   and titles with `@`, `/` or `\` aren’t suggested either. **Search AuthPass**
   still finds them.
 * **“Remember this app” is missing.** It’s only for apps, not for websites. Open
-  the database in AuthPass and save any changes, then choose **Search AuthPass**
-  again. AuthPass can’t add the link to a read-only database.
+  the vault in AuthPass and save any changes, then choose **Search AuthPass**
+  again. AuthPass can’t add the link to a read-only vault.
 
 Still stuck? Ask on the [forum](https://forum.authpass.app/c/user-help/5) and
 include your phone, Android version and the app or browser. Please leave out
-passwords and database files.
+passwords and vault files.

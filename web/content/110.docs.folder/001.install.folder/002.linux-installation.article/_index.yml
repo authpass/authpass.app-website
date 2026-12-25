@@ -1,15 +1,10 @@
 seo:
   title: 'Install AuthPass on Linux'
-  description: 'Linux download and installation procedure.'
+  description: 'Install AuthPass on Debian, Ubuntu and Linux Mint with apt, or download a package for other distributions.'
 date: 2020-08-31
 categories: ['Documentation']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
 title: 'Install AuthPass on Linux'
-subTitle: 'Linux Setup'
+subTitle: 'With apt, or as a package'
 slug: linux-installation
-#embed:
-#  figures:
-#    fosshub:
-#      image: fosshub-download.svg
-#      inlineImage: true

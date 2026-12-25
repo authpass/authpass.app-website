@@ -1,104 +1,62 @@
-If you are not comfortable reliant on a third party hosting provider
-like Google Drive or Dropbox you can use WebDAV to either host it on
-your own or use a local provider to sync your password file
-across all your devices.
+You can keep your vault on your own Nextcloud or ownCloud server and open it on all your devices. AuthPass connects to it through WebDAV, which both servers include. It works everywhere except in the web app.
 
-# NextCloud / OwnCloud account
+The server only gets the encrypted vault. It can’t read your passwords.
 
-If you do not yet have a [NextCloud](https://nextcloud.com) server account, 
-check out <https://nextcloud.com/signup/> which provides an easy way
-to find a local provider for a free NextCloud service.
+## 1. Create an app password
 
-# Finding your WebDAV URL
+AuthPass needs a password for your server. In Nextcloud, create one only for AuthPass. You can remove it later without changing your main password, and you need it if you use two-factor sign-in.
 
-AuthPass uses WebDAV to communicate with your NextCloud instance.
+1. Sign in to Nextcloud in your browser.
+2. Open your personal settings and choose **Security**.
+3. At the bottom, enter a name such as `AuthPass` and create an app password.
+4. Leave the page open. Nextcloud shows this password only once.
 
-!!! cite "WebDAV"
-    Web Distributed Authoring and Versioning (WebDAV) is an open protocol
-    which adds simple file management operations on top of HTTP.
-    
-    [Read more on Wikipedia...](https://en.wikipedia.org/wiki/WebDAV)
+## 2. Find your WebDAV address
 
-AuthPass requires the endpoint used in your NextCloud account. To find
-it log in to your NextCloud web UI and click "Settings" in the bottom left
-corner of your NextCloud UI. When opening on a mobile device it is under the
-Burger menu/Drawer:
+In Nextcloud, open **Files**, then **Files settings** at the bottom left. Copy the whole address shown under **WebDAV**. It looks like this:
+
+```
+https://cloud.example.com/remote.php/dav/files/sam/
+```
+
+`sam` is the username here. The address has to end with yours.
 
 {{render content=node.embed.figures.webdavMobile/}}
 
-Select the full URL and copy it.
+The picture is from an older Nextcloud. Your settings can look different.
 
-# Opening a file from WebDAV in AuthPass
+## 3. Connect AuthPass
 
-Launch AuthPass to get to the "Load from WebDAV" dialog and "Login To WebDAV".
-Now you will see the following dialog:
+In AuthPass, choose **Load from WebDAV** and enter:
+
+* **URL:** the address you copied
+* **Username:** your username on the server
+* **Password:** the app password
 
 {{render content=node.embed.figures.webdavSettings/}}
 
-And fill out the form as described:
+## 4. Open your vault
 
-* Url: The WebDAV URL copied in the previously. For example:\
-  `https://nextcloud03.webo.hosting/remote.php/dav/files/`
-* Username: The username you use to login to your NextCloud.
-* Password: Your password for this user.
-
-Press **Ok** to continue and login to your WebDAV account.
-
-!!! warning "Note"
-    Please make sure that you use the **exact** URL as shown in the
-    settings dialog of NextCloud. It might differ from the example.
-    
-    For example it could include a different path, or include your
-    account name.
-
-# Select your kdbx file.
-
-If your login works correctly you will see a list of all folder and files in
-your root directory.
+AuthPass now lists the folders and files on your server. Go to your vault, a file that ends with `.kdbx`, and tap it.
 
 {{render content=node.embed.figures.webdavBrowser/}}
 
-Now you can navigate by tapping on your sub folders to locate your `kdbx` file.
+## Move a vault to your server
 
-# Creating a new password database file.
+If your vault is still on your device:
 
-If you do not yet have a kdbx file stored in your NextCloud drive
-you can start from scratch.
-
-On the initial screen of AuthPass select **"New to Keepass? Create a new Password Database"**.
-Now you will be prompted to enter a database name and your Master Password.
-
-!!! important
-    Make sure to create a memorable, but secure Master Password. Maybe choose
-    a password phrase with multiple words which is still easy to remember.
-
-After creating your new file you will see your fresh, empty, password list.
-From here you can manage your passwords, create new ones, etc.
-
-To store your passwords in your NextCloud open the AppBar menu and tap on
-the newly created password file.
-
-{{render content=node.embed.figures.appbarMenu/}}
-
-This will open the settings for your password database. To change how
-your password file is stored select the overflow menu from the "Path" row.
-
-It will show you different storage backends you can use to save your password database to.
+1. Open the vault, then tap its name in the **⋮** menu.
+2. In the row **Path**, open the menu and choose **WebDAV**.
+3. Connect as described above and pick a folder.
 
 {{render content=node.embed.figures.kdbxStorage/}}
 
-You can now select to store your passwords into NextCloud by choosing "WebDAV".
-If you have not yet configured your WebDAV storage you will get a settings
-dialog where you have to enter WebDAV URL and username and password. 
-See the beginning of this page on how to find your WebDAV url and configure
-everything.
+AuthPass copies the vault there and opens the copy. The old file stays on your device. Don’t keep using it, or you end up with two different vaults.
 
-After successfully logging in you can choose a new location for your kdbx file.
-Once you have confirmed the location AuthPass will copy your password database
-into the specified location and reopen it.
+## If something goes wrong
 
-!!! success
-    Congratulations, you have successfully saved your kdbx database files into
-    your own NextCloud instance.
+* **AuthPass can’t sign in.** Check that the address ends with your username, and that you used the app password.
+* **You don’t see your vault.** Check in the browser that the file is in the same account.
+* **You changed the vault on two devices.** AuthPass merges the changes when it saves.
 
-If you have any problems during this process, don't hesitate to [contact us](/docs/contact)!
+Still stuck? [Ask in the forum](https://forum.authpass.app/c/user-help/5) or [write to us](/docs/contact/).

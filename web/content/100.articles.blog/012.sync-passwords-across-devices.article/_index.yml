@@ -6,6 +6,7 @@ categories: ['Product']
 author: 'Herbert Poul'
 teaser: devices-unsplash.jpg
 title: 'Synchronize your passwords across all your devices'
+slug: synchronize-your-passwords-across-all-your-devices
 #mainImageOverride: './merge-confirmation.png'
 embed:
   figures:
@@ -34,6 +35,6 @@ embed:
       image: ./06-authpass-list.png
       resize: { width: 400, fillType: Fit }
     choosePassword:
-      title: 'Create password database with new master password'
+      title: 'Create a vault with a new master password'
       image: ./07-authpass-choose-password.png
       resize: { width: 400, fillType: Fit }

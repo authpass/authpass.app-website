@@ -1,5 +1,5 @@
 The latest release of AuthPass includes an easy and seamless way to synchronize
-your passwords between all your devices for free using AuthPass Cloud. 
+your passwords between all your devices using AuthPass Cloud. 
 
 <!--more-->
 
@@ -14,7 +14,7 @@ Just go ahead and select *Yes, open my passwords* for now. This way you get to t
 
 {{render content=node.embed.figures.selectSource /}}
 
-AuthPass offers a lot of ways to access your password databases. But the easiest way is to use *AuthPass Cloud*.
+AuthPass offers a lot of ways to access your vaults. But the easiest way is to use *AuthPass Cloud*.
 Select the button for *AuthPass Cloud*. If you have not authenticated before you will get the following screen:
 
 {{render content=node.embed.figures.cloudAuth /}}
@@ -34,21 +34,21 @@ just confirm your email address by solving a captcha.
 {{render content=node.embed.figures.confirmEmail /}}
 
 After confirming your email address go back to AuthPass and you should already be
-authenticated. In the next step AuthPass will load all your available password databases.
+authenticated. In the next step AuthPass will load all your available vaults.
 
-If you singed up new, you will not have any files so an empty list is displayed.
+If you’re new, you will not have any files so an empty list is displayed.
 
 Now create a new file by pressing the <kbd>+</kbd> floating action button in the bottom right.
 
 {{render content=node.embed.figures.fileList /}}
 
-And now finally choose a secure master password for your databases. 
-As always, this password is used to securely encrypt your whole password database 
+And now finally choose a secure master password for your vaults. 
+As always, this password is used to securely encrypt your whole vault 
 on the client side. 
 
 !!! warning "Remember your password"
     The server will never receive anything unencrypted and has no way
-    to read your password database. So make sure to remember your password!
+    to read your vault. So make sure to remember your password!
 
 {{render content=node.embed.figures.choosePassword /}}
 
@@ -56,11 +56,11 @@ on the client side.
     The encryption is only as good as your master password. So be sure to use a
     secure password at all times.
 
-Now you can create your passwords in this newly created password database. Every time
+Now you can create your passwords in this newly created vault. Every time
 to save it, it will be synchronized into the *AuthPass Cloud*.
 
 To open it on all your other devices, simply repeat the first steps to confirm
-your email address. Afterwards you will see the password database and can open it
+your email address. Afterwards you will see the vault and can open it
 from all other devices.
 
 !!! hint "Access in your browser"

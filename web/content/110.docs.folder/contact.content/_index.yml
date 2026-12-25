@@ -1,3 +1,6 @@
 seo:
-  title: 'Contact Us'
-  description: 'Get in contact with AuthPass or join our community.'
+  title: 'Contact'
+  description: 'Ask in the forum, chat with us or write an email.'
+renderPathAliases:
+  # The page about AuthPass was here until 2.0.0.
+  - docs/about-authpass-password-manager/

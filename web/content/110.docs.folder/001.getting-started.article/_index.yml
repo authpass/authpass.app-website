@@ -1,9 +1,10 @@
 seo:
   title: 'Getting started with AuthPass'
-  description: 'First steps with using AuthPass to manage your passwords.'
+  description: 'Install AuthPass, create your vault, save your first login and keep a second copy.'
 date: 2020-04-18
 categories: ['Product']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
 title: 'Getting started'
-subTitle: 'Install & Basics'
+slug: getting-started
+subTitle: 'Your vault and your first login'

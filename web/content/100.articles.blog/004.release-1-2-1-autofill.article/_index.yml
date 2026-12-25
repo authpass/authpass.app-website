@@ -6,6 +6,7 @@ categories: ['Product']
 author: 'Herbert Poul'
 teaser: password-background.png
 title: 'Android Password Autofill, WebDav (OwnCloud, NextCloud)'
+slug: android-password-autofill-webdav-owncloud-nextcloud
 mainImageOverride: 'authpass-autofill-android-screenshot.png'
 embed:
   figures:
