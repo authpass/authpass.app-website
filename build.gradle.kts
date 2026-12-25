@@ -41,7 +41,7 @@ repositories {
     mavenCentral()
 }
 
-val dc2fVersion = "0.3.3"
+val dc2fVersion = "0.3.4"
 val dc2fCommonVersion = "0.3.2"
 
 dependencies {
