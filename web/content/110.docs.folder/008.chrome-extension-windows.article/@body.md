@@ -16,7 +16,7 @@ Open your database in AuthPass. Then choose **Preferences** in the menu at the t
 
 {{render content=node.embed.figures.connect/}}
 
-If you don’t have the extension yet, [install it by hand](../chrome-extension-manual). It isn’t in the Chrome Web Store yet.
+If you don’t have the extension yet, [add it from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli).
 
 # 2. Pair Chrome
 
@@ -84,7 +84,7 @@ Before you uninstall AuthPass or move the portable version, choose **Disconnect 
 Click **Pair Chrome** again, then **Compare codes** in Chrome within 90 seconds.
 
 **“This version of the AuthPass extension can’t pair with AuthPass any more”**\
-[Update the extension](../chrome-extension-manual#update-it), then pair again.
+You probably installed the extension by hand. [Move to the Chrome Web Store version](../chrome-extension-manual#move-to-the-chrome-web-store-version), which Chrome keeps up to date.
 
 **Chrome says “Update required”**\
 Your AuthPass is older than the extension. [Install the newest version](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe), then pair again.
