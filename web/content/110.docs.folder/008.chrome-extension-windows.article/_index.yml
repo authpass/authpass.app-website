@@ -11,7 +11,7 @@ subTitle: 'Connect the AuthPass extension to your vault'
 embed:
   figures:
     connect:
-      title: 'Preferences → AutoFill in AuthPass'
+      title: 'Settings → AutoFill in AuthPass'
       image: ./connect.png
     chromeCode:
       title: 'Chrome shows a code after you click Compare codes'

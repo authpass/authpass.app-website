@@ -45,7 +45,7 @@ AuthPass now lists the folders and files on your server. Go to your vault, a fil
 
 If your vault is still on your device:
 
-1. Open the vault, then tap its name in the **⋮** menu.
+1. Open the vault, then **Settings**. Near the end, tap **Details of** followed by the vault’s name. Before AuthPass 2.0.0, tap the vault’s name in the **⋮** menu.
 2. In the row **Path**, open the menu and choose **WebDAV**.
 3. Connect as described above and pick a folder.
 

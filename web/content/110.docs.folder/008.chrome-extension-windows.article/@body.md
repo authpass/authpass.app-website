@@ -12,7 +12,7 @@ The installer isn’t signed yet, so Windows shows a warning. Choose **More info
 
 ## 1. Open the Chrome settings in AuthPass
 
-Open your vault in AuthPass. Then choose **Preferences** in the menu at the top right, and **AutoFill**.
+Open your vault in AuthPass. Then choose **Settings**, and **AutoFill**. Before AuthPass 2.0.0, this screen is called **Preferences** and opens from the **⋮** menu.
 
 {{render content=node.embed.figures.connect/}}
 
@@ -69,7 +69,7 @@ Chrome access is locked after each start. Fill a login as usual. AuthPass then a
 
 ## Change or remove the connection
 
-Go back to **Preferences → AutoFill** in AuthPass.
+Go back to **Settings → AutoFill** in AuthPass.
 
 {{render content=node.embed.figures.paired/}}
 
