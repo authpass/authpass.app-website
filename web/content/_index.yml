@@ -1,11 +1,11 @@
-name: 'AuthPass.app Password Manager'
-navBar:
-  logo: website-header.png
+name: 'AuthPass'
 config:
-  logo: website-header.png
+  logo: authpass-icon.png
+  socialImage: social-card.png
   url:
     protocol: 'https'
     host: 'authpass.app'
+  # The .ico comes first for old browsers. All of them show the simpler key.
   favicons:
     - image: './favicon.ico'
     - image: './favicon-32x32.png'
@@ -18,52 +18,143 @@ storeUrls:
   android: 'https://play.google.com/store/apps/details?id=design.codeux.authpass&referrer=utm_source%3Dwebsite'
   macos: 'https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&ct=website&at=11l8ru'
 
+# Shown on the download page. Compare them with the stores after each release.
+releasesChecked: '25 December 2026'
+releases:
+  play:
+    version: '1.10.0'
+    note: '25 December 2026'
+  fdroid:
+    version: '1.9.10'
+    note: 'behind Google Play'
+  ios:
+    version: '1.9.13'
+    note: '21 December 2026'
+  macStore:
+    version: '1.9.13'
+    note: '22 December 2026'
+  github:
+    version: '1.9.14'
+    note: '21 December 2026'
+  windowsStore:
+    version: '1.10.0'
+    note: '25 December 2026'
+  windows:
+    version: '1.10.0'
+    note: '25 December 2026'
+  chocolatey:
+    version: '1.9.14'
+    note: 'before 1.10.0'
+  apt:
+    version: '1.10.0'
+    note: 'newest on Linux'
+  flathub:
+    version: '1.9.11'
+    note: 'February 2024'
+  snap:
+    version: '1.9.7'
+    note: 'June 2022'
+  web:
+    version: '1.10.0'
+    note: 'nothing to install'
+  chrome:
+    version: '0.6.0'
+    note: '25 December 2026'
+
 embed:
   references:
+    # Older blog posts include this.
     storeBadges: /partials/store-badges
 
-footerMenu:
-  - name: 'Project'
-    children:
-      - name: 'Home'
-        ref: '/'
-      - name: 'Blog & News'
-        ref: '/articles'
-      - name: 'Release history'
-        ref: '/docs/release-history'
-      - name: 'Documentation & Help'
-        ref: '/docs'
-      - name: 'Stay connected: Newsletter'
-        ref: '/docs/newsletter'
-      - name: 'RSS feed'
-        url: https://authpass.app/articles/feed-rss.xml
-  - name: 'Social'
-    children:
-      - name: 'Forum'
-        url: https://forum.authpass.app/
-      - name: 'Facebook'
-        url: https://facebook.com/AuthPass
-      - name: 'Twitter'
-        url: https://twitter.com/AuthPass
-      - name: 'GitHub'
-        url: https://github.com/authpass/authpass
-      - name: 'Discord Chat'
-        url: https://discord.gg/Nuraxmc
-  - name: 'Legal'
-    children:
-      - name: 'Privacy Policy'
-        ref: '/legal/privacy-policy'
-      - name: 'Terms and Conditions'
-        ref: '/legal/terms-and-conditions'
 mainMenu:
-  - name: 'Home'
-    ref: '/'
+  - name: 'Download'
+    ref: '/download'
+  - name: 'Security'
+    ref: '/docs/security'
+  - name: 'Help'
+    ref: '/docs'
   - name: 'Blog'
     ref: '/articles'
-  - name: 'Docs/Help'
-    ref: '/docs'
   - name: 'Forum'
     url: https://forum.authpass.app/
 
-headInject: |
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik&amp;display=swap">
+# The groups of the help page. A guide shows the others in its group beside its text.
+helpTopics:
+  - id: t-setup
+    name: 'Set up'
+    children:
+      - name: 'Getting started'
+        ref: '/docs/getting-started'
+      - name: 'Install on Windows'
+        ref: '/docs/install/windows-installation'
+      - name: 'Install on Linux'
+        ref: '/docs/install/linux-installation'
+  - id: t-fill
+    name: 'Fill logins'
+    children:
+      - name: 'Android'
+        ref: '/docs/android-autofill'
+      - name: 'iPhone and iPad'
+        url: '/docs/#h-iphone'
+      - name: 'Mac'
+        url: '/docs/#h-mac'
+      - name: 'Chrome on Windows'
+        ref: '/docs/chrome-extension-windows'
+      - name: 'Connect Chrome'
+        ref: '/docs/chrome-autofill'
+      - name: 'Extension by hand'
+        ref: '/docs/chrome-extension-manual'
+  - id: t-codes
+    name: 'Passkeys and codes'
+    children:
+      - name: 'Passkeys on Android'
+        ref: '/docs/passkeys'
+      - name: 'Google Authenticator'
+        ref: '/articles/google-authenticator'
+  - id: t-sync
+    name: 'Sync and share'
+    children:
+      - name: 'AuthPass Cloud'
+        ref: '/docs/authpass-cloud'
+      - name: 'Sync with AuthPass Cloud'
+        ref: '/articles/sync-passwords-across-devices'
+      - name: 'Nextcloud and WebDAV'
+        ref: '/docs/store-passwords-nextcloud'
+
+footerMenu:
+  - name: 'AuthPass'
+    children:
+      - name: 'Download'
+        ref: '/download'
+      - name: 'What works where'
+        url: '/download/#matrix'
+      - name: 'Security'
+        ref: '/docs/security'
+      - name: 'Release history'
+        ref: '/docs/release-history'
+      - name: 'Blog'
+        ref: '/articles'
+      - name: 'Newsletter'
+        ref: '/docs/newsletter'
+  - name: 'Help'
+    children:
+      - name: 'All help topics'
+        ref: '/docs'
+      - name: 'Forum'
+        url: https://forum.authpass.app/
+      - name: 'Contact'
+        ref: '/docs/contact'
+      - name: 'Discord'
+        url: https://discord.gg/Nuraxmc
+  - name: 'Take part'
+    children:
+      - name: 'Source code'
+        url: https://github.com/authpass/authpass
+      - name: 'Translate'
+        url: https://translate.authpass.app/
+      - name: 'Support AuthPass'
+        ref: '/docs/support-authpass'
+      - name: 'Privacy policy'
+        ref: '/legal/privacy-policy'
+      - name: 'Terms'
+        ref: '/legal/terms-and-conditions'

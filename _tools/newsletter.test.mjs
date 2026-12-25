@@ -51,7 +51,7 @@ test('a signup is sent once and asks for confirmation', async () => {
     assert.equal(result.calls[0].credentials, 'omit');
     assert.equal(result.calls[0].body.source, result.form);
     assert.match(result.status.textContent, /check your inbox/);
-    assert.deepEqual([...result.classes], ['has-text-success-dark']);
+    assert.deepEqual([...result.classes], []);
     assert.equal(result.resets, 1);
     assert.equal(result.button.disabled, false);
 });
@@ -60,7 +60,7 @@ test('a rejected address asks the visitor to check it', async () => {
     const errors = { EMAIL: 'Invalid' };
     const result = await submit(() => ({ ok: false, json: async () => ({ success: false, errors }) }));
     assert.match(result.status.textContent, /check your email address/);
-    assert.deepEqual([...result.classes], ['has-text-danger-dark']);
+    assert.deepEqual([...result.classes], ['failed']);
     assert.equal(result.resets, 0);
     assert.equal(result.button.disabled, false);
 });
@@ -74,7 +74,7 @@ test('a failed signup keeps the address and says so', async () => {
     for (const answer of answers) {
         const result = await submit(answer);
         assert.match(result.status.textContent, /did not work/);
-        assert.deepEqual([...result.classes], ['has-text-danger-dark']);
+        assert.deepEqual([...result.classes], ['failed']);
         assert.equal(result.resets, 0);
         assert.equal(result.button.disabled, false);
     }

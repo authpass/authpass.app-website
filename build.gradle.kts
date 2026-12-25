@@ -110,6 +110,12 @@ val renderSite by tasks.registering(JavaExec::class) {
     // Never publish drafts, even if a preview left this set in the shell.
     environment("DC2F_DRAFTS", "false")
     args("build")
+    // dc2f keeps using compiled styles and scripts while main.scss and main.js
+    // have the same size, and doesn't look at the files main.scss includes.
+    doFirst {
+        delete(".dc2f/cache/dc2f-assetpipeline")
+        delete(fileTree(".dc2f/cache/file") { include("assetPipeline_*/**") })
+    }
 }
 
 tasks.test {

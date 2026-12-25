@@ -1,0 +1,208 @@
+// Guides, blog posts and other pages written in Markdown.
+.read {
+  padding-block: 36px 88px;
+
+  > article {
+    max-width: 720px;
+  }
+  .txt {
+    margin-top: 24px;
+  }
+}
+.art {
+  padding-bottom: 88px;
+
+  &.no-side {
+    grid-template-columns: minmax(0, 720px) minmax(200px, 1fr);
+  }
+
+  // Grid would let a wide picture or command push the column open.
+  > article {
+    min-width: 0;
+  }
+}
+.side .hd {
+  color: var(--text);
+}
+.byline {
+  color: var(--text2);
+}
+.crumb + h1 + .byline {
+  margin-top: -4px;
+}
+
+.txt {
+  overflow-wrap: break-word;
+
+  h1 {
+    margin-top: 46px;
+    font-size: 1.75rem;
+  }
+  h3 {
+    margin-top: 32px;
+  }
+  :is(h1, h2, h3, h4) + * {
+    margin-top: 10px;
+  }
+  .md-anchor {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  ul ul,
+  ul ol,
+  ol ul {
+    margin-top: 4px;
+  }
+  ul ul {
+    list-style: disc;
+    padding-left: 1.2em;
+  }
+  ol li > :is(p, pre, figure, .adm-block) {
+    margin-top: 10px;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  figure {
+    margin-top: 28px;
+
+    img {
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    figcaption h4 {
+      margin-top: 10px;
+      color: var(--text2);
+      font-size: 0.97rem;
+      font-weight: 400;
+      line-height: 1.45;
+      max-width: 60ch;
+    }
+  }
+  pre code {
+    font-size: 1em;
+  }
+  :not(pre) > code {
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+    background: var(--panel);
+    overflow-wrap: anywhere;
+  }
+  blockquote {
+    margin-inline: 0;
+    padding-left: 20px;
+    border-left: 3px solid var(--line);
+    color: var(--text2);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 9px 16px 9px 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  > :first-child {
+    margin-top: 0;
+  }
+}
+.crumb + h1 ~ .txt {
+  margin-top: 24px;
+}
+
+.comments {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+
+  iframe {
+    width: 100%;
+    // The forum sends a light page.
+    color-scheme: light;
+  }
+}
+
+.posts {
+  padding: 16px 0 88px;
+
+  > li {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 68ch);
+    gap: 8px 48px;
+    align-items: start;
+    padding: 32px 0;
+    border-top: 1px solid var(--line);
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+}
+.post-title {
+  margin: 4px 0 8px;
+  font-size: 1.4rem;
+
+  a {
+    color: var(--text);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+  }
+}
+
+.newsletter-form {
+  max-width: 440px;
+
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  input[type="email"] {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--outline);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+  }
+  .btn {
+    margin-top: 14px;
+  }
+  [role="status"] {
+    margin-top: 14px;
+    font-weight: 600;
+
+    &.failed {
+      color: var(--warn);
+    }
+  }
+}
+
+@media (max-width: 1240px) {
+  .art.no-side {
+    grid-template-columns: minmax(0, 720px);
+  }
+}
+@media (max-width: 719px) {
+  .posts > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+}

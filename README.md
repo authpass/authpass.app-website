@@ -16,6 +16,10 @@ The server watches `web/content` for changes. Restart it after editing the
 Kotlin types or theme in `src/main/kotlin/app/authpass/website`. Run
 `npm run build` after changing `web/src` to refresh the bundled JavaScript.
 
+`serve` can keep old styles after you change a file that `main.scss` includes,
+because dc2f only looks at the size of `main.scss`. Stop it and delete
+`.dc2f/cache` then. The production build does this by itself.
+
 ## Choosing the dc2f version
 
 The default build resolves dc2f from Maven Central. The core library and
@@ -44,12 +48,28 @@ npm test
 
 `npm test` rebuilds the JavaScript, generates `public/` in production mode
 and runs the Gradle tests against that output. The tests check the editable
-schema, sitemap, internal links, canonical URLs, asset integrity and Apple
-download badges. Commit the rebuilt `src/main/resources/theme/script/main.js`
+schema, sitemap, internal links, canonical URLs, asset integrity and old
+addresses. Commit the rebuilt `src/main/resources/theme/script/main.js`
 when it changes. CI checks it against the webpack output.
 
 Run `DRY_RUN=1 _tools/build_and_deploy.sh` to exercise the same build and
 checks as deployment without syncing files or purging the cache.
+
+## Design and version numbers
+
+The theme is in `WebsiteTheme.kt` and `src/main/resources/theme`. Icons and the
+logo come from `theme/icons.svg`. The pages Home, Download and Help are Pebble
+templates (`@body.peb`) in `web/content`; everything else is Markdown.
+
+Version numbers and dates on the download page come from `releases` in
+`web/content/_index.yml`. Compare them with the stores after each release and
+change `releasesChecked`. Texts that say which version a feature needs are in
+the Download and Help pages.
+
+Markdown links use folder names (`/articles/release-1-9-13`). Pebble pages use
+public addresses (`/articles/authpass-1-9-13/`). An address that was public once
+belongs in `src/test/resources/addresses.txt` and has to keep working. Use
+`renderPathAliases` when a page moves.
 
 ## Release history and drafts
 

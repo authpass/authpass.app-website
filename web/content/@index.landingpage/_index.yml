@@ -1,6 +1,3 @@
 seo:
-  title: 'AuthPass - Password Manager'
-  description: 'AuthPass - KeePass compatible Password Manager based on Flutter. For mobile and desktop.'
-embed:
-  references:
-    storeBadges: /partials/store-badges
+  title: 'Free, open source password manager'
+  description: 'Free, open source password manager for Android, iPhone, Mac, Windows and Linux. Fill logins, keep passkeys and one-time codes, and sync your vault with AuthPass Cloud or storage you already use.'
