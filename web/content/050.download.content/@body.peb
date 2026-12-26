@@ -81,7 +81,7 @@
             <tbody>
               <tr><th scope="row">Dropbox</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
               <tr><th scope="row">Nextcloud, WebDAV</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
-              <tr><th scope="row">Google Drive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="u mine d-windows">Unclear</td><td class="u mine d-linux">Unclear</td></tr>
+              <tr><th scope="row">Google Drive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
               <tr><th scope="row">OneDrive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
               <tr><th scope="row">AuthPass Cloud (beta)</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
             </tbody>
@@ -257,7 +257,7 @@ sudo apt-get install authpass</pre>
           <tr><th scope="row">Dropbox</th>
             <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
           <tr><th scope="row">Google Drive</th>
-            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w u">Not confirmed</td><td class="c-l u">Not confirmed</td><td class="c-b n">No</td></tr>
+            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr><th scope="row">OneDrive</th>
             <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr><th scope="row">AuthPass Cloud <small>Beta</small></th>

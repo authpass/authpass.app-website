@@ -30,7 +30,9 @@ The [privacy policy](/legal/privacy-policy) has the details.
 
 ## Who checked it
 
-The [source code of the app](https://github.com/authpass/authpass) is public, and so is the code that [reads and encrypts vaults](https://github.com/authpass/kdbx.dart). Anyone can read both. No independent security audit of AuthPass has been published.
+The [source code of the app](https://github.com/authpass/authpass) is public, and so is the code that [reads and encrypts vaults](https://github.com/authpass/kdbx.dart). Anyone can read both.
+
+We use AI tools to look for security problems in the code. No independent security company has audited AuthPass.
 
 ## If AuthPass ever goes away
 
