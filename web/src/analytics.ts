@@ -76,8 +76,9 @@ export function startAnalytics() {
         // A simple cross-origin POST works on navigation. No cookies, referrer,
         // fingerprinting script, custom visitor ID or response access.
         void fetch(endpoint, {
+            // Browsers refuse no-cors together with redirect: 'error'.
             method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true,
-            redirect: 'error', referrerPolicy: 'no-referrer', body
+            referrerPolicy: 'no-referrer', body
         }).catch(() => {});
     }
     send({});
