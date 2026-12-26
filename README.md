@@ -107,6 +107,16 @@ launch clicks are measured here only. Keep site 2 for the native app.
 Run `npm test` to exercise the compiled bundle with a simulated browser and
 check the generated pages. Never send test events to the production property.
 
+## Preview at https://authpass-new.codeux.design/
+
+```bash
+_tools/deploy_preview.sh
+```
+
+This uploads the site as it is in your checkout. The preview needs a password
+and stays out of search engines. Forum comments and statistics only work on
+authpass.app.
+
 ## Deploying to https://authpass.app/
 
 ```bash

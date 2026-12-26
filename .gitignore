@@ -40,3 +40,4 @@ local.properties
 /_tools/secrets/github-pages-deploy-key_id_rsa
 /_tools/secrets/github-pages-deploy-key_id_rsa.pub
 /tmp
+/preview-login.txt
