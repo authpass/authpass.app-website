@@ -42,6 +42,13 @@ test('no tracking on other origins, error pages, embedded pages or privacy signa
     }
 });
 
+test('browsers accept the request', () => {
+    // With no-cors, any other redirect mode makes fetch fail before it sends anything.
+    const [call] = render().calls;
+    assert.equal(call.mode, 'no-cors');
+    assert.ok(call.redirect === undefined || call.redirect === 'follow');
+});
+
 test('one clean view and bounded destinations from nested links', () => {
     const { calls, click } = render({
         path: '/docs/release-history/?private#secret', search: '?utm_source=newsletter&code=private',
