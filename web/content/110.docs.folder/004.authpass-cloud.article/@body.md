@@ -41,4 +41,8 @@ An open email shows which address it was sent to and which entry the address bel
 
 {{render content=node.embed.figures.read/}}
 
+## Sign out
+
+Choose **Mail**, then **Sign out** in the menu at the top right. This only affects the device you’re using. Your mail and vaults stay in AuthPass Cloud. To read your mail, or to open and save those vaults on this device, sign in again with a new link.
+
 Do you have a question? [Ask in the forum](https://forum.authpass.app/) or [write to us](/docs/contact/).
