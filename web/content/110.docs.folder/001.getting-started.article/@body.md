@@ -6,21 +6,29 @@ AuthPass keeps your passwords in an encrypted vault. This guide takes you from t
 
 ## Create your vault
 
-1. Open AuthPass and choose **I’m all new! Get me started.**
+1. Open AuthPass and choose **Create a vault**.
+
+{{render content=node.embed.figures.setup /}}
+
 2. Give your vault a name.
-3. Pick a master password. Several random words are easy to remember and hard to guess.
+3. Pick a master password and enter it twice. Several random words are easy to remember and hard to guess.
+4. Tap **Create vault**.
+
+{{render content=node.embed.figures.create /}}
 
 !!! warning "Write your master password down"
     Nobody can restore it, and that includes us. Keep a copy on paper in a safe place.
 
-Do you already have a vault or a KeePass file (`.kdbx`)? Choose **Yes, open my passwords** instead.
+Do you already have a vault or a KeePass file (`.kdbx`)? Choose **Open an existing vault** instead.
 
 ## Save your first login
 
-1. Add a new entry and name it after the website.
+1. Choose **New entry** and name it after the website.
 2. Enter your username and the address of the website. AuthPass needs the address to fill the login later.
 3. Type your password, or let AuthPass generate a new one.
 4. Save the entry.
+
+{{render content=node.embed.figures.entry /}}
 
 Start with the accounts you use most. You can add the others whenever you sign in to them.
 

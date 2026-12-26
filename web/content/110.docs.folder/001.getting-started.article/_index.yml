@@ -8,3 +8,17 @@ teaser: authpass-platform-composition.png
 title: 'Getting started'
 slug: getting-started
 subTitle: 'Your vault and your first login'
+embed:
+  figures:
+    setup:
+      title: 'AuthPass when you open it for the first time'
+      image: ./setup.png
+      resize: { width: 720, fillType: Fit }
+    create:
+      title: 'Name your vault and choose a master password'
+      image: ./create.png
+      resize: { width: 720, fillType: Fit }
+    entry:
+      title: 'A login in AuthPass. Tap a part of the key to copy it.'
+      image: ./entry.png
+      resize: { width: 720, fillType: Fit }

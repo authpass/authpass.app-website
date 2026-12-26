@@ -23,17 +23,11 @@ embed:
       title: 'The WebDAV settings in AuthPass'
       image: ./webdav-settings.png
       resize:
-        width: 300
-        fillType: Fit
-    webdavBrowser:
-      title: 'The files on your server'
-      image: ./nextcloud-webdav-browser.png
-      resize:
-        width: 200
+        width: 720
         fillType: Fit
     kdbxStorage:
       title: 'Choose where to keep your vault'
       image: ./kdbx-storage-backends.png
       resize:
-        width: 200
+        width: 720
         fillType: Fit

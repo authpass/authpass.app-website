@@ -1,73 +1,46 @@
-The latest release of AuthPass includes an easy and seamless way to synchronize
-your passwords between all your devices using AuthPass Cloud. 
+AuthPass Cloud keeps your vault in sync, so you can open it on your phone, your computer and in the browser.
 
 <!--more-->
 
-## Sign up for AuthPass Cloud
+Your vault is encrypted on your device before it’s uploaded. The server stores it, but nobody there can read your passwords.
 
-To make accessing your files easier and avoid abuse it is required to sign in with your email address.
-If this is the first time to launch **AuthPass** you will be greeted with the following Welcome Screen:
+!!! note "AuthPass Cloud is in beta"
+    Keep a copy of your vault somewhere else too.
 
-{{render content=node.embed.figures.authPassWelcome /}}
+## 1. Sign in
 
-Just go ahead and select *Yes, open my passwords* for now. This way you get to the default home screen.
+1. In AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. If you already use AuthPass, you find **Open another vault** near the end of **Settings**.
+2. Choose **AuthPass Cloud**.
 
-{{render content=node.embed.figures.selectSource /}}
+{{render content=node.embed.figures.where /}}
 
-AuthPass offers a lot of ways to access your vaults. But the easiest way is to use *AuthPass Cloud*.
-Select the button for *AuthPass Cloud*. If you have not authenticated before you will get the following screen:
+3. Tap **Login to AuthPass Cloud** and enter your email address.
+4. Open the link in the email you get and confirm that you’re a person. You can do that on another device. Keep AuthPass open meanwhile.
 
-{{render content=node.embed.figures.cloudAuth /}}
+{{render content=node.embed.figures.email /}}
 
-Now just tap the **Login** Button and enter your email address in the following screen.
+AuthPass then shows your vaults in AuthPass Cloud. The list is empty at first.
 
-{{render content=node.embed.figures.cloudSignUp /}}
+## 2. Create a vault there
 
-After you entered your email address you will receive an email containing a link.
-Keep the AuthPass app open on this screen in the background and open the email.
-You do not have to open the email on the same device as you are using AuthPass. 
+1. Tap **+** below the list.
+2. Give the vault a name and enter a master password twice.
+3. Tap **Create vault**.
 
-For example if you installed AuthPass on your smartphone you can just as well open
-the email on your desktop app. You will be redirected to a website where you have
-just confirm your email address by solving a captcha.
+{{render content=node.embed.figures.create /}}
 
-{{render content=node.embed.figures.confirmEmail /}}
+!!! warning "Write your master password down"
+    Nobody can reset it, and that includes us. Keep a copy on paper in a safe place.
 
-After confirming your email address go back to AuthPass and you should already be
-authenticated. In the next step AuthPass will load all your available vaults.
+From now on, AuthPass uploads the vault every time you save.
 
-If you’re new, you will not have any files so an empty list is displayed.
+**Do you have a vault on your device already?** Open it, then choose **Settings**. Near the end, tap **Details of** followed by its name. In the row **Path**, open the menu and choose **AuthPass Cloud**.
 
-Now create a new file by pressing the <kbd>+</kbd> floating action button in the bottom right.
+## 3. Open it on your other devices
 
-{{render content=node.embed.figures.fileList /}}
+Install [AuthPass](/download/) there and sign in the same way with the same email address. Then choose your vault from the list and enter its master password.
 
-And now finally choose a secure master password for your vaults. 
-As always, this password is used to securely encrypt your whole vault 
-on the client side. 
+If two devices change the vault, AuthPass merges the changes when it saves.
 
-!!! warning "Remember your password"
-    The server will never receive anything unencrypted and has no way
-    to read your vault. So make sure to remember your password!
-
-{{render content=node.embed.figures.choosePassword /}}
-
-!!! warning "Use a secure password"
-    The encryption is only as good as your master password. So be sure to use a
-    secure password at all times.
-
-Now you can create your passwords in this newly created vault. Every time
-to save it, it will be synchronized into the *AuthPass Cloud*.
-
-To open it on all your other devices, simply repeat the first steps to confirm
-your email address. Afterwards you will see the vault and can open it
-from all other devices.
-
-!!! hint "Access in your browser"
-    You can also open your files in every browser. Just head to
-    <https://web.authpass.app/> and login the same way.
-
-    If you access <https://web.authpass.app/> from a foreign computer, make sure to
-    use an [incognito mode](https://support.google.com/chrome/answer/95464)! 
-    This way nothing will remain in the browser. Otherwise, just log out of
-    AuthPass Cloud.
+!!! hint "In the browser"
+    You can also open your vault at <https://web.authpass.app/>. On a computer that isn’t yours, use a private window, so that nothing stays behind.

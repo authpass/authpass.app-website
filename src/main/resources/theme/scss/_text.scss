@@ -76,6 +76,10 @@
       border: 1px solid var(--line);
       border-radius: 12px;
     }
+    // Pictures of the app are twice as large as shown, for sharp screens.
+    img[width="720"] {
+      width: 360px;
+    }
     figcaption h4 {
       margin-top: 10px;
       color: var(--text2);

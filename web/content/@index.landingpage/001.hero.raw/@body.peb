@@ -15,30 +15,46 @@
       <div class="h-win" id="win" role="group" aria-label="AuthPass with a list of made-up logins">
         <div class="h-win-top" aria-hidden="true"><i></i><i></i><i></i>AuthPass</div>
         <div class="h-panes">
+          <div class="h-rail" aria-hidden="true">
+            <span class="h-new"><svg class="h-i" aria-hidden="true"><use href="#plus"/></svg></span>
+            <span class="h-to h-on"><i><svg class="h-i" aria-hidden="true"><use href="#key"/></svg></i>Entries</span>
+            <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#timer"/></svg></i>Codes</span>
+            <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#folder"/></svg></i>Groups</span>
+            <span class="h-to h-low"><i><svg class="h-i" aria-hidden="true"><use href="#dice"/></svg></i>Generator</span>
+            <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#gear"/></svg></i>Settings</span>
+            <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#lock"/></svg></i>Lock</span>
+          </div>
           <div class="h-pane-list">
-            <div class="h-bar"><svg class="h-i" aria-hidden="true"><use href="#menu"/></svg><b>AuthPass</b><svg class="h-i" aria-hidden="true"><use href="#funnel"/></svg><svg class="h-i" aria-hidden="true"><use href="#search"/></svg><svg class="h-i" aria-hidden="true"><use href="#dots"/></svg></div>
+            <div class="h-bar" aria-hidden="true"><b>Personal <svg class="h-i" aria-hidden="true"><use href="#down"/></svg></b><svg class="h-i" aria-hidden="true"><use href="#lock"/></svg></div>
+            <div class="h-find" aria-hidden="true"><svg class="h-i" aria-hidden="true"><use href="#search"/></svg>Search</div>
             <ul id="rows"></ul>
           </div>
           <div class="h-pane-entry">
-            <div class="h-bar"><button class="h-back" id="back" type="button" aria-label="Back to the list"><svg class="h-i" aria-hidden="true"><use href="#chev"/></svg></button><b id="e-title">Example Mail</b><svg class="h-i" aria-hidden="true"><use href="#dots"/></svg></div>
+            <div class="h-bar"><button class="h-back" id="back" type="button" aria-label="Back to the list"><svg class="h-i" aria-hidden="true"><use href="#chev"/></svg></button><span class="h-edit" aria-hidden="true"><svg class="h-i" aria-hidden="true"><use href="#pencil"/></svg>Edit</span></div>
             <div class="h-entry">
-              <div class="h-meta"><span class="h-tile"><svg class="h-i" aria-hidden="true"><use id="e-icon" href="#mail"/></svg></span><dl><dt>File</dt><dd>Personal</dd><dt>Group</dt><dd id="e-group">Everyday</dd></dl></div>
-              <div class="h-f"><span><small>Website</small><span class="h-v" id="e-url">https://mail.example.com</span></span><span class="h-k"><svg class="h-i" aria-hidden="true"><use href="#dots"/></svg></span></div>
-              <div class="h-f"><span><small>User</small><span class="h-v" id="e-user">sam@example.com</span></span><span class="h-k"><svg class="h-i" aria-hidden="true"><use href="#dots"/></svg></span></div>
-              <div class="h-f"><span><small>Password</small><span class="h-v h-closed" id="e-pass">Protected field. Click to reveal.</span></span><button class="h-reveal" id="reveal" type="button" aria-pressed="false" aria-label="Show password"><svg class="h-i" aria-hidden="true"><use href="#eye"/></svg></button></div>
-              <div class="h-f h-code" id="e-code"><svg class="h-ring" viewBox="0 0 38 38" aria-hidden="true"><circle class="h-t" cx="19" cy="19" r="16"/><circle class="h-p" cx="19" cy="19" r="16" pathLength="100" stroke-dasharray="70 100"/></svg><span><small>One Time Token</small><span class="h-v h-otp" id="e-otp">482 913</span></span><span class="h-k"><svg class="h-i" aria-hidden="true"><use href="#dots"/></svg></span></div>
-              <div class="h-add" aria-hidden="true"><svg class="h-i"><use href="#plus"/></svg>Add Field</div>
+              <div class="h-meta"><span class="h-tile"><svg class="h-i" aria-hidden="true"><use id="e-icon" href="#mail"/></svg></span><span><b id="e-title">Example Mail</b><small><svg class="h-i" aria-hidden="true"><use href="#folder"/></svg><span id="e-group">Everyday</span></small></span></div>
+              <div class="h-key">
+                <div class="h-band h-band1"><span><small>User</small><b id="e-user">sam@example.com</b></span><svg class="h-i" aria-hidden="true"><use href="#i-copy"/></svg></div>
+                <div class="h-band h-band2"><span><small>Password</small><b id="e-pass">••••••••••••</b></span><button class="h-reveal" id="reveal" type="button" aria-pressed="false" aria-label="Show password"><svg class="h-i" aria-hidden="true"><use href="#eye"/></svg></button><span class="h-copy" aria-hidden="true"><svg class="h-i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</span></div>
+                <div class="h-band h-band3" id="e-code"><span><small id="e-left">Code, 21 s</small><b class="h-otp" id="e-otp">482 913</b></span><svg class="h-ring" viewBox="0 0 38 38" aria-hidden="true"><circle class="h-t" cx="19" cy="19" r="16"/><circle class="h-p" cx="19" cy="19" r="16" pathLength="100" stroke-dasharray="70 100"/></svg><svg class="h-i" aria-hidden="true"><use href="#i-copy"/></svg></div>
+                <div class="h-band h-band3" id="e-site" hidden><span><small>Website</small><b id="e-site-url"></b></span><svg class="h-i" aria-hidden="true"><use href="#i-copy"/></svg><svg class="h-i" aria-hidden="true"><use href="#open"/></svg></div>
+                <span class="h-teeth" aria-hidden="true"></span>
+              </div>
+              <div class="h-line" id="e-line"><span><small>Website</small><span id="e-url">https://mail.example.com</span></span><svg class="h-i" aria-hidden="true"><use href="#open"/></svg><svg class="h-i" aria-hidden="true"><use href="#i-copy"/></svg></div>
+              <p class="h-foot">Vault: Personal</p>
             </div>
           </div>
         </div>
       </div>
       <div class="h-phone" aria-hidden="true"><div class="h-scr">
-        <div class="h-st h-on"><span>9:41</span><span>AuthPass</span></div>
-        <div class="h-bar"><svg class="h-i"><use href="#menu"/></svg><b>AuthPass</b><svg class="h-i"><use href="#search"/></svg><svg class="h-i"><use href="#dots"/></svg></div>
-        <div id="rows-phone"></div>
-        <span class="h-fab"><svg class="h-i"><use href="#plus"/></svg></span>
+        <div class="h-st"><span>9:41</span><span>5G</span></div>
+        <div class="h-bar"><b>Personal <svg class="h-i" aria-hidden="true"><use href="#down"/></svg></b><svg class="h-i" aria-hidden="true"><use href="#lock"/></svg></div>
+            <div class="h-find"><svg class="h-i" aria-hidden="true"><use href="#search"/></svg>Search</div>
+        <div class="h-phone-rows" id="rows-phone"></div>
+        <span class="h-fab"><svg class="h-i" aria-hidden="true"><use href="#plus"/></svg>New</span>
+        <div class="h-tabs"><span class="h-to h-on"><i><svg class="h-i" aria-hidden="true"><use href="#key"/></svg></i>Entries</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#timer"/></svg></i>Codes</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#dice"/></svg></i>Generator</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#gear"/></svg></i>Settings</span></div>
       </div></div>
     </div>
-    <figcaption class="h-small">Drawings with made-up logins, in the new colors of the coming app version.</figcaption>
+    <figcaption class="h-small">Drawings of AuthPass 2.0 with made-up logins.</figcaption>
   </div></figure>
 </section>

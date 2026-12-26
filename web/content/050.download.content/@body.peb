@@ -73,8 +73,8 @@
         <li>
           <span class="num" aria-hidden="true">2</span>
           <h3><span class="mine p-new">Create your vault</span><span class="mine p-have">Open your vault</span></h3>
-          <p class="mine p-new">Choose <b>I’m all new! Get me started.</b> Name your vault and pick a master password. Nobody can restore that password, so keep a copy on paper in a safe place.</p>
-          <p class="mine p-have">Choose <b>Yes, open my passwords</b>, then your vault, or <b>Load from …</b> for a cloud folder. KeePass files (.kdbx) work too.</p>
+          <p class="mine p-new">Choose <b>Create a vault</b>. Name your vault and pick a master password. Nobody can restore that password, so keep a copy on paper in a safe place.</p>
+          <p class="mine p-have">Choose <b>Open an existing vault</b>, then where you keep it. KeePass files (.kdbx) work too.</p>
           <table class="st mine some">
             <caption><span class="mine two">Keep it where both devices can reach it</span><span class="mine one">Keep it where a lost device can’t take it</span></caption>
             <thead><tr><th scope="col"><span class="vh">Storage</span></th><th scope="col" class="mine d-android">Android</th><th scope="col" class="mine d-iphone">iPhone</th><th scope="col" class="mine d-mac">Mac</th><th scope="col" class="mine d-windows">Windows</th><th scope="col" class="mine d-linux">Linux</th></tr></thead>

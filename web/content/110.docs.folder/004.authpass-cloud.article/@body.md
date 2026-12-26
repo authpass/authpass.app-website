@@ -25,7 +25,7 @@ Before AuthPass 2.0.0, you find this and your mailboxes in the **⋮** menu.
 
 ## Create an address
 
-Open an entry, then the menu next to a field, and choose **Generate Email**. AuthPass fills the new address into that field.
+Open an entry and choose **Edit**. Open the menu next to a field and choose **Generate Email**. AuthPass fills the new address into that field.
 
 {{render content=node.embed.figures.generate/}}
 

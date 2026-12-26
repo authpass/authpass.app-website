@@ -57,9 +57,10 @@ function drawApp() {
         const element = first('#' + id);
         if (element) element.textContent = text;
     };
-    const cell = (login: Login) =>
-        `<svg class="h-i" aria-hidden="true"><use href="#${login.icon}"/></svg>` +
-        `<span><b>${login.title}</b><small>${login.user}</small></span>`;
+    const icon = (name: string) => `<svg class="h-i" aria-hidden="true"><use href="#${name}"/></svg>`;
+    const cell = (login: Login) => icon(login.icon) +
+        `<span><b>${login.title}</b><small>${login.user}</small><small class="h-group">${icon('folder')}${login.group}</small></span>` +
+        `<span class="h-quick">${login.code ? icon('timer') : ''}${icon('i-copy')}</span>`;
     rows.innerHTML = logins.map(login =>
         `<li><button type="button" class="h-row">${cell(login)}</button></li>`).join('');
     const phone = first('#rows-phone');
@@ -69,9 +70,8 @@ function drawApp() {
     const password = () => {
         const field = first('#e-pass');
         if (!field) return;
-        field.textContent = shown ? logins[current].password : 'Protected field. Click to reveal.';
+        field.textContent = shown ? logins[current].password : '••••••••••••';
         field.classList.toggle('h-mono', shown);
-        field.classList.toggle('h-closed', !shown);
         reveal.setAttribute('aria-pressed', String(shown));
         reveal.setAttribute('aria-label', shown ? 'Hide password' : 'Show password');
     };
@@ -80,6 +80,7 @@ function drawApp() {
         const seconds = Date.now() / 1000;
         const left = 100 - (seconds % 30) / 30 * 100;
         first('.h-ring .h-p')?.setAttribute('stroke-dasharray', `${left.toFixed(1)} 100`);
+        set('e-left', `Code, ${Math.ceil(30 - seconds % 30)} s`);
         const seed = Math.sin((Math.floor(seconds / 30) % 9973 + current) * 12.9898) * 43758.5453;
         const digits = ('00000' + Math.floor((seed - Math.floor(seed)) * 1e6)).slice(-6);
         set('e-otp', `${digits.slice(0, 3)} ${digits.slice(3)}`);
@@ -93,8 +94,15 @@ function drawApp() {
         set('e-url', login.url);
         set('e-group', login.group);
         first('#e-icon')?.setAttribute('href', '#' + login.icon);
-        const code = first('#e-code');
-        if (code) code.hidden = !login.code;
+        set('e-site-url', login.url.replace(/^https?:\/\//, ''));
+        // Without a code, the website is the lower part of the key.
+        const hide = (id: string, hidden: boolean) => {
+            const element = first('#' + id);
+            if (element) element.hidden = hidden;
+        };
+        hide('e-code', !login.code);
+        hide('e-line', !login.code);
+        hide('e-site', !!login.code);
         buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
         password();
         tick();

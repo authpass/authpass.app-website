@@ -27,7 +27,7 @@ The picture is from an older Nextcloud. Your settings can look different.
 
 ## 3. Connect AuthPass
 
-In AuthPass, choose **Load from WebDAV** and enter:
+In AuthPass, choose **Open an existing vault**, then **WebDAV or Nextcloud**, and enter:
 
 * **URL:** the address you copied
 * **Username:** your username on the server
@@ -38,8 +38,6 @@ In AuthPass, choose **Load from WebDAV** and enter:
 ## 4. Open your vault
 
 AuthPass now lists the folders and files on your server. Go to your vault, a file that ends with `.kdbx`, and tap it.
-
-{{render content=node.embed.figures.webdavBrowser/}}
 
 ## Move a vault to your server
 
