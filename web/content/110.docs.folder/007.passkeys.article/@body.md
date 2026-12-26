@@ -13,18 +13,18 @@ passkeys on macOS 14 or later and create them on macOS 15 or later.
 
 ## 1. Turn on passkeys
 
-1. In AuthPass, open **Settings**.
+1. In AuthPass, open **Settings → AutoFill**.
 2. Tap **Passkeys**. Android’s settings open.
 3. Turn on **AuthPass Autofill**, then go back.
 
-Before AuthPass 2.0.0, this screen is called **Preferences** and opens from the **⋮** menu.
+Before AuthPass 2.0.0, you find this under **Preferences** in the **⋮** menu.
 
 **Brave needs one more step.** Otherwise it doesn’t offer AuthPass when you create
 a passkey. In Brave’s settings, tap **Autofill and passwords**, then **Autofill
 services**. Select **Autofill using another service** and restart Brave.
 
 **Fewer taps later:** choose AuthPass as your preferred service in Android. To do
-that, switch on **Use AuthPass for Android autofill** in the AuthPass settings and
+that, switch on **Use AuthPass for Android autofill** on the same page and
 pick **AuthPass Autofill**. Android then uses it for passkeys and for
 [filling logins](/docs/android-autofill). If the switch is already on, tap
 **Passkeys** and check that AuthPass is shown as the preferred service.
@@ -110,7 +110,7 @@ the entry’s history.
 
 * **AuthPass isn’t offered.** In Chrome, look under **More options** first. In
   Brave, check **Autofill using another service** (step 1). Then check
-  **Passkeys** in the AuthPass settings and update your browser. A few websites
+  **Passkeys** under **Settings → AutoFill** in AuthPass and update your browser. A few websites
   ask for a type of passkey that AuthPass can’t create.
 * **“AuthPass couldn’t verify that this app may use passkeys for this site.”** In
   a browser, this means AuthPass doesn’t know the browser. Try Chrome. In an app,

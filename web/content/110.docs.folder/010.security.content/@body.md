@@ -16,8 +16,8 @@ If you turn on autofill on an iPhone or Mac, AuthPass keeps another encrypted co
 
 ## What AuthPass sends over the internet
 
-* **Website icons.** To show them, AuthPass sends the website addresses in your logins to our server. You can switch this off in the settings. It’s off in the version from F-Droid.
-* **Usage statistics.** They say which version you use and which features work or fail. They contain nothing from your vault. You can switch them off in the settings. The version from F-Droid sends none.
+* **Website icons.** To show them, AuthPass sends the website addresses in your logins to our server. You can switch this off with **Load website icons** under **Settings → Security and privacy**. It’s off in the version from F-Droid.
+* **Usage statistics.** They say which version you use and which features work or fail. They contain nothing from your vault. You can switch them off in the same place. The version from F-Droid sends none.
 * **AuthPass Cloud,** if you use it. We store your email address and your encrypted vault. Mail to the email addresses you create there arrives on our server. It isn’t encrypted like your vault.
 
 The [privacy policy](/legal/privacy-policy) has the details.

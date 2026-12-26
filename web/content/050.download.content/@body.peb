@@ -94,7 +94,7 @@
           <h3>Switch on autofill</h3>
           <div class="dev mine d-android">
             <h4>Android</h4>
-            <p>Open <b>Settings</b> and switch on <b>Use AuthPass for Android autofill</b>. Then tap <b>Enable AutoFill in Chrome</b>.</p>
+            <p>Open <b>Settings → AutoFill</b> and switch on <b>Use AuthPass for Android autofill</b>. Then tap <b>Enable AutoFill in Chrome</b>.</p>
             <a class="go" href="/docs/android-autofill/">Fill logins on Android</a>
           </div>
           <div class="dev mine d-iphone">
@@ -104,7 +104,7 @@
           </div>
           <div class="dev mine d-mac">
             <h4>Mac <span class="since">from 1.10.0, not out for Mac yet</span></h4>
-            <p>In the settings, turn on <b>AutoFill in Safari and other apps</b>. It needs Touch ID and macOS 14. For Chrome, add the extension.</p>
+            <p>Open <b>Settings → AutoFill</b> and click <b>Turn on</b> under <b>Safari and other apps</b>. It needs Touch ID and macOS 14. For Chrome, add the extension.</p>
             <a class="go" href="/docs/#h-mac">Fill logins on a Mac</a>
           </div>
           <div class="dev mine d-windows">

@@ -9,7 +9,7 @@ Your vault is encrypted on your device before it’s uploaded. The server stores
 
 ## 1. Sign in
 
-1. In AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. If you already use AuthPass, you find **Open another vault** near the end of **Settings**.
+1. In AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. If you already use AuthPass, you find **Open another vault** under **Settings → Vaults**.
 2. Choose **AuthPass Cloud**.
 
 {{render content=node.embed.figures.where /}}
@@ -34,7 +34,7 @@ AuthPass then shows your vaults in AuthPass Cloud. The list is empty at first.
 
 From now on, AuthPass uploads the vault every time you save.
 
-**Do you have a vault on your device already?** Open it, then choose **Settings**. Near the end, tap **Details of** followed by its name. In the row **Path**, open the menu and choose **AuthPass Cloud**.
+**Do you have a vault on your device already?** Open it, then choose **Settings → Vaults**. Tap **Details of** followed by its name. In the row **Path**, open the menu and choose **AuthPass Cloud**.
 
 ## 3. Open it on your other devices
 

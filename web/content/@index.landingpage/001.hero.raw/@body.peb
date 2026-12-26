@@ -18,7 +18,6 @@
           <div class="h-rail" aria-hidden="true">
             <span class="h-new"><svg class="h-i" aria-hidden="true"><use href="#plus"/></svg></span>
             <span class="h-to h-on"><i><svg class="h-i" aria-hidden="true"><use href="#key"/></svg></i>Entries</span>
-            <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#timer"/></svg></i>Codes</span>
             <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#folder"/></svg></i>Groups</span>
             <span class="h-to h-low"><i><svg class="h-i" aria-hidden="true"><use href="#dice"/></svg></i>Generator</span>
             <span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#gear"/></svg></i>Settings</span>
@@ -52,7 +51,7 @@
             <div class="h-find"><svg class="h-i" aria-hidden="true"><use href="#search"/></svg>Search</div>
         <div class="h-phone-rows" id="rows-phone"></div>
         <span class="h-fab"><svg class="h-i" aria-hidden="true"><use href="#plus"/></svg>New</span>
-        <div class="h-tabs"><span class="h-to h-on"><i><svg class="h-i" aria-hidden="true"><use href="#key"/></svg></i>Entries</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#timer"/></svg></i>Codes</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#dice"/></svg></i>Generator</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#gear"/></svg></i>Settings</span></div>
+        <div class="h-tabs"><span class="h-to h-on"><i><svg class="h-i" aria-hidden="true"><use href="#key"/></svg></i>Entries</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#dice"/></svg></i>Generator</span><span class="h-to"><i><svg class="h-i" aria-hidden="true"><use href="#gear"/></svg></i>Settings</span></div>
       </div></div>
     </div>
     <figcaption class="h-small">Drawings of AuthPass 2.0 with made-up logins.</figcaption>

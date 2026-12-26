@@ -15,7 +15,7 @@ Mail that arrives there isn’t encrypted like your vault. Our server receives i
 
 ## Sign in
 
-1. Open your vault, then **Settings**. Near the end, choose **Authenticate with AuthPass Cloud**.
+1. Open your vault, then **Settings → Vaults**. Choose **Authenticate with AuthPass Cloud**.
 2. Enter your email address. We use it to sign you in and to prevent abuse.
 3. Open the link in the email you get and confirm that you’re a person. Keep AuthPass open meanwhile.
 
@@ -33,7 +33,7 @@ The recording is from an older version, where the button had another name.
 
 ## Read your mail
 
-In **Settings**, choose **AuthPass Mailboxes**. All mail is in one list.
+Choose **Mail** in the main navigation. It appears once you’re signed in to AuthPass Cloud. All mail is in one list.
 
 {{render content=node.embed.figures.emailList/}}
 
