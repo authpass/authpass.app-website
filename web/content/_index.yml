@@ -85,6 +85,8 @@ helpTopics:
     children:
       - name: 'Getting started'
         ref: '/docs/getting-started'
+      - name: 'Import passwords'
+        ref: '/docs/import-passwords'
       - name: 'Install on Windows'
         ref: '/docs/install/windows-installation'
       - name: 'Install on Linux'
