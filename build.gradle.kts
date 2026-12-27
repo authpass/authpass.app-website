@@ -34,7 +34,7 @@ tasks.withType<KotlinCompile> {
 // Pins both the Java and Kotlin targets together, and must sit after the
 // plugins block since `kotlin { }` is an extension the Kotlin plugin adds.
 kotlin {
-    jvmToolchain(17)
+    jvmToolchain(25)
 }
 
 repositories {
