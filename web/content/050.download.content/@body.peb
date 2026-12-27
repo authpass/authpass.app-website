@@ -215,7 +215,6 @@ sudo apt-get install authpass</pre>
         <li><i class="mk y"></i>Works</li>
         <li><i class="mk s"></i>From the version shown</li>
         <li><i class="mk n"></i>Not available</li>
-        <li><i class="mk u"></i>Not confirmed</li>
       </ul>
       <label class="tick js" hidden><input type="checkbox" id="all">Show all six platforms</label>
       <table class="mx">
@@ -270,7 +269,6 @@ sudo apt-get install authpass</pre>
             <td class="c-a">{{ releases.play.version }}</td><td class="c-i">{{ releases.ios.version }}</td><td class="c-m">{{ releases.github.version }}<small>{{ releases.macStore.version }} in the Mac App Store</small></td><td class="c-w">{{ releases.windows.version }}</td><td class="c-l">{{ releases.apt.version }}</td><td class="c-b">{{ releases.web.version }}</td></tr>
         </tbody>
       </table>
-      <p class="small quiet" style="margin-top:14px">“Not confirmed” means the source code leaves it open and we haven’t checked it on a device. If you know, <a href="https://forum.authpass.app/">tell us in the forum</a>.</p>
     </div>
   </div>
   <div class="end"></div>
