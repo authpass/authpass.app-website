@@ -76,6 +76,12 @@
       border: 1px solid var(--line);
       border-radius: 12px;
     }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
     // Pictures of the app are twice as large as shown, for sharp screens.
     img[width="720"] {
       width: 360px;
