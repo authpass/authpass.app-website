@@ -71,7 +71,14 @@
   }
 }
 :root {
-  --lg1: light-dark(#626bc6, #7780de);
-  --lg2: light-dark(#9aa3f5, #b4bbfb);
-  --lg3: light-dark(#3b4292, #545cb4);
+  --lg1: #626bc6;
+  --lg2: #9aa3f5;
+  --lg3: #3b4292;
+}
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --lg1: light-dark(#626bc6, #7780de);
+    --lg2: light-dark(#9aa3f5, #b4bbfb);
+    --lg3: light-dark(#3b4292, #545cb4);
+  }
 }

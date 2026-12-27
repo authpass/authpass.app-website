@@ -361,6 +361,7 @@ svg.h-i {
 }
 .h-band1 {
   background: var(--band1);
+  color: #ffffff;
   color: light-dark(#ffffff, #0c0e2a);
   clip-path: polygon(
     0 100%,
@@ -900,8 +901,15 @@ svg.h-i {
 :root {
   --soft: var(--text2);
   --shadow:
-    0 1px 2px rgb(24 26 51/0.08), 0 18px 48px -12px light-dark(rgb(37 43 120/0.28), rgb(0 0 0/0.7)),
+    0 1px 2px rgb(24 26 51/0.08), 0 18px 48px -12px rgb(37 43 120/0.28),
     0 0 0 1px var(--line);
+}
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --shadow:
+      0 1px 2px rgb(24 26 51/0.08), 0 18px 48px -12px light-dark(rgb(37 43 120/0.28), rgb(0 0 0/0.7)),
+      0 0 0 1px var(--line);
+  }
 }
 button {
   font: inherit;
@@ -951,6 +959,7 @@ button {
   min-height: 44px;
 }
 :root .h-phone {
+  background: #22243c;
   background: light-dark(#22243c, #3a3e5c);
 }
 .h-flow {

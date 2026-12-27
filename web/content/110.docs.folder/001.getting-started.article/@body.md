@@ -10,9 +10,10 @@ AuthPass keeps your passwords in an encrypted vault. This guide takes you from t
 
 {{render content=node.embed.figures.setup /}}
 
-2. Give your vault a name.
-3. Pick a master password and enter it twice. Several random words are easy to remember and hard to guess.
-4. Tap **Create vault**.
+2. AuthPass suggests five random words as your master password. They are easy to remember and hard to guess. Write them on paper, then tap **I wrote them down**.
+3. Type the words once and create the vault.
+
+Would you rather choose the password yourself? Tap **I’d rather use my own** and enter it twice.
 
 {{render content=node.embed.figures.create /}}
 

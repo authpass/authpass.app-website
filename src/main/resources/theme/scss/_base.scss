@@ -1,29 +1,50 @@
+// Browsers before 2024 don’t know light-dark(). They get the light colors.
 :root {
-  color-scheme: light dark;
-  --bg: light-dark(#ffffff, #12131f);
-  --panel: light-dark(#eff0fc, #1c1e30);
-  --text: light-dark(#181a33, #e9eaf6);
-  --text2: light-dark(#565a78, #a9adcb);
-  --primary: light-dark(#4a52ae, #b4bbfb);
-  --on-primary: light-dark(#ffffff, #1a1e55);
-  --sel: light-dark(#dde0fa, #2f3568);
-  --on-sel: light-dark(#252b78, #e3e6ff);
-  --outline: light-dark(#8286a6, #7378a0);
-  --line: light-dark(#dddfee, #2d3049);
-  --warn: light-dark(#7a4300, #f6bc78);
-  --warn-fill: light-dark(#ffefd9, #382a17);
-  --band1: light-dark(#626bc6, #7780de);
-  --band2: light-dark(#9aa3f5, #b4bbfb);
-  --band3: light-dark(#3b4292, #545cb4);
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #eff0fc;
+  --text: #181a33;
+  --text2: #565a78;
+  --primary: #4a52ae;
+  --on-primary: #ffffff;
+  --sel: #dde0fa;
+  --on-sel: #252b78;
+  --outline: #8286a6;
+  --line: #dddfee;
+  --warn: #7a4300;
+  --warn-fill: #ffefd9;
+  --band1: #626bc6;
+  --band2: #9aa3f5;
+  --band3: #3b4292;
   --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --head: 64px;
 }
-[data-theme="light"] {
-  color-scheme: light;
-}
-[data-theme="dark"] {
-  color-scheme: dark;
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#ffffff, #12131f);
+    --panel: light-dark(#eff0fc, #1c1e30);
+    --text: light-dark(#181a33, #e9eaf6);
+    --text2: light-dark(#565a78, #a9adcb);
+    --primary: light-dark(#4a52ae, #b4bbfb);
+    --on-primary: light-dark(#ffffff, #1a1e55);
+    --sel: light-dark(#dde0fa, #2f3568);
+    --on-sel: light-dark(#252b78, #e3e6ff);
+    --outline: light-dark(#8286a6, #7378a0);
+    --line: light-dark(#dddfee, #2d3049);
+    --warn: light-dark(#7a4300, #f6bc78);
+    --warn-fill: light-dark(#ffefd9, #382a17);
+    --band1: light-dark(#626bc6, #7780de);
+    --band2: light-dark(#9aa3f5, #b4bbfb);
+    --band3: light-dark(#3b4292, #545cb4);
+  }
+  [data-theme="light"] {
+    color-scheme: light;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+  }
 }
 *,
 *::before,
@@ -877,7 +898,7 @@ body:has(#on-android:checked) #topics :is(.o-iphone, .o-mac, .o-windows, .o-linu
 body:has(#on-iphone:checked) #topics :is(.o-android, .o-mac, .o-windows, .o-linux, .o-chrome),
 body:has(#on-mac:checked) #topics :is(.o-android, .o-iphone, .o-windows, .o-linux, .o-phone),
 body:has(#on-windows:checked) #topics :is(.o-android, .o-iphone, .o-mac, .o-linux, .o-phone),
-body:has(#on-linux:checked) #topics :is(.o-android, .o-iphone, .o-mac, .o-windows, .o-phone, .o-chrome) {
+body:has(#on-linux:checked) #topics :is(.o-android, .o-iphone, .o-mac, .o-windows, .o-phone) {
   display: none;
 }
 #count {

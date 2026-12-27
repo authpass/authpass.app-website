@@ -26,7 +26,7 @@ private val icons by lazy {
 
 /**
  * Sets the chosen theme before anything is drawn, so a dark page doesn't flash
- * white. The button that changes it is in web/src/theme.ts.
+ * white. The button that changes it is in web/src/header.ts.
  */
 private const val themeScript =
     "try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}"

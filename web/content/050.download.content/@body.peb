@@ -67,13 +67,13 @@
           <div class="dev mine zero">
             <h4>No device of your own?</h4>
             <a class="btn" href="https://web.authpass.app/">Open the web app</a>
-            <p class="small">It opens vaults you keep in AuthPass Cloud, in any current browser.</p>
+            <p class="small">It works in any current browser and opens vaults from AuthPass Cloud.</p>
           </div>
         </li>
         <li>
           <span class="num" aria-hidden="true">2</span>
           <h3><span class="mine p-new">Create your vault</span><span class="mine p-have">Open your vault</span></h3>
-          <p class="mine p-new">Choose <b>Create a vault</b>. Name your vault and pick a master password. Nobody can restore that password, so keep a copy on paper in a safe place.</p>
+          <p class="mine p-new">Choose <b>Create a vault</b>. AuthPass suggests five random words as your master password, or you pick your own. Nobody can restore it, so keep it on paper in a safe place.</p>
           <p class="mine p-have">Choose <b>Open an existing vault</b>, then where you keep it. KeePass files (.kdbx) work too.</p>
           <table class="st mine some">
             <caption><span class="mine two">Keep it where both devices can reach it</span><span class="mine one">Keep it where a lost device can’t take it</span></caption>
@@ -87,7 +87,7 @@
             </tbody>
           </table>
           <p class="small quiet mine two" style="margin-top:10px">If both devices change the vault, AuthPass merges the changes. <a href="/docs/#h-sync">How sync works</a></p>
-          <p class="small quiet mine zero" style="margin-top:10px">In the web app your vault lives in AuthPass Cloud. It is encrypted before it leaves your browser.</p>
+          <p class="small quiet mine zero" style="margin-top:10px">A new vault in the web app is saved only in this browser. Move it to AuthPass Cloud before you rely on it: it is gone when you clear the browser’s data or close a private window.</p>
         </li>
         <li>
           <span class="num" aria-hidden="true">3</span>
@@ -113,8 +113,9 @@
             <a class="go" href="/docs/chrome-extension-windows/">Fill logins in Chrome on Windows</a>
           </div>
           <div class="dev mine d-linux">
-            <h4>Linux</h4>
-            <p>There is no autofill yet. Search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code with <kbd>Ctrl T</kbd>.</p>
+            <h4>Linux <span class="since">from 2.0.0</span></h4>
+            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It doesn’t work with the versions from Flathub or the Snap Store. Without it, search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code with <kbd>Ctrl T</kbd>.</p>
+            <a class="go" href="/docs/install/linux-installation/#fill-logins-in-chrome">Fill logins in Chrome on Linux</a>
           </div>
           <div class="dev mine zero">
             <h4>In the browser</h4>
@@ -193,7 +194,7 @@ sudo apt-get install authpass</pre>
           <h2>Web</h2>
           <p>For a computer where you can’t install anything.</p>
           <ul class="src">
-            <li><div><h3>web.authpass.app</h3><p>Opens vaults from AuthPass Cloud. Google Drive, Dropbox, OneDrive and WebDAV don’t work here. On someone else’s computer, use a private window.</p></div><div class="ver"><b>{{ releases.web.version }}</b><span>{{ releases.web.note }}</span></div><a class="btn line" href="https://web.authpass.app/">Open web app</a></li>
+            <li><div><h3>web.authpass.app</h3><p>Opens vaults from AuthPass Cloud. Google Drive, Dropbox, OneDrive and WebDAV don’t work here. On someone else’s computer, use a private window, and only with a vault from AuthPass Cloud: anything saved in the browser is gone when you close that window.</p></div><div class="ver"><b>{{ releases.web.version }}</b><span>{{ releases.web.note }}</span></div><a class="btn line" href="https://web.authpass.app/">Open web app</a></li>
           </ul>
         </section>
         <section class="plat" id="dl-chrome">
@@ -245,13 +246,13 @@ sudo apt-get install authpass</pre>
           <tr><th scope="row">Add a code by scanning</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m n">No<small>Paste the setup key</small></td><td class="c-w n">No<small>Paste the setup key</small></td><td class="c-l n">No<small>Paste the setup key</small></td><td class="c-b n">No<small>Paste the setup key</small></td></tr>
           <tr><th scope="row">Unlock with fingerprint or face</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes<small>Touch ID</small></td><td class="c-w u">Not confirmed</td><td class="c-l u">Not confirmed</td><td class="c-b u">Not confirmed</td></tr>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes<small>Touch ID</small></td><td class="c-w n">No<small>The computer can keep the password for you</small></td><td class="c-l n">No<small>The computer can keep the password for you</small></td><td class="c-b n">No</td></tr>
           <tr><th scope="row">Lock by itself</th>
             <td class="c-a s">From 1.10.0<small>After 5 idle minutes or with the screen. Android 12 or later</small></td>
             <td class="c-i n">No</td><td class="c-m n">No</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr class="grp"><th scope="rowgroup" colspan="7">Where your vault can live</th></tr>
           <tr><th scope="row">On the device</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b u">Not confirmed</td></tr>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes<small>In that one browser</small></td></tr>
           <tr><th scope="row">Nextcloud and other WebDAV</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
           <tr><th scope="row">Dropbox</th>

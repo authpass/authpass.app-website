@@ -24,8 +24,8 @@ AuthPass then shows your vaults in AuthPass Cloud. The list is empty at first.
 ## 2. Create a vault there
 
 1. Tap **+** below the list.
-2. Give the vault a name and enter a master password twice.
-3. Tap **Create vault**.
+2. Write down the five words AuthPass suggests as your master password, and type them once. Or tap **I’d rather use my own** and enter a password of your own twice.
+3. Create the vault.
 
 {{render content=node.embed.figures.create /}}
 

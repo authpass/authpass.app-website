@@ -19,6 +19,6 @@ embed:
       image: ./email.png
       resize: { width: 720, fillType: Fit }
     create:
-      title: 'Name the vault and choose a master password'
+      title: 'With a master password of your own'
       image: ./create.png
       resize: { width: 720, fillType: Fit }
