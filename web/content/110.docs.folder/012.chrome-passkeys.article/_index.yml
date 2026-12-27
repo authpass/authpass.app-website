@@ -1,0 +1,30 @@
+seo:
+  title: 'Use passkeys in Chrome on Windows and Linux with AuthPass'
+  description: 'Sign in with passkeys from your vault in Google Chrome on Windows and Linux, and save new ones in AuthPass.'
+date: 2026-12-27
+slug: chrome-passkeys
+categories: ['Documentation']
+author: 'Herbert Poul'
+teaser: default-docs-teaser.png
+title: 'Use passkeys in Chrome'
+subTitle: 'Sign in with passkeys from your vault on Windows and Linux'
+embed:
+  figures:
+    create:
+      title: 'AuthPass asks before it saves a new passkey'
+      image: ./create.png
+    vaults:
+      title: 'Choose the vault for the new passkey'
+      image: ./vaults.png
+    signin:
+      title: 'A website asks for a passkey, on Windows'
+      image: ./sign-in.png
+    choose:
+      title: 'Choose between the passkeys of two accounts'
+      image: ./choose.png
+    linux:
+      title: 'A website asks for a passkey, on Ubuntu'
+      image: ./linux.png
+    password:
+      title: 'Ubuntu asks for the password of your computer'
+      image: ./linux-password.png
