@@ -1,5 +1,3 @@
-# AuthPass release history
-
 These dates show when each version appeared on Google Play or GitHub. Availability varies by platform.
 
 Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [import Google Authenticator codes](/articles/google-authenticator).

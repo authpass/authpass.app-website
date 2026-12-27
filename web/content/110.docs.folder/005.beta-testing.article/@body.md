@@ -1,42 +1,20 @@
-By installing beta versions you help us find
-bugs before releasing them to the public. It 
-also allows you to get early access to new features
-and provide feedback.
+With a test version you get new features early and help us find bugs before everyone else gets them.
 
-# Feedback
+!!! warning "Keep a backup"
+    Test versions can have bugs that damage a vault. Keep a copy of yours, or try them with a separate vault.
 
-Don't forget to tell us about your experience.
+## iPhone and iPad
 
-!!! tip "Tell us your interest"
-    If you are willing to help beta testing new releases,
-    please **[fill out this short survey](https://codeuxdesign.surveysparrow.com/s/authpass-beta/tt-93ce98?src=doc)**.
-    
-    This allows us to notify you of new beta versions, things which are new
-    and test-worthy, etc.
-
-# Installation
-
-This depends on the platform
-
-## iOS
-
-The easiest way is to install beta versions
-through TestFlight:
-
-* <https://testflight.apple.com/join/3CC54i3V>
+[Join the test with TestFlight](https://testflight.apple.com/join/3CC54i3V).
 
 ## Android
 
-Install the separate `dev` channel version available through the play store:
+[Get the test version on Google Play](https://play.google.com/apps/testing/design.codeux.authpass.dev). It’s a separate app, so you can keep the normal AuthPass.
 
-* <https://play.google.com/apps/testing/design.codeux.authpass.dev>
+## Mac, Windows and Linux
 
-An alternative is downloading the [sideload version manually](https://data.authpass.app/data/artifacts/).
-(Not recommended).
+Download the newest build from [data.authpass.app](https://data.authpass.app/data/artifacts/). These builds don’t update by themselves.
 
-## Desktop: MacOS, Windows and Linux
+## Tell us how it went
 
-Currently, the only wa would be to manually download the latest build from
-
-* <https://data.authpass.app/data/artifacts/>
-
+[Write in the forum](https://forum.authpass.app/c/user-help/5) or [report a bug on GitHub](https://github.com/authpass/authpass/issues). Add your device and the version of AuthPass.

@@ -14,7 +14,7 @@ For a better experience, while using our Service, we may require you to provide 
 
 **Website statistics**
 
-We use our own Matomo service at stats.codeux.dev to see which pages people read and which downloads, stores and help links they choose. On authpass.app we send the published page address, a page category and, for selected links, a destination category such as Google Play or Windows download. We also recognise a short list of campaign names such as newsletter and GitHub. We strip other query parameters, URL fragments and the referring address. A click on a link to the web app tells us someone chose that link. It tells us nothing about what they did inside the vault.
+We use our own Matomo service at stats.codeux.dev to see which pages people read and which downloads, stores and help links they choose. On authpass.app we send the published page address, a page category and, for selected links, a destination category such as Google Play or Windows download. We also recognize a short list of campaign names such as newsletter and GitHub. We strip other query parameters, URL fragments and the referring address. A click on a link to the web app tells us someone chose that link. It tells us nothing about what they did inside the vault.
 
 This website's analytics use no cookies or persistent browser identifier. To skip these requests, enable Do Not Track or Global Privacy Control in your browser. The public website and the vault at web.authpass.app are separate applications.
 
@@ -22,15 +22,43 @@ This website's analytics use no cookies or persistent browser identifier. To ski
 
 AuthPass uses Matomo to understand which app releases are in use and where features fail. In native versions with **Preferences → Share usage statistics**, reporting is on by default. Turn it off there to stop future requests on that device. F-Droid builds do not send these statistics.
 
-Versions with this switch send the app version and build, platform, processor architecture, distribution and release track when known. They count selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. A random identifier lasts for the app session. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
+Versions with this switch send the app version and build, platform, processor architecture, distribution and release track when known. On Linux, they also send the name of the Linux distribution and desktop, such as Ubuntu and GNOME, if it is on our list of common ones. Otherwise they send "other" or "unknown". They count selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. A random identifier lasts for the app session. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
 
 Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
 
+**Website icons**
+
+To show the icons of websites next to your logins, AuthPass sends the website addresses in your logins to our server. It does not send usernames or passwords. You can turn this off with **Load website icons** under **Settings → Security and privacy**. The version from F-Droid leaves it off until you turn it on.
+
+**AuthPass Cloud**
+
+AuthPass Cloud is optional. If you use it, we store your email address and your vaults. AuthPass encrypts a vault on your device before it uploads it, so we cannot read what is in it. If you create email addresses in AuthPass Cloud, the mail sent to them arrives on our server and is stored there. It is not encrypted like your vault.
+
+**Google Drive**
+
+You can keep a vault in your Google Drive. This is optional, and AuthPass only connects to Google after you sign in there. You sign in with Google, so AuthPass never sees your Google password.
+
+Google asks you to give AuthPass access to the files in your Google Drive. AuthPass uses this access to show you the names of your files and folders when you look for a vault, to open the vault you choose, and to create and save vaults for you. It also shows the email address of your Google account, so you can see where a vault is stored.
+
+AuthPass connects your device directly to Google. Your Google Drive data does not pass through our servers, and we do not sell it, use it for advertising or share it with anyone. The app keeps this on your device:
+
+*   your sign-in, so that you do not have to sign in every time;
+*   a copy of your encrypted vault, so that you can open it without an internet connection; and
+*   a technical log, which can contain the names of files in your Google Drive and the name and email address of your Google account. We only receive it if you send it to us, for example when you report a problem.
+
+You can sign out of Google Drive in AuthPass. You can also remove AuthPass from the [connections of your Google account](https://myaccount.google.com/connections) at any time.
+
+AuthPass's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
 **AuthPass extension for Chrome**
 
-The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements. The extension uses page and login information only to fill the login you choose, or to save it in your own database when you ask for that. Nobody at AuthPass can read it.
+The use of information received from Google APIs will adhere to the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements. The extension uses page and login information only to fill the login you choose, or to save it in your own vault when you ask for that. Nobody at AuthPass can read it.
 
 The [privacy notice for the extension](https://github.com/authpass/authpass/blob/main/browser_extensions/autofill/chrome/store/PRIVACY.md) has all the details.
+
+**Forum comments on this website**
+
+Guides and articles show comments from our forum at forum.authpass.app. Your browser loads them directly from the forum, so the forum receives your IP address, browser details and the address of the page.
 
 **Newsletter**
 

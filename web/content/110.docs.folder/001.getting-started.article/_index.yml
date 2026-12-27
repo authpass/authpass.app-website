@@ -1,9 +1,24 @@
 seo:
   title: 'Getting started with AuthPass'
-  description: 'First steps with using AuthPass to manage your passwords.'
+  description: 'Install AuthPass, create your vault, save your first login and keep a second copy.'
 date: 2020-04-18
 categories: ['Product']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
 title: 'Getting started'
-subTitle: 'Install & Basics'
+slug: getting-started
+subTitle: 'Your vault and your first login'
+embed:
+  figures:
+    setup:
+      title: 'AuthPass when you open it for the first time'
+      image: ./setup.png
+      resize: { width: 720, fillType: Fit }
+    create:
+      title: 'With a master password of your own'
+      image: ./create.png
+      resize: { width: 720, fillType: Fit }
+    entry:
+      title: 'A login in AuthPass. Tap a part of the key to copy it.'
+      image: ./entry.png
+      resize: { width: 720, fillType: Fit }

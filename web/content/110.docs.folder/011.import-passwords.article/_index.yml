@@ -1,0 +1,20 @@
+seo:
+  title: 'Import passwords into AuthPass, or export them'
+  description: 'Move your logins from Bitwarden, LastPass, 1Password, Chrome, Firefox, Apple Passwords or Proton Pass to AuthPass with a CSV file, and out again.'
+date: 2026-12-27
+slug: import-passwords
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: teaser.png
+title: 'Import passwords from another app'
+subTitle: 'Bring your logins to AuthPass with a CSV file, or take them with you'
+embed:
+  figures:
+    compare:
+      title: 'Two new entries and two changed ones. The changed password isn’t selected.'
+      image: ./compare.png
+      resize: { width: 720, fillType: Fit }
+    details:
+      title: 'Open an entry to compare. Tap the eye to see both passwords.'
+      image: ./details.png
+      resize: { width: 720, fillType: Fit }

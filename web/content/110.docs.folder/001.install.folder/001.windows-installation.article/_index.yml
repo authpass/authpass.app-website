@@ -1,15 +1,10 @@
 seo:
   title: 'Install AuthPass on Windows'
-  description: 'Windows setup download and installation procedure.'
+  description: 'Install AuthPass from the Microsoft Store or with the installer, and see which one fills logins in Chrome.'
 date: 2020-08-31
 categories: ['Documentation']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
 title: 'Install AuthPass on Windows'
-subTitle: 'Windows Setup'
+subTitle: 'From the Microsoft Store or with the installer'
 slug: windows-installation
-embed:
-  figures:
-    fosshub:
-      image: fosshub-download.svg
-      inlineImage: true

@@ -1,0 +1,84 @@
+.ask {
+  padding-top: 28px;
+}
+.opts label {
+  padding: 0 13px 0 11px;
+}
+.steps {
+  display: grid;
+  grid-template-columns: 0.86fr 1.12fr 1.02fr;
+  column-gap: 44px;
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 3px solid var(--primary);
+}
+.steps > li {
+  position: relative;
+  padding-top: 54px;
+  min-width: 0;
+}
+.num {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--sel);
+  color: var(--on-sel);
+  font-weight: 600;
+}
+.steps > li > h3 {
+  position: absolute;
+  left: 50px;
+  top: 4px;
+  right: 0;
+  font-size: 1.28rem;
+}
+.all-dl {
+  padding-top: 72px;
+}
+.all-dl h2 {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 899px) {
+  .h-flow {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 36px;
+  }
+  .h-flow li,
+  .h-flow li + li {
+    padding: 20px 0;
+    border-left: 0;
+  }
+  .h-flow li + li {
+    border-top: 1px solid var(--line);
+  }
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 40px;
+  }
+}
+@media (max-width: 719px) {
+  .btn.big {
+    width: 100%;
+  }
+  .opts label {
+    font-size: 0.95rem;
+  }
+}
+:root {
+  --lg1: #626bc6;
+  --lg2: #9aa3f5;
+  --lg3: #3b4292;
+}
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --lg1: light-dark(#626bc6, #7780de);
+    --lg2: light-dark(#9aa3f5, #b4bbfb);
+    --lg3: light-dark(#3b4292, #545cb4);
+  }
+}

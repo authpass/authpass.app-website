@@ -40,12 +40,12 @@ class WebsiteTest {
     @Test
     fun publishedNewsAndHistory() {
         val blog = Jsoup.parse(localFile("/articles/"), "UTF-8")
-        val stories = blog.select("a:has(h3.title)").eachAttr("href")
+        val stories = blog.select(".post-title a").eachAttr("href")
         assertTrue("/articles/authpass-1-9-13/" in stories)
         assertTrue("/articles/google-authenticator/" in stories)
 
         val history = Jsoup.parse(localFile("/docs/release-history/"), "UTF-8")
-        val versions = history.select(".content h2").eachText()
+        val versions = history.select(".txt h2").eachText()
         assertEquals(versions.distinct(), versions)
         assertTrue("AuthPass 1.9.13" in versions)
         val android = history.getElementById("authpass-1913")!!
@@ -64,7 +64,7 @@ class WebsiteTest {
         val items = feed.select("rss > channel > item")
         val links = items.map { it.selectFirst("link")!!.text() }
         val blog = Jsoup.parse(localFile("/articles/"), "UTF-8", "$origin/articles/")
-        assertEquals(blog.select("a:has(h3.title)").map { it.absUrl("href") }.toSet(), links.toSet())
+        assertEquals(blog.select(".post-title a").map { it.absUrl("href") }.toSet(), links.toSet())
         val dates = items.map {
             ZonedDateTime.parse(it.selectFirst("pubDate")!!.text(), DateTimeFormatter.RFC_1123_DATE_TIME).toInstant()
         }
@@ -94,7 +94,7 @@ class WebsiteTest {
     fun productionPagesAndAssets() {
         val sitemap = Jsoup.parse(output.resolve("sitemap.xml").readText(), origin, Parser.xmlParser())
         val urls = sitemap.select("url > loc").eachText()
-        assertTrue(urls.containsAll(listOf("$origin/", "$origin/docs/", "$origin/articles/")))
+        assertTrue(urls.containsAll(listOf("$origin/", "$origin/download/", "$origin/docs/", "$origin/docs/security/", "$origin/articles/")))
         assertEquals(urls.distinct(), urls)
         assertTrue(output.resolve("robots.txt").readText().contains("Sitemap: $origin/sitemap.xml"))
 
@@ -106,16 +106,39 @@ class WebsiteTest {
             assertTrue(page.title().isNotBlank(), url)
             assertEquals(url, page.select("link[rel=canonical]").single().attr("href"))
             assertTrue(page.select("img:not([alt])").isEmpty(), "Image without alt on $url")
-            val toggle = page.select("nav button.navbar-burger[type=button]").single()
-            assertEquals("false", toggle.attr("aria-expanded"), url)
-            assertTrue(toggle.attr("aria-label").isNotBlank(), url)
-            assertEquals(page.select("nav .navbar-menu").single().id(), toggle.attr("aria-controls"), url)
+            assertEquals(1, page.select("h1").size, "Headings of $url")
+            val ids = page.select("[id]").eachAttr("id")
+            assertEquals(ids.distinct(), ids, "Repeated id on $url")
+            assertTrue(page.select("meta[name=description]").attr("content").isNotBlank() || "/legal/" in url, url)
+            // Nobody rated AuthPass on this website, so it must not claim a rating.
+            assertFalse(page.html().contains("aggregateRating"), url)
+            // Fonts and styles come from this website only.
+            assertTrue(page.select("link[rel=stylesheet]").all { it.attr("href").startsWith("/") }, url)
 
             checkLinks(page)
             checkIntegrity(page, "link[rel=stylesheet][href^=/styles/]", "href")
             checkIntegrity(page, "script[src^=/script/]", "src")
-            checkStoreBadges(page)
         }
+    }
+
+    /** Released apps, the extension, store pages and the forum link to these. */
+    @Test
+    fun oldAddresses() {
+        for (path in File("src/test/resources/addresses.txt").readLines().filter { it.isNotBlank() }) {
+            assertTrue(localFile(path).isFile, path)
+        }
+        val help = Jsoup.parse(localFile("/docs/chrome-autofill/"), "UTF-8")
+        assertNotNull(help.getElementById("download"))
+        val windows = Jsoup.parse(localFile("/docs/chrome-extension-windows/"), "UTF-8")
+        assertNotNull(windows.getElementById("if-something-doesnt-work"))
+    }
+
+    @Test
+    fun downloadPageShowsReleases() {
+        val page = Jsoup.parse(localFile("/download/"), "UTF-8")
+        assertTrue(page.select(".ver b").isNotEmpty())
+        for (version in page.select(".ver b, .ver span").eachText()) assertTrue(version.isNotBlank())
+        assertFalse(page.html().contains("{{"))
     }
 
     private fun checkLinks(page: Document) {
@@ -127,7 +150,12 @@ class WebsiteTest {
         for (link in links + sources) {
             val target = base.resolve(link)
             if (target.host == base.host) {
-                assertTrue(localFile(target.path).isFile, "Broken link on $base to $link")
+                val file = localFile(target.path)
+                assertTrue(file.isFile, "Broken link on $base to $link")
+                if (target.fragment != null && file.extension == "html") {
+                    val ids = Jsoup.parse(file, "UTF-8").select("[id]").eachAttr("id")
+                    assertTrue(target.fragment in ids, "Missing target on $base for $link")
+                }
             }
         }
     }
@@ -140,25 +168,6 @@ class WebsiteTest {
             assertTrue(bytes.isNotEmpty(), asset.attr(attr))
             val hash = MessageDigest.getInstance("SHA-256").digest(bytes)
             assertEquals("sha256-" + Base64.getEncoder().encodeToString(hash), asset.attr("integrity"), asset.attr(attr))
-        }
-    }
-
-    private fun checkStoreBadges(page: Document) {
-        val url = page.baseUri()
-        val badges = page.select(".store-badges")
-        if (url == "$origin/") assertTrue(badges.isNotEmpty())
-        for (group in badges) {
-            for ((platform, id) in mapOf("ios" to "1479297675", "macos" to "1478552452")) {
-                val link = group.select("a.$platform").single()
-                val store = URI(link.attr("href"))
-                assertEquals("apps.apple.com", store.host)
-                assertTrue(store.path.endsWith("/id$id"), url)
-                val image = link.select("img").single()
-                assertTrue(image.attr("alt").isNotBlank(), url)
-                val source = image.attr("src")
-                assertTrue(source.startsWith("/partials/store-badges/"), url)
-                assertTrue(localFile(source).readText().contains("<svg"), url)
-            }
         }
     }
 }

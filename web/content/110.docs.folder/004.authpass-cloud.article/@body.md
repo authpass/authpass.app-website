@@ -1,76 +1,48 @@
-# Beyond Password Management
+AuthPass Cloud does two things. It keeps your vault in sync between your devices, and it gives you a separate email address for each website. You don’t need it to use AuthPass.
 
-**AuthPass Cloud** are features to improve the standalone, offline 
-AuthPass Password Manager.
+!!! note "AuthPass Cloud is in beta"
+    Keep a copy of your vault somewhere else too. Use the email addresses for signing up to websites, not for important mail.
 
-Your passwords and password database are still completely in your control,
-and nothing changes on the encryption. But it allows additional features
-to further protect your accounts and privacy.
+## Sync your vault
 
-# Synchronize password databases between devices.
+Your vault is encrypted on your device before it’s uploaded. We store it, but we can’t open it. [See how to sync with AuthPass Cloud](/articles/sync-passwords-across-devices/).
 
-See your [news article](/articles/sync-passwords-across-devices) for how to use AuthPass Cloud to
-synchronize your passwords across all your devices.
+## A separate address for each website
 
-# Unlimited, Anonymous Email Addresses
+If every website gets its own address, you can tell who passed yours on. If one of them is hacked, your real address isn’t in the stolen data. You read all the mail in AuthPass.
 
-With **AuthPass Cloud** you can auto generate anonymous email 
-addresses for each of your online accounts. Just the same
-way, how you auto-generate your passwords using **AuthPass**.
+Mail that arrives there isn’t encrypted like your vault. Our server receives it and keeps it for you.
 
-Email Addresses are completely anonymously, and you can read the
-emails directly inside AuthPass. The main advantages are:
+## Sign in
 
-1. Every service has a different email address, so you know
-   which service spams your email address.
-2. Adds additional protection, as if a service is hacked, not even
-   your email address will be leaked.
+1. Open your vault, then **Settings → Vaults**. Choose **Authenticate with AuthPass Cloud**.
+2. Enter your email address. We use it to sign you in and to prevent abuse.
+3. Open the link in the email you get and confirm that you’re a person. Keep AuthPass open meanwhile.
 
-!!! warning
-    AuthPass Cloud is still in beta. We do not recommend using
-    generated emails for important correspondence, but only
-    for signing up for services to receive account related 
-    transactional emails.
-
-# Enable AuthPass Cloud
-
-To make use of auto generated email addresses you have to verify
-your real email address once. This is only to prevent spamming and
-keep usage under control. We only use the email address for
-authentication.
+Before AuthPass 2.0.0, you find this and your mailboxes in the **⋮** menu.
 
 {{render content=node.embed.figures.authenticate/}}
 
-1. In the password list choose 'Authenticate with AuthPass Cloud'
-2. Enter your Email address
-3. You will receive a confirmation link to your email address.
-4. Once you received your email click the link and verify 
-   that you are not a robot by checking the recaptcha.
-5. You are good to go 👍
+## Create an address
 
-# Generate Email Addresses
-
-After you have authenticated you can simply create an email address
-by clicking the `Generate Address` beside any entry value:
+Open an entry and choose **Edit**. Open the menu next to a field and choose **Generate Email**. AuthPass fills the new address into that field.
 
 {{render content=node.embed.figures.generate/}}
 
-# Read your Emails
+The recording is from an older version, where the button had another name.
 
-Although every account will receive its own email address, all
-emails can still be seen through one common interface.
+## Read your mail
 
-Just like before for Authentication select `AuthPass Mailboxes` from
-the AppBar menu.
+Choose **Mail** in the main navigation. It appears once you’re signed in to AuthPass Cloud. All mail is in one list.
 
 {{render content=node.embed.figures.emailList/}}
 
-Once you open an email, you will see the **associated mailbox**
-as well as for **which password entry** it was created.
+An open email shows which address it was sent to and which entry the address belongs to.
 
 {{render content=node.embed.figures.read/}}
 
-# Feedback and Questions
+## Sign out
 
-If you have any questions we would love to get feedback.
-Do not hesitate to [contact us](/docs/contact).
+Choose **Mail**, then **Sign out** in the menu at the top right. This only affects the device you’re using. Your mail and vaults stay in AuthPass Cloud. To read your mail, or to open and save those vaults on this device, sign in again with a new link.
+
+Do you have a question? [Ask in the forum](https://forum.authpass.app/) or [write to us](/docs/contact/).

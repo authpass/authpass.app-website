@@ -23,7 +23,7 @@ for linux and more.
 {{render content=node.embed.figures.windowsScreenshot /}}
 
 !!! success 'Windows Download'
-    Download Windows Setup: [AuthPass-setup-1.7.2_1333.exe](https://data.authpass.app/data/artifacts/AuthPass-setup-1.7.2_1333.exe) 
+    The installer of version 1.7.2 is no longer available. Get the current one on the [download page](/download/#dl-windows).
 
 
 !!! warning 'Experimental'

@@ -1,9 +1,6 @@
 seo:
-  title: '404 Page Not Found'
-  description: 'Page was not found.'
+  title: 'Page not found'
+  description: 'This page doesn’t exist.'
 includeInSitemap: false
 renderOnlyHtml: true
 renderPath: /404.html
-embed:
-  references:
-    surveysparrow: /partials/surveysparrow

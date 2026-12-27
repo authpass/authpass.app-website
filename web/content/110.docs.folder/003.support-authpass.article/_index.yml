@@ -1,16 +1,17 @@
 seo:
-  title: 'Support AuthPass & Get Involved'
-  description: 'Do you like AuthPass? There are many ways you can help us.'
+  title: 'Support AuthPass and take part'
+  description: 'Tell others, translate, test new versions, write code or give money.'
 date: 2020-04-18
 categories: ['Product']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
-title: 'Support AuthPass & Get Involved'
-subTitle: 'Do you like AuthPass? There are many ways you can help us.'
+title: 'Support AuthPass'
+slug: support-authpass-get-involved
+subTitle: 'Many ways to help, most of them free'
 embed:
   figures:
     sponsorButton:
-      title: 'GitHub Sponsor Button'
+      title: 'The Sponsor button on GitHub'
       image: ./github-sponsor-button.png
       resize:
         width: 600

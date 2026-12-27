@@ -24,6 +24,8 @@ function destination(link: URL): [string, string] | undefined {
         case 'f-droid.org': return ['store', 'fdroid'];
         case 'flathub.org': return ['store', 'flatpak'];
         case 'snapcraft.io': return ['store', 'snap'];
+        case 'chromewebstore.google.com': return ['store', 'chrome'];
+        case 'community.chocolatey.org': return ['store', 'chocolatey'];
         case 'packagecloud.io': return ['store', 'debian'];
         case 'www.fosshub.com': return ['download', 'fosshub'];
         case 'github.com':
@@ -53,6 +55,7 @@ export function startAnalytics() {
     if (canonical.origin !== origin || canonical.pathname === '/404.html') return;
     const page = canonical.pathname;
     const section = page === '/' ? 'Home' :
+        page === '/download/' ? 'Download' :
         page === '/docs/release-history/' ? 'Release history' :
         page.startsWith('/docs/install/') ? 'Installation' :
         page.startsWith('/docs/') ? 'Documentation' :

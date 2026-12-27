@@ -1,11 +1,7 @@
-# 404 Page Not Found
+The address may be mistyped, or the page has moved.
 
-Unfortunately we are not able to come up with the page you have 
-been requesting.
+* [Search in Help](/docs/#q)
+* [Download AuthPass](/download/)
+* [Go to the home page](/)
 
-But please, [let us know what you are looking for](mailto:hello@authpass.app) and we're 
-here to help!
-
-
-If you are just looking around, may we suggest you get started 
-at our [our wonderful homepage](/)
+If a link on this website led you here, please [tell us](/docs/contact/).

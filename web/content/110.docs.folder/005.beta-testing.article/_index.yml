@@ -1,9 +1,10 @@
 seo:
-  title: 'Help us beta testing AuthPass'
-  description: 'Install early access versions to help us test new features before they are released.'
+  title: 'Try new versions of AuthPass early'
+  description: 'Install test versions on your phone or computer and tell us what you find.'
 date: 2020-04-18
 categories: ['Product']
 author: 'Herbert Poul'
-title: 'Help us beta testing'
-subTitle: 'Install early access versions.'
+title: 'Try new versions early'
+slug: help-us-beta-testing
+subTitle: 'And help us find bugs'
 teaser: /docs/default-docs-teaser.png

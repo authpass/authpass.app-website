@@ -1,0 +1,14 @@
+<section class="h-sec" id="security" aria-labelledby="h-sec"><div class="wrap">
+  <div class="h-split">
+    <h2 id="h-sec">Encrypted here, stored where you say</h2>
+    <div class="h-stack">
+      <p>AuthPass encrypts your logins on your device before it saves them. Whoever stores your vault can’t read it, and that includes us.</p>
+      <p>Only your master password opens it, plus a key file if you set one up. Nobody can reset that password for you, so keep a note of it in a safe place.</p>
+    </div>
+  </div>
+  <ol class="h-flow">
+    <li><b>On your device</b><p>Your vault is opened and changed here. The master password never leaves it.</p></li>
+    <li><b>One encrypted file</b><p>That’s your whole vault. Copy it, back it up or move it whenever you like.</p></li>
+    <li><b>In the place you choose</b><p>This device, Google Drive, Dropbox, OneDrive, Nextcloud and other WebDAV servers, or AuthPass Cloud. <a href="/download/#matrix">What works on your devices</a></p></li>
+  </ol>
+</div></section>
