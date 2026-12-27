@@ -1,4 +1,4 @@
-The easiest way is to [add AuthPass from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). Did you install it by hand earlier? [Move to that version](#move-to-the-chrome-web-store-version), and Chrome keeps it up to date.
+The easiest way is to [add AuthPass from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). Did you install it by hand earlier? [Move to the store version](#move-to-the-chrome-web-store-version), and Chrome keeps it up to date.
 
 <!--more-->
 
@@ -29,7 +29,7 @@ Now connect it: [Fill logins in Chrome on Windows](../chrome-extension-windows).
 
 ## Update it
 
-1. Download the current version with the link above.
+1. Download the current version with the link above. Right now that’s 0.6.0, even if AuthPass 2.0.0 says it’s out of date.
 2. Replace the files in your folder with the new ones.
 3. Open `chrome://extensions` and click the round arrow on the AuthPass extension.
 

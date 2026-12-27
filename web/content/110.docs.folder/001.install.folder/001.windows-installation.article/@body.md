@@ -17,6 +17,8 @@ You can change later. Your vault is a file of its own, and both versions open it
 
 ## Installer
 
+The installer is a beta of AuthPass 2.0.0, so keep a copy of your vault.
+
 1. [Download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe) and open it.
 2. If Windows shows a warning, choose **More info**, then **Run anyway**. The installer isn’t signed yet.
 3. Follow the steps and open AuthPass.
