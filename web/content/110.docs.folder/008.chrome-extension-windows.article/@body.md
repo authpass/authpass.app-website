@@ -8,11 +8,11 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 * Google Chrome, installed for all users
 * AuthPass for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). The version from the Microsoft Store can’t connect to Chrome yet.
 
-The installer isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
+The installer is a beta of AuthPass 2.0.0, so keep a copy of your vault. It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
 
 ## 1. Open the Chrome settings in AuthPass
 
-Open your vault in AuthPass. Then choose **Settings**, and **AutoFill**. Before AuthPass 2.0.0, this screen is called **Preferences** and opens from the **⋮** menu.
+Open your vault in AuthPass. Then choose **Settings**, and **AutoFill**. Before AuthPass 2.0.0, this screen is called **Preferences** and opens from the **⋮** menu. The pictures here still show that version.
 
 {{render content=node.embed.figures.connect/}}
 
