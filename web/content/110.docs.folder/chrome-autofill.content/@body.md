@@ -11,7 +11,7 @@ If you don’t see the icon, click the puzzle piece first.
 
 ## 2. Click Compare codes
 
-AuthPass then shows a code. If Chrome shows the same one, choose your databases and confirm in AuthPass.
+AuthPass then shows a code. If Chrome shows the same one, choose your vaults and confirm in AuthPass.
 
 <div class="chrome-help" aria-hidden="true"><div class="chrome-help-page"><strong>Connect to AuthPass</strong><span class="chrome-help-button">Compare codes</span></div></div>
 
@@ -24,7 +24,8 @@ Then choose **Pair Chrome** in AuthPass again.
 
 The extension fills in logins from the AuthPass app on the same computer. You need AuthPass 1.10.0 or later:
 
-* **Windows 11:** [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**. You also need [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) and Chrome installed for all users. The version from the Microsoft Store can’t connect to Chrome yet.
+* **Windows 11:** [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**. You also need [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) and Chrome installed for all users. The version from the Microsoft Store can’t connect to Chrome yet. The installer is a beta of AuthPass 2.0.0, so keep a copy of your vault.
 * **Mac with Apple silicon, macOS 15 or later:** [Mac App Store](https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&at=11l8ru). If it still shows an older version there, 1.10.0 isn’t out for the Mac yet.
+* **Linux (64-bit PC):** you need AuthPass 2.0.0 or later, which is a beta right now. On Debian, Ubuntu and Linux Mint, use the [apt repository](/docs/install/linux-installation/#debian-apt-repository) or [download the .deb](https://data.authpass.app/data/artifacts/authpass-linux-latest.deb). The versions from the Snap Store and Flathub can’t connect to Chrome. You also need Chrome from [google.com/chrome](https://www.google.com/chrome/), not a Snap or Flatpak.
 
-Then open or create your database in AuthPass and choose **Preferences → Chrome autofill → Pair Chrome**. The [Windows guide](../chrome-extension-windows) shows every step with pictures.
+Then open or create your vault in AuthPass and choose **Settings → AutoFill → Pair Chrome**. In AuthPass 1.10.0, choose **Preferences → Chrome autofill** instead. The [Windows guide](../chrome-extension-windows) shows every step with pictures.

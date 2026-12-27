@@ -12,7 +12,7 @@ The installer isn’t signed yet, so Windows shows a warning. Choose **More info
 
 # 1. Open the Chrome settings in AuthPass
 
-Open your database in AuthPass. Then choose **Preferences** in the menu at the top right, and **Chrome autofill**.
+Open your vault in AuthPass. Then choose **Settings**, and **AutoFill**. Before AuthPass 2.0.0, choose **Preferences** in the menu at the top right, and **Chrome autofill**. The pictures here still show that version.
 
 {{render content=node.embed.figures.connect/}}
 
@@ -28,7 +28,7 @@ AuthPass now shows a code too. **Only continue if both codes are the same.**
 
 {{render content=node.embed.figures.compare/}}
 
-1. Select the databases Chrome may use.
+1. Select the vaults Chrome may use.
 2. Choose how often Windows Hello should ask before a login is filled. **Every 15 minutes** is a good start.
 3. Click **Codes match · Pair** and confirm with Windows Hello.
 
@@ -57,24 +57,26 @@ The login is filled in, and you decide when to sign in. If nothing is saved for 
 
 # Try it with a test login
 
-1. In AuthPass, add an entry with the website `https://web.authpass.app/autofill-test.html`, the user name `sam@example.invalid` and a made-up password. Save it and keep your database open.
+1. In AuthPass, add an entry with the website `https://web.authpass.app/autofill-test.html`, the user name `sam@example.invalid` and a made-up password. Save it and keep your vault open.
 2. Open the [test page](https://web.authpass.app/autofill-test.html) and click AuthPass in Chrome’s toolbar.
 3. Choose the login in AuthPass. Both fields are filled, and nothing is sent.
 
 # After restarting AuthPass
 
-Chrome access is locked after each start. Fill a login as usual. AuthPass then asks you to unlock it with Windows Hello. If your database is closed, it leads you there first.
+Chrome access is locked after each start. Fill a login as usual. AuthPass then asks you to unlock it with Windows Hello. If your vault is closed, it leads you there first.
 
 {{render content=node.embed.figures.unlock/}}
 
 # Change or remove the connection
 
-Go back to **Preferences → Chrome autofill** in AuthPass.
+Go back to **Settings → AutoFill** in AuthPass.
 
 {{render content=node.embed.figures.paired/}}
 
 * **Lock Chrome access** stops filling until you unlock it again.
-* **Disconnect Chrome** ends the connection. Pair again to choose other databases.
+* **Disconnect Chrome** ends the connection.
+
+The same page shows which vaults Chrome may use. You can add or remove them there without pairing again.
 
 Before you uninstall AuthPass or move the portable version, choose **Disconnect Chrome**, then **Remove registration**.
 
