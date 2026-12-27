@@ -14,6 +14,6 @@ title: 'Keep your passkeys in your own vault'
 embed:
   figures:
     signin:
-      title: 'Signing in with a passkey from AuthPass on Android.'
+      title: 'Signing in with a passkey from AuthPass on Android. The picture shows a test website.'
       image: ./sign-in.png
       resize: { width: 300, fillType: Fit }

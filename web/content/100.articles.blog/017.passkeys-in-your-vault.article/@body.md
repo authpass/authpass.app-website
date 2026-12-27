@@ -11,8 +11,8 @@ lock, and you’re signed in.
 
 * **A fake login page can’t use it.** A passkey only works on the website it was created
   for.
-* **The website has nothing worth stealing.** It only gets a public key, which nobody can
-  use to sign in.
+* **A leak at the website can’t give it away.** The website only gets a public key, which
+  nobody can use to sign in.
 
 {{render content=node.embed.figures.signin /}}
 
@@ -26,7 +26,7 @@ AuthPass stores them the same way as KeePassXC, so they aren’t tied to one app
 
 ## What you need
 
-* **Android:** AuthPass 1.10.0 and Android 14 or later, with a screen lock.
+* **Android:** AuthPass 2.0.0 and Android 14 or later, with a screen lock.
 * **Mac:** AuthPass 2.0.0 and Touch ID. Signing in works on macOS 14 or later, creating a
   passkey on macOS 15 or later. A vault in an older format has to be upgraded to KDBX 4
   first, which you can do under **Settings → Vaults → Details of** your vault.
@@ -39,7 +39,8 @@ but don’t have a date.
 1. Turn on passkeys. On Android, open **Settings → AutoFill** and tap **Passkeys**. On a
    Mac, open **Settings → AutoFill** and click **Turn on** under **Safari and other apps**.
 2. Sign in to a website and look for passkeys in its security settings.
-3. Create the passkey and check that **AuthPass** is shown before you confirm.
+3. Create the passkey and check that **AuthPass** is shown before you confirm. On a Mac,
+   your vault has to be open in AuthPass for that.
 
 On Android, Chrome may offer Google’s password manager first. The
 [passkey guide](/docs/passkeys) shows how to pick AuthPass instead.
