@@ -40,8 +40,9 @@ Choose the guide for your device:
 * [iPhone and iPad](/docs/#h-iphone)
 * [Mac](/docs/#h-mac)
 * [Chrome on Windows](/docs/chrome-extension-windows/)
+* [Chrome on Linux](/docs/install/linux-installation/#fill-logins-in-chrome), from version 2.0.0
 
-There is no autofill on Linux yet. You can copy the username and password from AuthPass there.
+Everywhere else, you can copy the username and password from AuthPass.
 
 ## Keep a second copy
 

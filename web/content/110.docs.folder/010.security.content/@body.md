@@ -34,6 +34,14 @@ The [source code of the app](https://github.com/authpass/authpass) is public, an
 
 We use AI tools to look for security problems in the code. No independent security company has audited AuthPass.
 
+## How we test
+
+More than 1,400 automatic tests run on GitHub when the code of the app changes. They check, for example, that AuthPass reads and saves vaults correctly, and that it refuses to fill a login on the wrong website. [Anyone can see the results](https://github.com/authpass/authpass/actions).
+
+We also fill logins in the real Chrome on Windows and Linux, with made-up vaults. The [Linux guide](/docs/install/linux-installation/#tested-on) lists the systems we tried.
+
+Tests find mistakes, but they can’t prove that there are none.
+
 ## If AuthPass ever goes away
 
 Your vault doesn’t depend on us. Other apps that read the KDBX format, such as [KeePassXC](https://keepassxc.org/), can open it. If it’s in AuthPass Cloud, keep a copy somewhere else too.

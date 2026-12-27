@@ -178,7 +178,7 @@
         </section>
         <section class="plat" id="dl-linux">
           <h2>Linux <span class="mine d-linux">your device</span></h2>
-          <p>The apt repository and the .deb are for 64-bit PCs (x86). There is no autofill on Linux yet.</p>
+          <p>The apt repository and the .deb are for 64-bit PCs (x86). From 2.0.0, AuthPass fills logins in Chrome. See <a href="/docs/install/linux-installation/#tested-on">where we tested it</a>.</p>
           <ul class="src">
             <li><div><h3>apt repository</h3><p>For Debian, Ubuntu, Linux Mint and relatives. Updates with your system.</p></div><div class="ver"><b>{{ releases.apt.version }}</b><span>{{ releases.apt.note }}</span></div><a class="btn" href="https://packagecloud.io/authpass/authpass">See repository</a></li>
             <li><div><h3>.deb and .tar.gz</h3><p>For everything else, or to look inside first.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn line" href="https://github.com/authpass/authpass/releases/latest">GitHub release</a></li>
@@ -198,7 +198,7 @@ sudo apt-get install authpass</pre>
         </section>
         <section class="plat" id="dl-chrome">
           <h2>Chrome extension</h2>
-          <p>Needs the app, version 1.10.0 or later, on Windows 11 or on a Mac with Apple silicon and macOS 15.</p>
+          <p>Needs the app, version 1.10.0 or later, on Windows 11 or on a Mac with Apple silicon and macOS 15. On Linux, it needs 2.0.0 or later.</p>
           <ul class="src">
             <li><div><h3>Chrome Web Store</h3><p>Fills the login you choose in the app. Your logins stay in AuthPass until then.</p></div><div class="ver"><b>{{ releases.chrome.version }}</b><span>{{ releases.chrome.note }}</span></div><a class="btn line" href="https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli">Chrome Web Store</a></li>
           </ul>
@@ -212,7 +212,7 @@ sudo apt-get install authpass</pre>
       <p>AuthPass doesn’t do the same on every device. This is the state of {{ checked }}, taken from the app’s source code, the change log and the stores.</p>
       <ul class="legend">
         <li><i class="mk y"></i>Works</li>
-        <li><i class="mk s"></i>From 1.10.0</li>
+        <li><i class="mk s"></i>From the version shown</li>
         <li><i class="mk n"></i>Not available</li>
         <li><i class="mk u"></i>Not confirmed</li>
       </ul>
@@ -233,7 +233,7 @@ sudo apt-get install authpass</pre>
             <td class="c-i y">Yes<small>Safari</small></td>
             <td class="c-m s">From 1.10.0<small>Safari. Chrome on Apple silicon with macOS 15</small></td>
             <td class="c-w s">From 1.10.0<small>Chrome on Windows 11 with Windows Hello. Not with the Microsoft Store version</small></td>
-            <td class="c-l n">No</td><td class="c-b n">No</td></tr>
+            <td class="c-l s">From 2.0.0<small>Chrome on 64-bit PCs. Not with the versions from Flathub or the Snap Store</small></td><td class="c-b n">No</td></tr>
           <tr><th scope="row">Passkeys</th>
             <td class="c-a s">From 1.10.0<small>Android 14 or later</small></td>
             <td class="c-i n">No</td>

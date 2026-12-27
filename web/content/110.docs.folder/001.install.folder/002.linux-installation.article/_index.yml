@@ -8,3 +8,14 @@ teaser: authpass-platform-composition.png
 title: 'Install AuthPass on Linux'
 subTitle: 'With apt, or as a package'
 slug: linux-installation
+embed:
+  figures:
+    kde:
+      title: 'An open vault in KDE Plasma'
+      image: ./kde.jpg
+    gnome:
+      title: 'An open vault in GNOME on Ubuntu'
+      image: ./gnome.jpg
+    xfce:
+      title: 'Choosing a login for Chrome in Xfce'
+      image: ./xfce.jpg
