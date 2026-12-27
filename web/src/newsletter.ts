@@ -8,8 +8,7 @@ export function startNewsletter() {
 
         const show = (message: string, ok: boolean) => {
             status.textContent = message;
-            status.classList.toggle('has-text-success-dark', ok);
-            status.classList.toggle('has-text-danger-dark', !ok);
+            status.classList.toggle('failed', !ok);
         };
 
         form.addEventListener('submit', async event => {

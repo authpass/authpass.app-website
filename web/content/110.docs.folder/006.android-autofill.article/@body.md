@@ -8,15 +8,18 @@ apps and in Chrome, Firefox and Brave. In our tests on a Galaxy A54, it didn’t
 work in Edge and Samsung Internet. [Passkeys](/docs/passkeys) work in all five
 browsers.
 
-On Android 8 to 11, switch on **Enable autofill** in the preferences instead.
+On Android 8 to 11, you only need step 1. Before AuthPass 2.0.0, the switch is
+called **Enable autofill** there.
 AuthPass opens when you choose **Autofill with AuthPass**, and you pick the login
 there. The other settings on this page need Android 12.
 
 ## 1. Turn it on
 
-1. In AuthPass, open the **⋮** menu and choose **Preferences**.
+1. In AuthPass, open **Settings → AutoFill**.
 2. Switch on **Use AuthPass for Android autofill**.
 3. Choose **AuthPass Autofill** in the Android settings that open, then go back.
+
+Before AuthPass 2.0.0, you find all of this under **Preferences** in the **⋮** menu.
 
 AuthPass then replaces the password manager you used for autofill before. On
 Android 14 or later, it can also become your preferred service for
@@ -26,7 +29,7 @@ Android 14 or later, it can also become your preferred service for
 
 Chrome uses its own password manager until you change that.
 
-1. In the AuthPass preferences, tap **Enable AutoFill in Chrome**.
+1. In AuthPass, tap **Enable AutoFill in Chrome** on the same page.
 2. Select **Autofill using another service**.
 3. Restart Chrome.
 
@@ -42,7 +45,7 @@ Chrome’s setting, you find it in the same place in Chrome.
 Tap the username or password field. Android shows one of these:
 
 * **Search AuthPass** lets you find a login by title or username.
-* **Unlock AuthPass** appears when your databases are locked, or when you have to
+* **Unlock AuthPass** appears when your vaults are locked, or when you have to
   confirm again before filling.
 * **A matching login** appears if you switch on suggestions, described below.
 
@@ -66,8 +69,8 @@ doesn’t save new passwords you type into a form.
 
 ## See matching logins right away
 
-Switch on **Show matching accounts** in the preferences. Android then shows up
-to two matching logins below the field, with the title and a shortened username.
+Switch on **Show matching accounts** under **Settings → AutoFill**. Android then shows
+up to two matching logins below the field, with the title and a shortened username.
 This is off at first, because anyone looking at your screen can see them.
 
 {{render content=node.embed.figures.suggestions /}}
@@ -82,23 +85,23 @@ on `https://www.example.com`. You can still find it with **Search AuthPass**.
 2. Tick **Remember this app for this login**.
 3. Tap **Share and remember**.
 
-The link is saved in the entry, so it syncs with your database. AuthPass still
+The link is saved in the entry, so it syncs with your vault. AuthPass still
 asks before each fill in an app.
 
 ## Choose how often you unlock
 
-Two settings in the preferences decide this:
+Two settings under **Settings → Security and privacy** decide this:
 
 * **Reuse unlocked vaults for autofill** is how long you can fill without
   unlocking again after you leave AuthPass. It starts at 1 minute. You can choose
   30 seconds, 5 minutes or **Ask every time**.
 * **Lock AuthPass after inactivity** starts at 5 minutes. Turning off the screen
-  always locks your databases.
+  always locks your vaults.
 
-## Leave a database out
+## Leave a vault out
 
-Open the **⋮** menu, tap the name of the open database and switch off
-**AutoFill**. Its logins and [passkeys](/docs/passkeys) are then no longer
+In AuthPass, open **Settings → Vaults**. Tap **Details of** followed by the
+name of your vault, and switch off **AutoFill**. Its logins and [passkeys](/docs/passkeys) are then no longer
 offered.
 
 ## If something goes wrong
@@ -108,7 +111,7 @@ offered.
 * **Nothing appears in Edge or Samsung Internet.** Samsung Internet didn’t ask
   AuthPass for logins in our tests, and Edge didn’t keep the setting for another
   service. Use Chrome, Firefox or Brave, or copy the password from AuthPass.
-* **Nothing appears in any app.** Open the AuthPass preferences and check that
+* **Nothing appears in any app.** Open **Settings → AutoFill** in AuthPass and check that
   **Use AuthPass for Android autofill** is still on.
 * **Nothing appears on one website or in one app.** AuthPass stays out of
   websites without `https://`, web pages shown inside an app, and forms for
@@ -120,9 +123,9 @@ offered.
   and titles with `@`, `/` or `\` aren’t suggested either. **Search AuthPass**
   still finds them.
 * **“Remember this app” is missing.** It’s only for apps, not for websites. Open
-  the database in AuthPass and save any changes, then choose **Search AuthPass**
-  again. AuthPass can’t add the link to a read-only database.
+  the vault in AuthPass and save any changes, then choose **Search AuthPass**
+  again. AuthPass can’t add the link to a read-only vault.
 
 Still stuck? Ask on the [forum](https://forum.authpass.app/c/user-help/5) and
 include your phone, Android version and the app or browser. Please leave out
-passwords and database files.
+passwords and vault files.

@@ -1,0 +1,992 @@
+svg.h-i {
+  width: 1.25em;
+  height: 1.25em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.h-lead {
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+  line-height: 1.5;
+}
+.h-soft {
+  color: var(--soft);
+}
+.h-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.h-quiet {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.h-hero {
+  padding-top: clamp(40px, 5vw, 72px);
+  position: relative;
+}
+.h-hero-text {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: 28px 88px;
+  align-items: start;
+}
+.h-hero h1 {
+  grid-column: 1/-1;
+}
+.h-get {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.h-get p {
+  max-width: 15em;
+}
+.h-stage {
+  position: relative;
+  margin-top: clamp(36px, 4vw, 56px);
+  padding-bottom: 56px;
+}
+.h-stage::before {
+  content: "";
+  position: absolute;
+  inset: 38% 0 0;
+  background: var(--panel);
+}
+.h-stage > .wrap {
+  position: relative;
+}
+.h-stage figcaption {
+  margin-top: 24px;
+  color: var(--soft);
+}
+.h-duo {
+  position: relative;
+  padding-right: 112px;
+}
+.h-win {
+  border-radius: 14px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.h-win-top {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 14px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 0.8125rem;
+  position: relative;
+  justify-content: center;
+}
+.h-win-top i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--outline);
+  opacity: 0.55;
+  position: absolute;
+  left: 14px;
+}
+.h-win-top i + i {
+  left: 32px;
+}
+.h-win-top i + i + i {
+  left: 50px;
+}
+.h-panes {
+  display: grid;
+  grid-template-columns: 88px 310px minmax(0, 1fr);
+  min-height: 540px;
+}
+.h-bar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  font-size: 1.125rem;
+}
+.h-bar > .h-i {
+  color: var(--soft);
+}
+.h-bar b .h-i {
+  color: var(--primary);
+  vertical-align: -0.25em;
+}
+.h-rail {
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+}
+.h-to {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+.h-to i {
+  width: 56px;
+  height: 32px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+}
+.h-to .h-i {
+  width: 22px;
+  height: 22px;
+}
+.h-to.h-on {
+  font-weight: 700;
+}
+.h-to.h-on i {
+  background: var(--sel);
+  color: var(--on-sel);
+}
+.h-low {
+  margin-top: auto;
+}
+.h-new {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: grid;
+  place-items: center;
+}
+.h-find {
+  margin: 0 16px 10px;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--soft);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.h-bar b {
+  font-weight: 500;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.h-pane-list {
+  border-right: 1px solid var(--line);
+  min-width: 0;
+}
+.h-pane-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.h-row {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  min-height: 60px;
+  padding: 7px 16px;
+  background: none;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text);
+}
+.h-row:hover {
+  background: var(--panel);
+}
+.h-row:focus-visible {
+  outline-offset: -3px;
+}
+.h-row b {
+  display: block;
+  font-weight: 500;
+}
+.h-row small {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--soft);
+}
+.h-row .h-group {
+  font-size: 0.75rem;
+}
+.h-row .h-group .h-i,
+.h-meta small .h-i {
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  display: inline-block;
+  vertical-align: -0.2em;
+}
+.h-quick {
+  display: flex;
+  gap: 14px;
+}
+.h-row .h-quick .h-i {
+  width: 20px;
+  height: 20px;
+}
+.h-row .h-i {
+  width: 24px;
+  height: 24px;
+  color: var(--soft);
+  justify-self: center;
+}
+.h-row[aria-pressed="true"] {
+  background: var(--sel);
+  color: var(--on-sel);
+  box-shadow: inset -4px 0 0 var(--primary);
+}
+.h-row[aria-pressed="true"] :is(small, .h-i) {
+  color: var(--on-sel);
+}
+.h-pane-entry {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.h-pane-entry .h-entry {
+  padding-right: 196px;
+}
+.h-edit {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.h-pane-entry .h-bar {
+  padding-right: 24px;
+}
+.h-back {
+  display: none;
+  background: none;
+  border: 0;
+  min-width: 44px;
+  min-height: 44px;
+  margin-left: -12px;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+}
+.h-entry {
+  padding: 4px 20px 24px;
+}
+.h-meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.h-meta .h-tile {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: var(--panel);
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  flex: none;
+}
+.h-meta .h-tile .h-i {
+  width: 30px;
+  height: 30px;
+}
+.h-meta b {
+  display: block;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+.h-meta small {
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+// The login has the shape of the logo, as in the app. The bow ends at a fixed
+// distance from the right, so that it fits any width.
+.h-key {
+  position: relative;
+  max-width: 460px;
+}
+.h-band {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+  padding: 8px 98px 8px 20px;
+  line-height: 1.3;
+}
+.h-band[hidden],
+.h-line[hidden] {
+  display: none;
+}
+.h-band > span:first-child {
+  flex: 1;
+  min-width: 0;
+}
+.h-band small {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.h-band b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.h-band .h-i {
+  width: 20px;
+  height: 20px;
+}
+.h-band1 {
+  background: var(--band1);
+  color: #ffffff;
+  color: light-dark(#ffffff, #0c0e2a);
+  clip-path: polygon(
+    0 100%,
+    9px 9px,
+    11px 4px,
+    15px 1px,
+    20px 0,
+    calc(100% - 94px) 0,
+    calc(100% - 74px) 66%,
+    calc(100% - 69px) 80%,
+    calc(100% - 62px) 91%,
+    calc(100% - 53px) 98%,
+    calc(100% - 40px) 100%
+  );
+}
+.h-band2 {
+  min-height: 74px;
+  padding: 8px 8px 8px 20px;
+  gap: 4px;
+  background: var(--band2);
+  color: #14163a;
+  border-radius: 0 8px 8px 0;
+}
+.h-band3 {
+  background: var(--band3);
+  color: #ffffff;
+  clip-path: polygon(
+    0 0,
+    9px calc(100% - 9px),
+    11px calc(100% - 4px),
+    15px calc(100% - 1px),
+    20px 100%,
+    calc(100% - 94px) 100%,
+    calc(100% - 74px) 34%,
+    calc(100% - 69px) 20%,
+    calc(100% - 62px) 9%,
+    calc(100% - 53px) 2%,
+    calc(100% - 40px) 0
+  );
+}
+.h-teeth {
+  position: absolute;
+  top: 140px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  background: var(--band3);
+  clip-path: polygon(0 0, 100% 0, 100% 24px, 24px 24px, 24px 12px, 12px 12px, 12px 100%, 0 100%);
+}
+.h-reveal {
+  background: none;
+  border: 0;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 8px;
+  flex: none;
+}
+.h-reveal:hover {
+  background: rgb(20 22 58/0.12);
+}
+.h-reveal:focus-visible {
+  outline-color: #14163a;
+}
+.h-reveal .h-i {
+  width: 24px;
+  height: 24px;
+}
+.h-copy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 14px;
+  border-radius: 7px;
+  background: #14163a;
+  color: var(--band2);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+.h-mono,
+.h-otp {
+  font-family: var(--mono);
+}
+.h-band .h-otp {
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+.h-ring {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  transform: rotate(-90deg);
+}
+.h-ring circle {
+  fill: none;
+  stroke-width: 4;
+  stroke: currentColor;
+}
+.h-ring .h-t {
+  opacity: 0.35;
+}
+.h-line {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 460px;
+  margin-top: 10px;
+  min-height: 64px;
+  padding: 0 16px 0 20px;
+}
+.h-line > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.h-line small {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--soft);
+}
+.h-line .h-i {
+  color: var(--soft);
+}
+.h-foot {
+  margin-top: 14px;
+  padding-left: 20px;
+  color: var(--soft);
+  font-size: 0.8125rem;
+}
+.h-phone {
+  width: 276px;
+  border-radius: 36px;
+  padding: 9px;
+  background: #22243c;
+  box-shadow: var(--shadow);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  text-align: left;
+}
+.h-scr {
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  position: relative;
+  height: 540px;
+  display: flex;
+  flex-direction: column;
+}
+.h-duo .h-phone {
+  position: absolute;
+  right: 0;
+  bottom: -28px;
+}
+.h-duo .h-phone .h-scr {
+  height: 438px;
+}
+.h-st {
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  flex: none;
+}
+.h-phone .h-bar {
+  height: 52px;
+  padding: 0 16px;
+  flex: none;
+}
+.h-phone .h-row {
+  min-height: 0;
+  padding: 6px 14px;
+  gap: 12px;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  cursor: default;
+}
+.h-phone .h-row:hover {
+  background: none;
+}
+.h-fab {
+  position: absolute;
+  right: 12px;
+  bottom: 74px;
+  height: 48px;
+  padding: 0 18px 0 14px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+.h-phone-rows {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.h-tabs {
+  flex: none;
+  height: 64px;
+  background: var(--panel);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+.h-tabs .h-to {
+  font-size: 0.6875rem;
+}
+.h-tabs .h-to i {
+  width: 48px;
+  height: 28px;
+}
+.h-fab .h-i {
+  width: 24px;
+  height: 24px;
+}
+.h-sec {
+  padding-block: clamp(64px, 8vw, 112px);
+}
+.h-sec + .h-sec {
+  padding-top: 0;
+}
+.h-tint {
+  background: var(--panel);
+}
+.h-sec.h-tint,
+.h-sec.h-tint + .h-sec {
+  padding-top: clamp(64px, 8vw, 112px);
+}
+.h-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px 72px;
+}
+.h-stack > * + * {
+  margin-top: 1em;
+}
+.h-fill {
+  display: grid;
+  grid-template-columns: 276px minmax(0, 1fr);
+  gap: 48px 88px;
+  align-items: center;
+}
+.h-ways {
+  margin-top: 28px;
+}
+.h-ways > div {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 4px 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.h-tint .h-ways > div {
+  border-color: color-mix(in srgb, var(--outline) 45%, transparent);
+}
+.h-ways dt {
+  font-weight: 500;
+}
+.h-ways dd {
+  margin: 0;
+}
+.h-from {
+  color: var(--soft);
+  font-size: 1rem;
+  white-space: nowrap;
+}
+.h-site {
+  padding: 20px 20px 0;
+  flex: 1;
+}
+.h-url {
+  margin: 8px 12px 0;
+  background: var(--panel);
+  border-radius: 18px;
+  padding: 7px 14px;
+  font-size: 0.8125rem;
+  color: var(--soft);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex: none;
+}
+.h-url .h-i {
+  width: 14px;
+  height: 14px;
+}
+.h-site h4 {
+  margin: 18px 0 18px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+.h-site .h-in {
+  border: 1.5px solid var(--outline);
+  border-radius: 10px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  color: var(--soft);
+}
+.h-site .h-in.h-on {
+  border: 2px solid var(--text);
+}
+.h-site .h-in.h-on::before {
+  content: "";
+  width: 2px;
+  height: 22px;
+  background: var(--text);
+  margin-right: 2px;
+}
+.h-site .h-go {
+  border-radius: 10px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--text);
+  color: var(--bg);
+  margin-top: 14px;
+  font-weight: 500;
+}
+.h-drop {
+  background: var(--bg);
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 12px 28px -8px rgba(24, 26, 51, 0.35);
+  margin: 6px 0 14px;
+  position: relative;
+  z-index: 1;
+}
+.h-drop div {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 14px;
+  min-height: 56px;
+}
+.h-drop b {
+  font-weight: 500;
+  display: block;
+}
+.h-drop small {
+  color: var(--soft);
+  font-size: 0.8125rem;
+}
+.h-drop svg.h-logo {
+  width: 28px;
+  height: 20px;
+}
+.h-drop .h-i {
+  color: var(--primary);
+  width: 22px;
+  height: 22px;
+  justify-self: center;
+}
+.h-steps {
+  counter-reset: s;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.h-steps li {
+  counter-increment: s;
+  position: relative;
+  padding: 0 0 18px 48px;
+}
+.h-steps li::before {
+  content: counter(s);
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--sel);
+  color: var(--on-sel);
+  display: grid;
+  place-items: center;
+  font-weight: 500;
+  font-size: 1rem;
+}
+.h-facts {
+  border-top: 1px solid var(--line);
+}
+.h-facts > div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 4px 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.h-facts dt {
+  color: var(--soft);
+}
+.h-facts dd {
+  margin: 0;
+}
+.h-faq {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+}
+.h-faq details {
+  border-bottom: 1px solid var(--line);
+}
+.h-faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  min-height: 68px;
+  padding: 14px 0;
+  font-weight: 500;
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+.h-faq summary::-webkit-details-marker {
+  display: none;
+}
+.h-faq summary .h-i {
+  color: var(--primary);
+  transition: transform 0.15s;
+}
+.h-faq details[open] summary .h-i {
+  transform: rotate(180deg);
+}
+.h-faq details > div {
+  padding: 0 64px 24px 0;
+  max-width: 46em;
+}
+.h-last {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+@media (max-width: 1080px) {
+  .h-duo {
+    padding-right: 0;
+  }
+  .h-pane-entry .h-entry {
+    padding-right: 24px;
+  }
+  .h-duo .h-phone {
+    display: none;
+  }
+  .h-fill {
+    gap: 48px 56px;
+  }
+}
+@media (max-width: 900px) {
+  .h-hero-text,
+  .h-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .h-fill {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .h-fill .h-phone {
+    order: 2;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 760px) {
+  .h-panes {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .h-rail {
+    display: none;
+  }
+  .h-win-top {
+    display: none;
+  }
+  .h-pane-list {
+    border: 0;
+    display: none;
+  }
+  .h-show-list .h-pane-list {
+    display: block;
+  }
+  .h-show-list .h-pane-entry {
+    display: none;
+  }
+  .h-back {
+    display: grid;
+  }
+  .h-pane-entry .h-entry {
+    padding: 4px 16px 20px;
+  }
+  .h-stage {
+    padding-bottom: 36px;
+  }
+  .h-get {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .h-get p {
+    max-width: none;
+  }
+  .h-ways > div,
+  .h-facts > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .h-from {
+    white-space: normal;
+  }
+  .h-faq details > div {
+    padding-right: 0;
+  }
+}
+
+// The smallest phones keep the values and drop the decoration.
+@media (max-width: 359px) {
+  .h-ring,
+  .h-copy,
+  .h-band1 > .h-i,
+  .h-band3 > .h-i {
+    display: none;
+  }
+}
+
+:root {
+  --soft: var(--text2);
+  --shadow:
+    0 1px 2px rgb(24 26 51/0.08), 0 18px 48px -12px rgb(37 43 120/0.28),
+    0 0 0 1px var(--line);
+}
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --shadow:
+      0 1px 2px rgb(24 26 51/0.08), 0 18px 48px -12px light-dark(rgb(37 43 120/0.28), rgb(0 0 0/0.7)),
+      0 0 0 1px var(--line);
+  }
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+.wrap {
+  max-width: 1200px;
+}
+.btn.big {
+  min-height: 56px;
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 1.125rem;
+}
+.home main {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.home main h1 {
+  font-size: clamp(2.35rem, 1.5rem + 3.4vw, 3.9rem);
+  line-height: 1.06;
+  letter-spacing: -0.034em;
+}
+.home main h2 {
+  font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -0.024em;
+}
+.home main h3 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.home main .h-row b {
+  font-weight: 500;
+}
+.home main :is(.h-meta, .h-bar, .h-band) b {
+  font-weight: 700;
+}
+.h-plan-link {
+  margin-top: 14px;
+  font-size: 1rem;
+}
+.h-plan-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+:root .h-phone {
+  background: #22243c;
+  background: light-dark(#22243c, #3a3e5c);
+}
+.h-flow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.35fr;
+  margin-top: 52px;
+  border-top: 3px solid var(--primary);
+}
+.h-flow li {
+  padding: 22px 40px 0 0;
+  position: relative;
+}
+.h-flow li + li {
+  padding-left: 28px;
+  border-left: 1px solid var(--line);
+}
+.h-flow b {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.h-flow p {
+  margin-top: 8px;
+}
+
+@media (max-width: 719px) {
+  .home main {
+    font-size: 17px;
+  }
+}

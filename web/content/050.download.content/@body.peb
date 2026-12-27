@@ -1,0 +1,274 @@
+{% set releases = renderContext.rootNode.releases %}
+{% set checked = renderContext.rootNode.releasesChecked %}
+  <div class="wrap">
+    <div class="lead" id="plan">
+      <h1>Get AuthPass</h1>
+      <p>Say what you use, and the three steps below change to match.</p>
+    </div>
+    <div class="ask">
+      <fieldset>
+        <legend>Your phone</legend>
+        <div class="opts">
+          <label><input type="radio" name="ph" id="ph-android" checked>Android</label>
+          <label><input type="radio" name="ph" id="ph-iphone">iPhone, iPad</label>
+          <label><input type="radio" name="ph" id="ph-none">None</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Your computer</legend>
+        <div class="opts">
+          <label><input type="radio" name="co" id="co-mac">Mac</label>
+          <label><input type="radio" name="co" id="co-windows" checked>Windows</label>
+          <label><input type="radio" name="co" id="co-linux">Linux</label>
+          <label><input type="radio" name="co" id="co-none">None</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Your passwords</legend>
+        <div class="opts">
+          <label><input type="radio" name="pw" id="pw-new" checked>Starting fresh</label>
+          <label><input type="radio" name="pw" id="pw-have">I have a vault</label>
+        </div>
+      </fieldset>
+      <p class="promise">Your answers stay in this page. They aren’t saved, and they aren’t sent anywhere.</p>
+    </div>
+
+    <h2 class="vh">Your steps</h2>
+    <div class="plan">
+      <ol class="steps">
+        <li>
+          <span class="num" aria-hidden="true">1</span>
+          <h3>Install AuthPass</h3>
+          <div class="dev mine d-android">
+            <h4>Android</h4>
+            <a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a>
+            <p class="small">Android 7 or later. <a href="#dl-android">F-Droid</a> has it too, without Google Drive, Dropbox and OneDrive.</p>
+          </div>
+          <div class="dev mine d-iphone">
+            <h4>iPhone and iPad</h4>
+            <a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a>
+            <p class="small">iOS 15 or later. Autofill needs iOS 17.</p>
+          </div>
+          <div class="dev mine d-mac">
+            <h4>Mac</h4>
+            <a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a>
+            <p class="small">macOS 13 or later, Apple silicon and Intel. There is also <a href="#dl-mac">a ZIP on GitHub</a>.</p>
+          </div>
+          <div class="dev mine d-windows">
+            <h4>Windows</h4>
+            <a class="btn" href="https://www.microsoft.com/store/apps/9P5N6ZNPSFBN">Microsoft Store</a>
+            <p class="small">Windows 10 or later. To fill logins in Chrome, use the <a href="#dl-windows">installer</a> instead.</p>
+          </div>
+          <div class="dev mine d-linux">
+            <h4>Linux</h4>
+            <a class="btn" href="#dl-linux">Install with apt</a>
+            <p class="small">For Debian, Ubuntu and Linux Mint. Snap and Flathub have <a href="#dl-linux">older versions</a> right now.</p>
+          </div>
+          <div class="dev mine zero">
+            <h4>No device of your own?</h4>
+            <a class="btn" href="https://web.authpass.app/">Open the web app</a>
+            <p class="small">It works in any current browser and opens vaults from AuthPass Cloud.</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">2</span>
+          <h3><span class="mine p-new">Create your vault</span><span class="mine p-have">Open your vault</span></h3>
+          <p class="mine p-new">Choose <b>Create a vault</b>. AuthPass suggests five random words as your master password, or you pick your own. Nobody can restore it, so keep it on paper in a safe place.</p>
+          <p class="mine p-have">Choose <b>Open an existing vault</b>, then where you keep it. KeePass files (.kdbx) work too.</p>
+          <table class="st mine some">
+            <caption><span class="mine two">Keep it where both devices can reach it</span><span class="mine one">Keep it where a lost device can’t take it</span></caption>
+            <thead><tr><th scope="col"><span class="vh">Storage</span></th><th scope="col" class="mine d-android">Android</th><th scope="col" class="mine d-iphone">iPhone</th><th scope="col" class="mine d-mac">Mac</th><th scope="col" class="mine d-windows">Windows</th><th scope="col" class="mine d-linux">Linux</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Dropbox</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
+              <tr><th scope="row">Nextcloud, WebDAV</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
+              <tr><th scope="row">Google Drive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
+              <tr><th scope="row">OneDrive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
+              <tr><th scope="row">AuthPass Cloud (beta)</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
+            </tbody>
+          </table>
+          <p class="small quiet mine two" style="margin-top:10px">If both devices change the vault, AuthPass merges the changes. <a href="/docs/#h-sync">How sync works</a></p>
+          <p class="small quiet mine zero" style="margin-top:10px">A new vault in the web app is saved only in this browser. Move it to AuthPass Cloud before you rely on it: it is gone when you clear the browser’s data or close a private window.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">3</span>
+          <h3>Switch on autofill</h3>
+          <div class="dev mine d-android">
+            <h4>Android</h4>
+            <p>Open <b>Settings → AutoFill</b> and switch on <b>Use AuthPass for Android autofill</b>. Then tap <b>Enable AutoFill in Chrome</b>.</p>
+            <a class="go" href="/docs/android-autofill/">Fill logins on Android</a>
+          </div>
+          <div class="dev mine d-iphone">
+            <h4>iPhone and iPad</h4>
+            <p>Open <b>Settings → General → AutoFill &amp; Passwords</b> and turn on <b>AuthPass</b>.</p>
+            <a class="go" href="/docs/#h-iphone">Fill logins on iPhone and iPad</a>
+          </div>
+          <div class="dev mine d-mac">
+            <h4>Mac <span class="since">from 1.10.0, not out for Mac yet</span></h4>
+            <p>Open <b>Settings → AutoFill</b> and click <b>Turn on</b> under <b>Safari and other apps</b>. It needs Touch ID and macOS 14. For Chrome, add the extension.</p>
+            <a class="go" href="/docs/#h-mac">Fill logins on a Mac</a>
+          </div>
+          <div class="dev mine d-windows">
+            <h4>Windows <span class="since">from 1.10.0</span></h4>
+            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It needs Windows 11 and Windows Hello.</p>
+            <a class="go" href="/docs/chrome-extension-windows/">Fill logins in Chrome on Windows</a>
+          </div>
+          <div class="dev mine d-linux">
+            <h4>Linux <span class="since">from 2.0.0</span></h4>
+            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It doesn’t work with the versions from Flathub or the Snap Store. Without it, search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code with <kbd>Ctrl T</kbd>.</p>
+            <a class="go" href="/docs/install/linux-installation/#fill-logins-in-chrome">Fill logins in Chrome on Linux</a>
+          </div>
+          <div class="dev mine zero">
+            <h4>In the browser</h4>
+            <p>The web app doesn’t fill logins. You copy them from there.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="after">
+        <p>Version 1.10.0 is on Google Play, in the Microsoft Store and in our apt repository. Apple’s stores still have 1.9.13. <span class="quiet">Checked on {{ checked }}.</span></p>
+        <span id="copied" class="done" role="status"></span>
+        <button class="btn line js" id="copyplan" type="button" hidden>Copy these steps</button>
+      </div>
+    </div>
+    <div class="lead all-dl" id="all-downloads">
+      <h2>All downloads</h2>
+      <p>The versions differ, and a few are far behind. Checked on {{ checked }}.</p>
+    </div>
+    <div class="duo">
+      <nav class="side" aria-label="Platforms">
+        <p class="hd">Platforms</p>
+        <ul>
+          <li><a href="#dl-android">Android</a></li><li><a href="#dl-iphone">iPhone and iPad</a></li><li><a href="#dl-mac">Mac</a></li><li><a href="#dl-windows">Windows</a></li><li><a href="#dl-linux">Linux</a></li><li><a href="#dl-web">Web</a></li><li><a href="#dl-chrome">Chrome extension</a></li>
+        </ul>
+      </nav>
+      <div>
+        <section class="plat" id="dl-android">
+          <h2>Android <span class="mine d-android">your device</span></h2>
+          <p>Android 7 or later. Autofill from Android 8, at the login field from Android 12, passkeys from Android 14.</p>
+          <ul class="src">
+            <li><div><h3>Google Play</h3><p>The best choice for most people. Updates come first here.</p></div><div class="ver"><b>{{ releases.play.version }}</b><span>{{ releases.play.note }}</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a></li>
+            <li><div><h3>F-Droid</h3><p>Without Google Drive, Dropbox and OneDrive, and without usage statistics. WebDAV works.</p></div><div class="ver old"><b>{{ releases.fdroid.version }}</b><span>{{ releases.fdroid.note }}</span></div><a class="btn line" href="https://f-droid.org/packages/design.codeux.authpass.fdroid/">F-Droid</a></li>
+          </ul>
+          <div class="next"><a class="go" href="/docs/android-autofill/">Next: fill logins on Android</a><a class="go" href="/docs/passkeys/">Use passkeys</a></div>
+        </section>
+        <section class="plat" id="dl-iphone">
+          <h2>iPhone and iPad <span class="mine d-iphone">your device</span></h2>
+          <p>iOS 15 or later. Autofill needs iOS 17.</p>
+          <ul class="src">
+            <li><div><h3>App Store</h3><p>One app for iPhone and iPad. Fills passwords in Safari and in apps.</p></div><div class="ver"><b>{{ releases.ios.version }}</b><span>{{ releases.ios.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a></li>
+          </ul>
+          <div class="next"><a class="go" href="/docs/#h-iphone">Next: fill logins on iPhone and iPad</a></div>
+        </section>
+        <section class="plat" id="dl-mac">
+          <h2>Mac <span class="mine d-mac">your device</span></h2>
+          <p>macOS 13 or later, Apple silicon and Intel. Autofill and passkeys arrive with 1.10.0 and need Touch ID.</p>
+          <ul class="src">
+            <li><div><h3>Mac App Store</h3><p>Updates by itself. 1.10.0 isn’t there yet.</p></div><div class="ver"><b>{{ releases.macStore.version }}</b><span>{{ releases.macStore.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a></li>
+            <li><div><h3>ZIP from GitHub</h3><p>The same app without the store. You update it yourself.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn line" href="https://github.com/authpass/authpass/releases/latest">GitHub release</a></li>
+          </ul>
+          <div class="next"><a class="go" href="/docs/#h-mac">Next: fill logins on a Mac</a></div>
+        </section>
+        <section class="plat" id="dl-windows">
+          <h2>Windows <span class="mine d-windows">your device</span></h2>
+          <p>Windows 10 or later, 64-bit. Filling logins in Chrome needs Windows 11 and Windows Hello.</p>
+          <ul class="src">
+            <li><div><h3>Microsoft Store</h3><p>Signed and updated by the store. Can’t connect to Chrome yet.</p></div><div class="ver"><b>{{ releases.windowsStore.version }}</b><span>{{ releases.windowsStore.note }}</span></div><a class="btn" href="https://www.microsoft.com/store/apps/9P5N6ZNPSFBN">Microsoft Store</a></li>
+            <li><div><h3>Installer</h3><p>Needed if you want to fill logins in Chrome. Looks for updates by itself. It isn’t signed yet, so choose <b>More info</b>, then <b>Run anyway</b>.</p></div><div class="ver"><b>{{ releases.windows.version }}</b><span>{{ releases.windows.note }}</span></div><a class="btn line" href="https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe">Windows installer</a></li>
+            <li><div><h3>Chocolatey</h3><p><code>choco install authpass</code></p></div><div class="ver"><b>{{ releases.chocolatey.version }}</b><span>{{ releases.chocolatey.note }}</span></div><a class="btn line" href="https://community.chocolatey.org/packages/authpass">Chocolatey</a></li>
+          </ul>
+          <div class="next"><a class="go" href="/docs/chrome-extension-windows/">Next: fill logins in Chrome on Windows</a></div>
+        </section>
+        <section class="plat" id="dl-linux">
+          <h2>Linux <span class="mine d-linux">your device</span></h2>
+          <p>The apt repository and the .deb are for 64-bit PCs (x86). From 2.0.0, AuthPass fills logins in Chrome. See <a href="/docs/install/linux-installation/#tested-on">where we tested it</a>.</p>
+          <ul class="src">
+            <li><div><h3>apt repository</h3><p>For Debian, Ubuntu, Linux Mint and relatives. Updates with your system.</p></div><div class="ver"><b>{{ releases.apt.version }}</b><span>{{ releases.apt.note }}</span></div><a class="btn" href="https://packagecloud.io/authpass/authpass">See repository</a></li>
+            <li><div><h3>.deb and .tar.gz</h3><p>For everything else, or to look inside first.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn line" href="https://github.com/authpass/authpass/releases/latest">GitHub release</a></li>
+            <li><div><h3>Flathub</h3><p>Works on most distributions, but misses the safer saves of 1.9.13.</p></div><div class="ver old"><b>{{ releases.flathub.version }}</b><span>{{ releases.flathub.note }}</span></div><a class="btn line" href="https://flathub.org/apps/app.authpass.AuthPass">Flathub</a></li>
+            <li><div><h3>Snap Store</h3><p>The stable channel has not been updated for four years.</p></div><div class="ver old"><b>{{ releases.snap.version }}</b><span>{{ releases.snap.note }}</span></div><a class="btn line" href="https://snapcraft.io/authpass">Snap Store</a></li>
+          </ul>
+          <pre tabindex="0" aria-label="Commands for the apt repository">curl -fsSL https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo env os=any dist=any bash
+sudo apt-get install authpass</pre>
+          <div class="next"><a class="go" href="/docs/install/linux-installation/">Full Linux guide</a></div>
+        </section>
+        <section class="plat" id="dl-web">
+          <h2>Web</h2>
+          <p>For a computer where you can’t install anything.</p>
+          <ul class="src">
+            <li><div><h3>web.authpass.app</h3><p>Opens vaults from AuthPass Cloud. Google Drive, Dropbox, OneDrive and WebDAV don’t work here. On someone else’s computer, use a private window, and only with a vault from AuthPass Cloud: anything saved in the browser is gone when you close that window.</p></div><div class="ver"><b>{{ releases.web.version }}</b><span>{{ releases.web.note }}</span></div><a class="btn line" href="https://web.authpass.app/">Open web app</a></li>
+          </ul>
+        </section>
+        <section class="plat" id="dl-chrome">
+          <h2>Chrome extension</h2>
+          <p>Needs the app, version 1.10.0 or later, on Windows 11 or on a Mac with Apple silicon and macOS 15. On Linux, it needs 2.0.0 or later.</p>
+          <ul class="src">
+            <li><div><h3>Chrome Web Store</h3><p>Fills the login you choose in the app. Your logins stay in AuthPass until then.</p></div><div class="ver"><b>{{ releases.chrome.version }}</b><span>{{ releases.chrome.note }}</span></div><a class="btn line" href="https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli">Chrome Web Store</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+  <div class="sec" id="matrix">
+    <div class="wrap">
+      <h2>What works where</h2>
+      <p>AuthPass doesn’t do the same on every device. This is the state of {{ checked }}, taken from the app’s source code, the change log and the stores.</p>
+      <ul class="legend">
+        <li><i class="mk y"></i>Works</li>
+        <li><i class="mk s"></i>From the version shown</li>
+        <li><i class="mk n"></i>Not available</li>
+      </ul>
+      <label class="tick js" hidden><input type="checkbox" id="all">Show all six platforms</label>
+      <table class="mx">
+        <caption class="vh">Features of AuthPass on Android, iPhone and iPad, Mac, Windows, Linux and the web</caption>
+        <colgroup><col class="f"><col><col><col><col><col><col></colgroup>
+        <thead><tr><th scope="col"><span class="vh">Feature</span></th><th scope="col" class="c-a">Android</th><th scope="col" class="c-i">iPhone, iPad</th><th scope="col" class="c-m">Mac</th><th scope="col" class="c-w">Windows</th><th scope="col" class="c-l">Linux</th><th scope="col" class="c-b">Web app</th></tr></thead>
+        <tbody>
+          <tr class="grp"><th scope="rowgroup" colspan="7">Signing in</th></tr>
+          <tr><th scope="row">Fill logins in apps</th>
+            <td class="c-a y">Yes<small>Android 8 or later. Right at the login field from 1.10.0 on Android 12</small></td>
+            <td class="c-i y">Yes<small>iOS 17 or later</small></td>
+            <td class="c-m s">From 1.10.0<small>macOS 14 and Touch ID</small></td>
+            <td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">Fill logins in the browser</th>
+            <td class="c-a y">Yes<small>Chrome, Firefox, Brave. Not in Edge or Samsung Internet</small></td>
+            <td class="c-i y">Yes<small>Safari</small></td>
+            <td class="c-m s">From 1.10.0<small>Safari. Chrome on Apple silicon with macOS 15</small></td>
+            <td class="c-w s">From 1.10.0<small>Chrome on Windows 11 with Windows Hello. Not with the Microsoft Store version</small></td>
+            <td class="c-l s">From 2.0.0<small>Chrome on 64-bit PCs. Not with the versions from Flathub or the Snap Store</small></td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">Passkeys</th>
+            <td class="c-a s">From 1.10.0<small>Android 14 or later</small></td>
+            <td class="c-i n">No</td>
+            <td class="c-m s">From 1.10.0<small>Touch ID. Sign in from macOS 14, create from macOS 15</small></td>
+            <td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
+          <tr class="grp"><th scope="rowgroup" colspan="7">Codes and unlocking</th></tr>
+          <tr><th scope="row">Show one-time codes</th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
+          <tr><th scope="row">Add a code by scanning</th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m n">No<small>Paste the setup key</small></td><td class="c-w n">No<small>Paste the setup key</small></td><td class="c-l n">No<small>Paste the setup key</small></td><td class="c-b n">No<small>Paste the setup key</small></td></tr>
+          <tr><th scope="row">Unlock with fingerprint or face</th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes<small>Touch ID</small></td><td class="c-w n">No<small>The computer can keep the password for you</small></td><td class="c-l n">No<small>The computer can keep the password for you</small></td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">Lock by itself</th>
+            <td class="c-a s">From 1.10.0<small>After 5 idle minutes or with the screen. Android 12 or later</small></td>
+            <td class="c-i n">No</td><td class="c-m n">No</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
+          <tr class="grp"><th scope="rowgroup" colspan="7">Where your vault can live</th></tr>
+          <tr><th scope="row">On the device</th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes<small>In that one browser</small></td></tr>
+          <tr><th scope="row">Nextcloud and other WebDAV</th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">Dropbox</th>
+            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">Google Drive</th>
+            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">OneDrive</th>
+            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
+          <tr><th scope="row">AuthPass Cloud <small>Beta</small></th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
+          <tr class="grp"><th scope="rowgroup" colspan="7">What you need</th></tr>
+          <tr><th scope="row">Oldest system</th>
+            <td class="c-a">Android 7</td><td class="c-i">iOS 15</td><td class="c-m">macOS 13</td><td class="c-w">Windows 10, 64-bit</td><td class="c-l">64-bit PC (x86) <small>for apt and .deb</small></td><td class="c-b">A current browser</td></tr>
+          <tr><th scope="row">Newest version there</th>
+            <td class="c-a">{{ releases.play.version }}</td><td class="c-i">{{ releases.ios.version }}</td><td class="c-m">{{ releases.github.version }}<small>{{ releases.macStore.version }} in the Mac App Store</small></td><td class="c-w">{{ releases.windows.version }}</td><td class="c-l">{{ releases.apt.version }}</td><td class="c-b">{{ releases.web.version }}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="end"></div>

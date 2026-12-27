@@ -1,11 +1,11 @@
 seo:
-  title: 'Store your passwords in NextCloud using WebDAV'
-  description: 'Use WebDAV to store your keepass file in NextCloud or OwnCloud using WebDAV storage backend.'
+  title: 'Keep your vault in Nextcloud with WebDAV'
+  description: 'Connect AuthPass to Nextcloud or ownCloud with an app password and open your vault on all your devices.'
 date: 2020-04-25
 categories: ['Product']
 author: 'Herbert Poul'
 teaser: authpass-platform-composition.png
-title: 'Store your Keepass password file in NextCloud'
+title: 'Keep your vault in Nextcloud'
 slug: store-keepass-passwords-nextcloud-webdav
 # Previous slug, live until the rename and still 404ing. Emits a redirect
 # stub so old links, bookmarks and search results keep working.
@@ -13,36 +13,21 @@ renderPathAliases:
   # Trailing slash is required: parseLeafPath treats a slashless final
   # component as a filename and asserts it contains a dot.
   - docs/store-your-passwords-in-nextcloud/
-subTitle: 'Use WebDAV to store your Keepass file in NextCloud or OwnCloud'
+subTitle: 'Sync through your own server with WebDAV'
 embed:
   figures:
-    webdav:
-      title: 'WebDAV backend URL in NextCloud'
-      image: ./nextcloud-webdav-url.gif
     webdavMobile:
-      title: 'WebDAV backend URL in NextCloud mobile'
+      title: 'The WebDAV address in the settings of Nextcloud'
       image: ./nextcloud-webdav-mobile.gif
     webdavSettings:
-      title: 'WebDAV settings form'
+      title: 'The WebDAV settings in AuthPass'
       image: ./webdav-settings.png
       resize:
-        width: 300
-        fillType: Fit
-    webdavBrowser:
-      title: 'WebDAV root folder of a NextCloud account'
-      image: ./nextcloud-webdav-browser.png
-      resize:
-        width: 200
-        fillType: Fit
-    appbarMenu:
-      title: 'Select your password database from the AppBar context menu.'
-      image: ./kdbx-password-file.png
-      resize:
-        width: 200
+        width: 720
         fillType: Fit
     kdbxStorage:
-      title: 'Save your password database into WebDav/NextCloud/OwnCloud'
+      title: 'Choose where to keep your vault'
       image: ./kdbx-storage-backends.png
       resize:
-        width: 200
+        width: 720
         fillType: Fit

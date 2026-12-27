@@ -6,6 +6,7 @@ categories: ['Product']
 author: 'Herbert Poul'
 teaser: time-based-authentication.jpg
 title: 'Time based One Time Tokens for 2nd Factor (otpauth)'
+slug: time-based-one-time-tokens-for-2nd-factor-otpauth
 mainImageOverride: './otp-totp-one-time-token-screenshot.jpeg'
 embed:
   figures:

@@ -1,0 +1,27 @@
+<section class="h-sec h-tint" aria-labelledby="h-fill"><div class="wrap h-fill">
+  <div class="h-phone" role="img" aria-label="A sign-in page on a phone. Below the email field, AuthPass suggests two logins and Search AuthPass."><div class="h-scr" aria-hidden="true">
+    <div class="h-st"><span>9:41</span><span>5G</span></div>
+    <div class="h-url"><svg class="h-i"><use href="#lock"/></svg>shop.example.com</div>
+    <div class="h-site"><h4>Sign in</h4>
+      <div class="h-in h-on">Email address</div>
+      <div class="h-drop">
+        <div><svg class="h-logo"><use href="#logo"/></svg><span><b>Example Shop · s•••</b><small>shop.example.com</small></span></div>
+        <div><svg class="h-logo"><use href="#logo"/></svg><span><b>Shop, work · w•••</b><small>shop.example.com</small></span></div>
+        <div><svg class="h-i"><use href="#search"/></svg><b>Search AuthPass</b></div>
+      </div>
+      <div class="h-in">Password</div>
+      <div class="h-go">Continue</div>
+    </div>
+  </div></div>
+  <div>
+    <h2 id="h-fill">Fill logins where you type them</h2>
+    <p style="margin-top:18px">Tap a login field, pick the account, and AuthPass fills in the username and password. You turn it on once per device.</p>
+    <dl class="h-ways">
+      <div><dt>Android</dt><dd>In apps and in Chrome, Firefox and Brave. On Android 12 or later, you can search your logins right at the field. <a href="/docs/android-autofill/">Set it up</a></dd></div>
+      <div><dt>iPhone and iPad</dt><dd>In Safari and other apps, on iOS 17 or later. <a href="/docs/#h-iphone">Set it up</a></dd></div>
+      <div><dt>Mac</dt><dd>In Safari and other apps, with Touch ID on macOS 14 or later. <a href="/docs/#h-mac">Set it up</a></dd></div>
+      <div><dt>Chrome</dt><dd>With the AuthPass extension, on Windows 11, on Macs with Apple silicon and, from 2.0.0, on Linux. <a href="/docs/chrome-autofill/">Connect Chrome</a></dd></div>
+      <div><dt>Codes, passkeys</dt><dd>One-time codes stay with the login they belong to. Passkeys work on Android 14 or later, and on a Mac with Touch ID. <a href="/download/#matrix">What works where</a></dd></div>
+    </dl>
+  </div>
+</div></section>

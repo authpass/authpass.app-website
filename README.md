@@ -16,6 +16,10 @@ The server watches `web/content` for changes. Restart it after editing the
 Kotlin types or theme in `src/main/kotlin/app/authpass/website`. Run
 `npm run build` after changing `web/src` to refresh the bundled JavaScript.
 
+`serve` can keep old styles after you change a file that `main.scss` includes,
+because dc2f only looks at the size of `main.scss`. Stop it and delete
+`.dc2f/cache` then. The production build does this by itself.
+
 ## Choosing the dc2f version
 
 The default build resolves dc2f from Maven Central. The core library and
@@ -44,12 +48,28 @@ npm test
 
 `npm test` rebuilds the JavaScript, generates `public/` in production mode
 and runs the Gradle tests against that output. The tests check the editable
-schema, sitemap, internal links, canonical URLs, asset integrity and Apple
-download badges. Commit the rebuilt `src/main/resources/theme/script/main.js`
+schema, sitemap, internal links, canonical URLs, asset integrity and old
+addresses. Commit the rebuilt `src/main/resources/theme/script/main.js`
 when it changes. CI checks it against the webpack output.
 
 Run `DRY_RUN=1 _tools/build_and_deploy.sh` to exercise the same build and
 checks as deployment without syncing files or purging the cache.
+
+## Design and version numbers
+
+The theme is in `WebsiteTheme.kt` and `src/main/resources/theme`. Icons and the
+logo come from `theme/icons.svg`. The pages Home, Download and Help are Pebble
+templates (`@body.peb`) in `web/content`; everything else is Markdown.
+
+Version numbers and dates on the download page come from `releases` in
+`web/content/_index.yml`. Compare them with the stores after each release and
+change `releasesChecked`. Texts that say which version a feature needs are in
+the Download and Help pages.
+
+Markdown links use folder names (`/articles/release-1-9-13`). Pebble pages use
+public addresses (`/articles/authpass-1-9-13/`). An address that was public once
+belongs in `src/test/resources/addresses.txt` and has to keep working. Use
+`renderPathAliases` when a page moves.
 
 ## Release history and drafts
 
@@ -65,7 +85,10 @@ Run `node _tools/release-history.mjs` to refresh separately. Set
 commit changes to the generated Markdown to keep local builds current when
 GitHub is unavailable. Ordinary `npm test` uses that checked-in copy.
 
-Keep unpublished articles in the ignored `drafts/` directory. To publish,
+An article with `draft: true` in its `_index.yml` can be committed and stays out
+of the production build. Preview it with `DC2F_DRAFTS=true ./dc2f.sh serve`.
+
+Keep other unpublished articles in the ignored `drafts/` directory. To publish,
 set the article date and move its folder into `web/content/100.articles.blog/`
 with the next numeric prefix.
 
@@ -86,6 +109,16 @@ launch clicks are measured here only. Keep site 2 for the native app.
 
 Run `npm test` to exercise the compiled bundle with a simulated browser and
 check the generated pages. Never send test events to the production property.
+
+## Preview at https://authpass-new.codeux.design/
+
+```bash
+_tools/deploy_preview.sh
+```
+
+This uploads the site as it is in your checkout. The preview needs a password
+and stays out of search engines. Forum comments and statistics only work on
+authpass.app.
 
 ## Deploying to https://authpass.app/
 

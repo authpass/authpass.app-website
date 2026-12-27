@@ -1,5 +1,3 @@
-# Connect Chrome to AuthPass
-
 You have 90 seconds after choosing **Pair Chrome** in AuthPass. If the time runs out, choose it again.
 
 ## 1. Open the AuthPass options
@@ -11,7 +9,7 @@ If you don’t see the icon, click the puzzle piece first.
 
 ## 2. Click Compare codes
 
-AuthPass then shows a code. If Chrome shows the same one, choose your databases and confirm in AuthPass.
+AuthPass then shows a code. If Chrome shows the same one, choose your vaults and confirm in AuthPass.
 
 <div class="chrome-help" aria-hidden="true"><div class="chrome-help-page"><strong>Connect to AuthPass</strong><span class="chrome-help-button">Compare codes</span></div></div>
 
@@ -26,5 +24,6 @@ The extension fills in logins from the AuthPass app on the same computer. You ne
 
 * **Windows 11:** [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**. You also need [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) and Chrome installed for all users. The version from the Microsoft Store can’t connect to Chrome yet.
 * **Mac with Apple silicon, macOS 15 or later:** [Mac App Store](https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&at=11l8ru). If it still shows an older version there, 1.10.0 isn’t out for the Mac yet.
+* **Linux:** you need AuthPass 2.0.0 or later. The [Linux guide](/docs/install/linux-installation/#fill-logins-in-chrome) shows how to install it and what else you need.
 
-Then open or create your database in AuthPass and choose **Preferences → Chrome autofill → Pair Chrome**. The [Windows guide](../chrome-extension-windows) shows every step with pictures.
+Then open or create your vault in AuthPass and choose **Settings → AutoFill → Pair Chrome**. The [Windows guide](../chrome-extension-windows) shows every step with pictures.

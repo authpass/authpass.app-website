@@ -1,31 +1,32 @@
 seo:
-  title: 'AuthPass Cloud'
-  description: 'Generate unlimited email addresses to improve your privacy and security.'
+  title: 'AuthPass Cloud: sync and separate email addresses'
+  description: 'Keep your vault in sync between your devices and use a separate email address for each website.'
 date: 2020-06-06
 categories: ['Product']
 author: 'Herbert Poul'
 teaser: /docs/default-docs-teaser.png
 title: 'AuthPass Cloud'
-subTitle: 'Further improve your privacy and security with AuthPass Cloud.'
+slug: authpass-cloud
+subTitle: 'Sync your vault and use a separate email address for each website'
 embed:
   figures:
     authenticate:
-      title: 'Authenticate with AuthPass Cloud'
+      title: 'Sign in with your email address'
       image: ./authenticate-authpass.png
       resize:
         fillType: Fit
         width: 500
     generate:
-      title: 'Generate your Email address'
+      title: 'Create an email address for an entry'
       image: ./generate-email-address.gif
     emailList:
-      title: 'Email List'
+      title: 'Mail for all your addresses'
       image: ./email-list.png
       resize:
         fillType: Fit
         width: 250
     read:
-      title: 'Reading email for mailbox of an account'
+      title: 'An email with its address and entry'
       image: ./read-email.png
       resize:
         fillType: Fit

@@ -1,6 +1,6 @@
 seo:
   title: 'Use passkeys with AuthPass on Android'
-  description: 'Create passkeys on Android 14 or later, keep them in your KeePass database and sign in with them.'
+  description: 'Create passkeys on Android 14 or later, keep them in your vault and sign in with them.'
 date: 2026-12-24
 slug: passkeys
 categories: ['Guide']

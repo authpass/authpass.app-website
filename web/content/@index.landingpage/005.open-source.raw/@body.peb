@@ -1,0 +1,13 @@
+<section class="h-sec" aria-labelledby="h-open"><div class="wrap h-split">
+  <div class="h-stack">
+    <h2 id="h-open">Free, and open for anyone to check</h2>
+    <p>The app is free and has no ads. Autofill, passkeys, one-time codes and sync with your own storage are all included. One maintainer builds it, with help from people who translate, test and send code.</p>
+    <p>The app is published under the GPLv3, so you can read the source or build it yourself. Your vault uses KDBX, the open format that KeePass apps share, so you aren’t tied to AuthPass.</p>
+    <p><a class="h-quiet" href="/docs/support-authpass-get-involved/">Ways to help</a></p>
+  </div>
+  <dl class="h-facts">
+    <div><dt>Source code</dt><dd><a href="https://github.com/authpass/authpass">github.com/authpass/authpass</a></dd></div>
+    <div><dt>Questions</dt><dd><a href="https://forum.authpass.app/">forum.authpass.app</a></dd></div>
+    <div><dt>Downloads</dt><dd><a href="/download/">All platforms and versions</a></dd></div>
+  </dl>
+</div></section>

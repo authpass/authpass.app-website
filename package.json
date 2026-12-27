@@ -7,9 +7,6 @@
     "test": "npm run build && node --test _tools/analytics.test.mjs _tools/chrome.test.mjs _tools/newsletter.test.mjs && ./gradlew $GRADLE_ARGS test"
   },
   "author": "",
-  "dependencies": {
-    "bulma": "^1.0.4"
-  },
   "devDependencies": {
     "ts-loader": "^9.6.2",
     "typescript": "^6.0.3",

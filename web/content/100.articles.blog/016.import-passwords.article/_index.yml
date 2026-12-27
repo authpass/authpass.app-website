@@ -1,0 +1,19 @@
+# Remove this line to publish the post, together with AuthPass 2.0.0. Set the date too.
+# Before that, import an export of AuthPass into Bitwarden and into a browser once.
+# Preview drafts with DC2F_DRAFTS=true.
+draft: true
+seo:
+  title: 'Move your passwords to AuthPass'
+  description: 'AuthPass 2.0.0 imports your logins from other password managers and browsers, and shows what would change first.'
+date: 2026-12-27
+slug: import-passwords
+categories: ['Product']
+author: 'AuthPass Team'
+teaser: teaser.png
+title: 'Move your passwords to AuthPass'
+embed:
+  figures:
+    compare:
+      title: 'You see what is new or different before anything changes.'
+      image: ./compare.png
+      resize: { width: 720, fillType: Fit }
