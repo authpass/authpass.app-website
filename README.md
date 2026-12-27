@@ -4,7 +4,7 @@ As deployed at https://authpass.app/ based on [DC2F](https://github.com/dc2f/dc2
 
 ## Local development
 
-Install JDK 17, Node.js 20.9 or newer, and npm. From the repository root, run
+Install JDK 25, Node.js 20.9 or newer, and npm. From the repository root, run
 
 ```bash
 npm ci
