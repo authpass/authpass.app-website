@@ -2,14 +2,14 @@
 # Preview drafts with DC2F_DRAFTS=true.
 draft: true
 seo:
-  title: 'AuthPass 2.0.0 – A new look, and easier to start'
-  description: 'AuthPass has a new look, fills logins and passkeys in more places, imports your passwords from other apps and helps you set up your first vault.'
+  title: 'AuthPass 2.0.0 – Safer, easier, and there when you sign in'
+  description: 'AuthPass fills your logins in Safari, Chrome and your apps, keeps your passkeys, protects your vault better and imports your passwords from other apps.'
 date: 2026-12-27
 slug: authpass-2-0-0
 categories: ['Product']
 author: 'AuthPass Team'
 teaser: entry.png
-title: 'AuthPass 2.0.0 – A new look, and easier to start'
+title: 'AuthPass 2.0.0 – Safer, easier, and there when you sign in'
 embed:
   figures:
     entry:
