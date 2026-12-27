@@ -27,11 +27,16 @@ you use AuthPass. Each app explains how it works:
 * [Chrome](https://support.google.com/chrome/answer/95606)
 * [Firefox](https://support.mozilla.org/en-US/kb/export-login-data-firefox)
 
+Some apps only export on a computer. Then import the file there and
+<a href="/docs/#h-sync">sync the vault</a> to your phone, so that the file never has to
+leave the computer.
+
 Do you use KeePass or KeePassXC? Then you don’t need an export. AuthPass
 opens the vault itself: choose **Open an existing vault**.
 
-**Other apps** work too if the first line of the file names the columns in English,
-for example title, username, password, url and notes.
+**Many other apps** work too. The first line of their file has to name the columns in
+English, for example title, username, password, url and notes. AuthPass shows what it
+found before it imports anything, so check that it looks right.
 
 Don’t open and save the file in a spreadsheet first. That can change passwords which
 look like a number or a formula.
@@ -39,8 +44,8 @@ look like a number or a formula.
 ## 2. Import the file
 
 **Into a new vault:** when you create the vault, choose **Import passwords from another
-app**, then your file. AuthPass shows what it found. Go on with **Continue** and set your
-master password.
+app**, then your file. AuthPass shows what it found. Choose **Continue** and set your master
+password.
 
 **Into a vault you already have:**
 
@@ -82,11 +87,14 @@ KeePassXC open it with everything in it. For all others, AuthPass can save a CSV
 
 1. Open **Settings → Vaults → Details of** your vault.
 2. Under **Manage**, choose **Export as a CSV file**.
-3. Enter your master password, choose **Export** and pick a place for the file.
+3. Enter your master password and choose **Export**. Pick a place for the file. In the
+   web version, your browser downloads it.
 4. Import the file into the other app, then delete it.
 
-If the other app asks what kind of file it is, choose **Bitwarden**. AuthPass uses
-the same columns.
+AuthPass uses the columns of Bitwarden’s CSV file. If the other app asks what kind of
+file it is, choose **Bitwarden (csv)**. Some apps only take Bitwarden’s JSON file and
+can’t read this one. Chrome and Firefox leave out folders, one-time codes and
+other fields.
 
 Attachments, passkeys, icons, dates, earlier versions and the recycle bin are not in
 the file. Keep your vault until you have checked what is missing.
@@ -98,9 +106,11 @@ the file. Keep your vault until you have checked what is missing.
   editor.
 * **“AuthPass can’t read the row which starts in line …”** A quotation mark or separator
   is wrong there. AuthPass stops, because passwords could be cut off. Correct the row
-  in a text editor, or export again.
-* **“This is not a CSV file AuthPass can read.”** Check that you chose CSV and not
-  another format, such as JSON.
+  in a text editor, or export again. You also get this message for another format,
+  such as JSON.
+* **“This is not a CSV file AuthPass can read.”** The file isn’t plain text. Check that
+  you chose CSV in your old app, and not an encrypted file or a ZIP file. If you saved
+  it in a spreadsheet, export it again.
 * **A one-time code doesn’t work.** AuthPass can’t make every kind of code. It keeps
   the others as a protected field of the entry, so nothing is lost.
 

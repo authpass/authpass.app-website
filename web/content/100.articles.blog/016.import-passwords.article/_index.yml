@@ -1,4 +1,5 @@
 # Remove this line to publish the post, together with AuthPass 2.0.0. Set the date too.
+# Before that, import an export of AuthPass into Bitwarden and into a browser once.
 # Preview drafts with DC2F_DRAFTS=true.
 draft: true
 seo:

@@ -85,7 +85,10 @@ Run `node _tools/release-history.mjs` to refresh separately. Set
 commit changes to the generated Markdown to keep local builds current when
 GitHub is unavailable. Ordinary `npm test` uses that checked-in copy.
 
-Keep unpublished articles in the ignored `drafts/` directory. To publish,
+An article with `draft: true` in its `_index.yml` can be committed and stays out
+of the production build. Preview it with `DC2F_DRAFTS=true ./dc2f.sh serve`.
+
+Keep other unpublished articles in the ignored `drafts/` directory. To publish,
 set the article date and move its folder into `web/content/100.articles.blog/`
 with the next numeric prefix.
 

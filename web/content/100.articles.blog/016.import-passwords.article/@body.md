@@ -23,7 +23,7 @@ can import those into the vault you have. AuthPass compares first:
 * **New logins** are added.
 * **Logins you already have** aren’t added twice.
 * **A different password** is only replaced if you say so. The old one stays in the
-  entry’s history.
+  entry’s history, unless your vault is set to keep none.
 
 {{render content=node.embed.figures.compare /}}
 
@@ -31,9 +31,9 @@ Nothing changes until you choose **Import**.
 
 ## You can leave again
 
-Your passwords belong to you. So AuthPass can now also save a vault as a CSV file,
-which Bitwarden, Chrome, Firefox and others can read. It asks for your master password
-first and tells you what such a file leaves out.
+Your passwords belong to you. So AuthPass can now also save a vault as a CSV file.
+It uses the columns of Bitwarden’s CSV file, which other apps know too. AuthPass asks
+for your master password first and tells you what such a file leaves out.
 
 ## Delete the file afterwards
 
@@ -48,6 +48,6 @@ A contributor, 01000001x01001110x01010011x01001000, wrote the
 [first version of the import](https://github.com/authpass/authpass/pull/410) and showed
 us what was needed.
 
-We tested with exports of made-up logins and with sample files. If something from your
-app doesn’t arrive as it should, [tell us in the forum](https://forum.authpass.app/c/user-help/5).
-Please describe it in words and don’t post the file, because it has your passwords.
+We tested the import with made-up logins from Firefox, KeePass and KeePassXC, and with
+published sample files of other apps. If something from your app doesn’t arrive as it
+should, [tell us in the forum](https://forum.authpass.app/c/user-help/5). Please describe it in words and don’t post the file, because it has your passwords.
