@@ -66,6 +66,10 @@ Version numbers and dates on the download page come from `releases` in
 change `releasesChecked`. Texts that say which version a feature needs are in
 the Download and Help pages.
 
+What works on which platform is in `web/content/@features.features/_index.yml`. The
+features page and the storage table on the download page both read it. Check it against the
+app for each release, then set `version` and `checked`.
+
 Markdown links use folder names (`/articles/release-1-9-13`). Pebble pages use
 public addresses (`/articles/authpass-1-9-13/`). An address that was public once
 belongs in `src/test/resources/addresses.txt` and has to keep working. Use

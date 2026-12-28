@@ -110,8 +110,8 @@ class WebsiteTheme : BaseTheme() {
                     attributes["aria-label"] = "Main"
                     val active = website.mainMenu.findActiveEntry(context.renderer.loaderContext, context.node)
                     website.mainMenu.forEachIndexed { index, entry ->
-                        // Phones have room for three. The others are in the footer.
-                        a(entry.href(context), classes = if (index > 2) "wide" else null) {
+                        // Phones have room for four. The others are in the footer.
+                        a(entry.href(context), classes = if (index > 3) "wide" else null) {
                             if (entry == active) {
                                 attributes["aria-current"] = if (entry.ref?.referencedContent == context.node) "page" else "true"
                             }

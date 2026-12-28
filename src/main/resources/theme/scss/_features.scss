@@ -1,0 +1,544 @@
+// The features page. The devices somebody picked are in data-ph and data-co.
+$platforms: android, iphone, mac, windows, linux, web;
+
+.feat {
+  @each $p in $platforms {
+    &:not([data-ph="#{$p}"]):not([data-co="#{$p}"]) .ft-on.d-#{$p} {
+      display: none;
+    }
+    &[data-ph="#{$p}"] .ft-all .d-#{$p},
+    &[data-co="#{$p}"] .ft-all .d-#{$p} {
+      background: var(--panel);
+    }
+    &[data-ph="#{$p}"] .ft-all thead .d-#{$p},
+    &[data-co="#{$p}"] .ft-all thead .d-#{$p} {
+      background: var(--sel);
+      color: var(--on-sel);
+    }
+  }
+  &[data-ph=""][data-co=""] .ft-out,
+  &:not([data-ph=""][data-co=""]) .ft-none,
+  &[data-ph=""] .ft-pair,
+  &[data-co=""] .ft-pair,
+  &:not([data-ph=""]):not([data-co=""]) .ft-one,
+  &[data-ph=""][data-co="web"] .ft-app,
+  &:not([data-ph=""][data-co="web"]) .ft-web {
+    display: none;
+  }
+}
+
+.ft-m {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-right: 7px;
+  vertical-align: -3px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  &.yes {
+    color: var(--primary);
+    circle {
+      fill: var(--primary);
+      stroke: none;
+    }
+    path {
+      stroke: var(--on-primary);
+    }
+  }
+  &.partly {
+    color: var(--primary);
+    .h {
+      fill: var(--primary);
+      stroke: none;
+    }
+  }
+  &.no {
+    color: var(--text2);
+  }
+}
+
+.ft-top {
+  padding-top: clamp(32px, 5vw, 64px);
+  padding-bottom: clamp(24px, 3vw, 40px);
+  h1 {
+    max-width: 18ch;
+  }
+}
+.ft-say {
+  margin-top: 20px;
+  font-size: clamp(1.25rem, 1rem + 1.4vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.6;
+  select {
+    appearance: none;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 4px 40px 4px 14px;
+    border: 0;
+    border-bottom: 2px solid var(--primary);
+    border-radius: 6px 6px 0 0;
+    background: var(--sel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%236b73cf' stroke-width='2'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") right 10px center / 20px no-repeat;
+    color: var(--on-sel);
+    font: inherit;
+    font-weight: 600;
+  }
+}
+.ft-hint {
+  margin-top: 12px;
+  color: var(--text2);
+}
+
+.ft-band {
+  background: var(--panel);
+  .wrap {
+    padding-top: clamp(28px, 3.5vw, 44px);
+    padding-bottom: clamp(28px, 3.5vw, 44px);
+  }
+}
+.ft-two {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 28px clamp(28px, 5vw, 72px);
+}
+.ft-dev {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0 clamp(16px, 2.5vw, 32px);
+  > svg {
+    width: auto;
+    height: clamp(84px, 9vw, 124px);
+    fill: var(--bg);
+    stroke: var(--band3);
+    stroke-width: 2;
+  }
+  .scr {
+    fill: var(--band1);
+    stroke: none;
+  }
+  .vf {
+    fill: #fff;
+    stroke: none;
+  }
+  .vd,
+  .vk {
+    fill: none;
+    stroke: #20245c;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .vd {
+    stroke-width: 3.6;
+  }
+  h2 {
+    font-size: 1.18rem;
+  }
+  p {
+    margin-top: 6px;
+    line-height: 1.5;
+  }
+}
+.ft-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--outline);
+}
+
+.ft-sec {
+  padding-top: clamp(30px, 4vw, 52px);
+  > h2 + p {
+    margin-top: 6px;
+    color: var(--text2);
+  }
+}
+.ft-base {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+  gap: 12px 32px;
+  margin-top: 18px;
+  li {
+    position: relative;
+    padding-left: 25px;
+  }
+  .ft-m {
+    position: absolute;
+    top: 4px;
+    left: 0;
+  }
+  span {
+    display: block;
+    color: var(--text2);
+    font-size: 0.95rem;
+  }
+}
+
+.ft-rows {
+  margin-top: 16px;
+  border-top: 2px solid var(--primary);
+  > li {
+    display: grid;
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    gap: 4px 40px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  > li:target {
+    background: var(--sel);
+    box-shadow: -12px 0 var(--sel), 12px 0 var(--sel);
+  }
+}
+.ft-name {
+  h3 {
+    font-size: 1.05rem;
+  }
+  p {
+    color: var(--text2);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  a {
+    font-size: 0.95rem;
+  }
+}
+.ft-cells {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 8px 40px;
+  b {
+    display: block;
+  }
+  .no b,
+  b + span:not(.t),
+  .c,
+  .who {
+    color: var(--text2);
+  }
+  .who {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 0.92rem;
+  }
+  .t {
+    display: none;
+  }
+}
+.ft-tog {
+  display: none;
+}
+
+.ft-live {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 24px clamp(28px, 5vw, 72px);
+  align-items: start;
+  margin-top: 18px;
+}
+.ft-card {
+  padding: 22px 24px;
+  border-radius: 10px;
+  background: var(--sel);
+  color: var(--on-sel);
+  h3 {
+    margin-bottom: 4px;
+    font-size: 1.18rem;
+  }
+  a {
+    display: inline-block;
+    margin-top: 10px;
+    color: inherit;
+    font-weight: 600;
+  }
+}
+.ft-places {
+  display: grid;
+  gap: 14px;
+  h3 {
+    font-size: 1.05rem;
+  }
+  p,
+  ul {
+    color: var(--text2);
+  }
+  ul + h3 {
+    margin-top: 14px;
+  }
+  li {
+    display: inline;
+  }
+  li + li::before {
+    content: ", ";
+  }
+}
+
+.ft-legend {
+  display: flex;
+  gap: 24px;
+  margin: 14px 0 6px;
+}
+.ft-all {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 0.97rem;
+  line-height: 1.35;
+  th,
+  td {
+    padding: 11px 8px 11px 10px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  th:first-child {
+    width: 21%;
+    padding-left: 0;
+  }
+  thead th {
+    position: sticky;
+    top: var(--head);
+    z-index: 2;
+    border-bottom: 2px solid var(--outline);
+    background: var(--bg);
+    font-weight: 600;
+  }
+  .no .w,
+  small {
+    color: var(--text2);
+  }
+  small {
+    display: block;
+    margin-top: 3px;
+    font-size: 0.92em;
+  }
+}
+.ft-grp th {
+  padding-top: 26px !important;
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+.ft-row {
+  cursor: pointer;
+  &:hover .ft-open {
+    text-decoration: underline;
+  }
+  th {
+    padding: 0;
+  }
+}
+.ft-open {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 6px 11px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  .ic {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    color: var(--primary);
+  }
+  &[aria-expanded="true"] .ic {
+    transform: rotate(90deg);
+  }
+}
+.ft-more {
+  td {
+    padding: 4px 0 18px;
+    border-bottom-color: var(--outline);
+  }
+  p {
+    max-width: 78ch;
+    margin-top: 10px;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    margin: 0 0 0 21%;
+  }
+  dl > div {
+    padding: 8px 8px 8px 10px;
+  }
+  dt {
+    font-weight: 600;
+  }
+  dd {
+    margin: 2px 0 0;
+    font-size: 0.92em;
+    overflow-wrap: break-word;
+  }
+  .ft-m {
+    display: none;
+  }
+}
+.ft-needs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+  gap: 18px 32px;
+  margin-top: 18px;
+  h3 {
+    font-size: 1.05rem;
+  }
+  p {
+    color: var(--text2);
+  }
+}
+.ft-when {
+  max-width: 78ch;
+  margin-top: 28px;
+  color: var(--text2);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 799px) {
+  .ft-two {
+    grid-auto-flow: row;
+  }
+  .ft-dev > svg {
+    width: 96px;
+    height: auto;
+    max-height: 92px;
+  }
+  .ft-live {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ft-say select {
+    margin-block: 3px;
+  }
+  .ft-base {
+    gap: 8px;
+    span {
+      display: none;
+    }
+    .ft-m {
+      top: 3px;
+    }
+  }
+  .ft-rows > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    padding: 14px 0 6px;
+  }
+  .ft-name a {
+    display: none;
+  }
+  // A few words for both devices side by side, or all conditions one below the other.
+  .ft-cells {
+    column-gap: 18px;
+    .t {
+      display: block;
+      color: var(--text2);
+      font-size: 0.95rem;
+      line-height: 1.35;
+    }
+    .c {
+      display: none;
+    }
+    &:has(+ [aria-expanded="true"]) {
+      grid-auto-flow: row;
+      .t {
+        display: none;
+      }
+      .c {
+        display: block;
+      }
+    }
+  }
+  .ft-tog {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    justify-self: start;
+    min-height: 44px;
+    margin-top: -6px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--primary);
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    .ic {
+      width: 18px;
+      height: 18px;
+    }
+    &[aria-expanded="true"] .ic {
+      transform: rotate(90deg);
+    }
+  }
+
+  // Phones have room for the marks. The words are in the row that opens.
+  .ft-all {
+    thead th {
+      padding: 8px 0;
+      text-align: center;
+      vertical-align: bottom;
+    }
+    thead th span {
+      font-size: 0.9rem;
+      white-space: nowrap;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+    thead th .vh {
+      writing-mode: horizontal-tb;
+    }
+    th:first-child {
+      width: 42%;
+    }
+    td {
+      padding: 13px 0 11px;
+      text-align: center;
+    }
+    td .ft-m {
+      margin: 0;
+    }
+    .w,
+    small {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+  .ft-all .ft-more td {
+    padding: 0 0 14px;
+    text-align: left;
+  }
+  .ft-more {
+    dl {
+      grid-template-columns: minmax(0, 1fr);
+      margin: 0;
+    }
+    dl > div {
+      padding: 7px 10px;
+    }
+    dd {
+      font-size: 0.95rem;
+    }
+    .ft-m {
+      display: inline-block;
+      margin-right: 7px !important;
+    }
+  }
+}

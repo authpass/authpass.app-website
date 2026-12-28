@@ -94,7 +94,7 @@ class WebsiteTest {
     fun productionPagesAndAssets() {
         val sitemap = Jsoup.parse(output.resolve("sitemap.xml").readText(), origin, Parser.xmlParser())
         val urls = sitemap.select("url > loc").eachText()
-        assertTrue(urls.containsAll(listOf("$origin/", "$origin/download/", "$origin/docs/", "$origin/docs/security/", "$origin/articles/")))
+        assertTrue(urls.containsAll(listOf("$origin/", "$origin/features/", "$origin/download/", "$origin/docs/", "$origin/docs/security/", "$origin/articles/")))
         assertEquals(urls.distinct(), urls)
         assertTrue(output.resolve("robots.txt").readText().contains("Sitemap: $origin/sitemap.xml"))
 
@@ -139,6 +139,44 @@ class WebsiteTest {
         assertTrue(page.select(".ver b").isNotEmpty())
         for (version in page.select(".ver b, .ver span").eachText()) assertTrue(version.isNotBlank())
         assertFalse(page.html().contains("{{"))
+    }
+
+    /** The words, marks and conditions all come from web/content/@features.features. */
+    @Test
+    fun featuresOfEveryPlatform() {
+        val platforms = listOf("android", "iphone", "mac", "windows", "linux", "web")
+        val page = Jsoup.parse(localFile("/features/"), "UTF-8")
+        assertFalse(page.html().contains("{{"))
+        assertEquals(platforms, page.select("#ph option, #co option").eachAttr("value").filter { it.isNotEmpty() })
+
+        val words = mapOf("yes" to "Yes", "partly" to "Partly", "no" to "No")
+        val rows = page.select(".ft-row")
+        assertTrue(rows.size >= 15)
+        for (row in rows) {
+            val name = row.select("th").text()
+            val cells = row.select("td")
+            assertEquals(platforms, cells.map { cell -> cell.classNames().first().removePrefix("d-") }, name)
+            for (cell in cells) {
+                val works = cell.classNames().last()
+                assertEquals(words[works], cell.select(".w").text(), name)
+                assertTrue(cell.select("small").text().split(" ").size <= 4, "$name: ${cell.text()}")
+            }
+            // Every row opens, and says what to do instead where something is missing.
+            val more = assertNotNull(page.getElementById(row.select("button").attr("aria-controls")), name)
+            assertTrue(more.text().isNotBlank(), name)
+            assertFalse(more.text().contains("Not available"), name)
+        }
+
+        // The download page has a small table of the same facts.
+        val download = Jsoup.parse(localFile("/download/"), "UTF-8")
+        val storages = download.select(".st tbody tr")
+        assertEquals(5, storages.size)
+        for (storage in storages) {
+            val name = storage.select("th").text()
+            val row = rows.single { it.select("th").text() == name }
+            val expected = row.select("td").dropLast(1).map { if (it.hasClass("no")) "No" else "Yes" }
+            assertEquals(expected, storage.select("td").eachText(), name)
+        }
     }
 
     private fun checkLinks(page: Document) {

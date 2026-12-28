@@ -8,8 +8,9 @@ Each passkey only works for the website it was created for, so a fake login page
 can’t use it.
 
 You need AuthPass 1.10.0 on **Android 14 or later**, and a screen lock on your
-phone. This page is about Android. On a Mac with Touch ID, AuthPass 1.10.0 can use
-passkeys on macOS 14 or later and create them on macOS 15 or later.
+phone. This page is about Android. Passkeys also work
+[on iPhone and iPad](/docs/#h-iphone-passkeys) with iOS 17 or later, and
+[on a Mac](/docs/#h-mac-passkeys) with Touch ID.
 
 ## 1. Turn on passkeys
 

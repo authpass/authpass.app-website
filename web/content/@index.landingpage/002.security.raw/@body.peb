@@ -9,6 +9,6 @@
   <ol class="h-flow">
     <li><b>On your device</b><p>Your vault is opened and changed here. The master password never leaves it.</p></li>
     <li><b>One encrypted file</b><p>That’s your whole vault. Copy it, back it up or move it whenever you like.</p></li>
-    <li><b>In the place you choose</b><p><a href="#cloud">AuthPass Cloud</a>, Google Drive, Dropbox, OneDrive, Nextcloud and other WebDAV servers, or only this device. <a href="/download/#matrix">What works on your devices</a></p></li>
+    <li><b>In the place you choose</b><p><a href="#cloud">AuthPass Cloud</a>, Google Drive, Dropbox, OneDrive, Nextcloud and other WebDAV servers, or only this device. <a href="/features/#places">What works on your devices</a></p></li>
   </ol>
 </div></section>

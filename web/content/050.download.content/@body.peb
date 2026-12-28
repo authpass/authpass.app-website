@@ -79,11 +79,9 @@
             <caption><span class="mine two">Keep it where both devices can reach it</span><span class="mine one">Keep it where a lost device can’t take it</span></caption>
             <thead><tr><th scope="col"><span class="vh">Storage</span></th><th scope="col" class="mine d-android">Android</th><th scope="col" class="mine d-iphone">iPhone</th><th scope="col" class="mine d-mac">Mac</th><th scope="col" class="mine d-windows">Windows</th><th scope="col" class="mine d-linux">Linux</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><a href="/docs/authpass-cloud/"><b>AuthPass Cloud</b></a></th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
-              <tr><th scope="row">Dropbox</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
-              <tr><th scope="row">Nextcloud, WebDAV</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
-              <tr><th scope="row">Google Drive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
-              <tr><th scope="row">OneDrive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
+{% for group in renderContext.rootNode.features.groups %}{% if group.id == 'places' %}{% for row in group.rows %}{% if row.id != 'device' %}
+              <tr><th scope="row">{% if row.id == 'cloud' %}<a href="/docs/authpass-cloud/"><b>{{ row.name }}</b></a>{% else %}{{ row.name }}{% endif %}</th>{% for p in renderContext.rootNode.features.platforms %}{% if p.id != 'web' %}{% if row.all is null %}{% set works = row.cells[p.id].works %}{% else %}{% set works = row.all.works %}{% endif %}<td class="{% if works == 'no' %}n{% else %}y{% endif %} mine d-{{ p.id }}">{% if works == 'no' %}No{% else %}Yes{% endif %}</td>{% endif %}{% endfor %}</tr>
+{% endif %}{% endfor %}{% endif %}{% endfor %}
             </tbody>
           </table>
           <p class="small quiet mine two" style="margin-top:10px">If both devices change the vault, AuthPass merges the changes. <a href="/docs/#h-sync">How sync works</a></p>
@@ -152,7 +150,7 @@
         </section>
         <section class="plat" id="dl-iphone">
           <h2>iPhone and iPad <span class="mine d-iphone">your device</span></h2>
-          <p>iOS 15 or later. Autofill needs iOS 17.</p>
+          <p>iOS 15 or later. Autofill and passkeys need iOS 17.</p>
           <ul class="src">
             <li><div><h3>App Store</h3><p>One app for iPhone and iPad. Fills passwords in Safari and in apps.</p></div><div class="ver"><b>{{ releases.ios.version }}</b><span>{{ releases.ios.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a></li>
           </ul>
@@ -160,7 +158,7 @@
         </section>
         <section class="plat" id="dl-mac">
           <h2>Mac <span class="mine d-mac">your device</span></h2>
-          <p>macOS 13 or later, Apple silicon and Intel. Autofill and passkeys arrive with 1.10.0 and need Touch ID.</p>
+          <p>macOS 13 or later, Apple silicon and Intel. Autofill and passkeys need macOS 14 and Touch ID.</p>
           <ul class="src">
             <li><div><h3>Mac App Store</h3><p>Updates by itself. 1.10.0 isn’t there yet.</p></div><div class="ver"><b>{{ releases.macStore.version }}</b><span>{{ releases.macStore.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a></li>
             <li><div><h3>ZIP from GitHub</h3><p>The same app without the store. You update it yourself.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn line" href="https://github.com/authpass/authpass/releases/latest">GitHub release</a></li>
@@ -210,65 +208,8 @@ sudo apt-get install authpass</pre>
   <div class="sec" id="matrix">
     <div class="wrap">
       <h2>What works where</h2>
-      <p>AuthPass doesn’t do the same on every device. This is the state of {{ checked }}, taken from the app’s source code, the change log and the stores.</p>
-      <ul class="legend">
-        <li><i class="mk y"></i>Works</li>
-        <li><i class="mk s"></i>From the version shown</li>
-        <li><i class="mk n"></i>Not available</li>
-      </ul>
-      <label class="tick js" hidden><input type="checkbox" id="all">Show all six platforms</label>
-      <table class="mx">
-        <caption class="vh">Features of AuthPass on Android, iPhone and iPad, Mac, Windows, Linux and the web</caption>
-        <colgroup><col class="f"><col><col><col><col><col><col></colgroup>
-        <thead><tr><th scope="col"><span class="vh">Feature</span></th><th scope="col" class="c-a">Android</th><th scope="col" class="c-i">iPhone, iPad</th><th scope="col" class="c-m">Mac</th><th scope="col" class="c-w">Windows</th><th scope="col" class="c-l">Linux</th><th scope="col" class="c-b">Web app</th></tr></thead>
-        <tbody>
-          <tr class="grp"><th scope="rowgroup" colspan="7">Signing in</th></tr>
-          <tr><th scope="row">Fill logins in apps</th>
-            <td class="c-a y">Yes<small>Android 8 or later. Right at the login field from 1.10.0 on Android 12</small></td>
-            <td class="c-i y">Yes<small>iOS 17 or later</small></td>
-            <td class="c-m s">From 1.10.0<small>macOS 14 and Touch ID</small></td>
-            <td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">Fill logins in the browser</th>
-            <td class="c-a y">Yes<small>Chrome, Firefox, Brave. Not in Edge or Samsung Internet</small></td>
-            <td class="c-i y">Yes<small>Safari</small></td>
-            <td class="c-m s">From 1.10.0<small>Safari. Chrome on Apple silicon with macOS 15</small></td>
-            <td class="c-w s">From 1.10.0<small>Chrome on Windows 11 with Windows Hello. Not with the Microsoft Store version</small></td>
-            <td class="c-l s">From 2.0.0<small>Chrome on 64-bit PCs. Not with the versions from Flathub or the Snap Store</small></td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">Passkeys</th>
-            <td class="c-a s">From 1.10.0<small>Android 14 or later</small></td>
-            <td class="c-i n">No</td>
-            <td class="c-m s">From 1.10.0<small>Touch ID. Sign in from macOS 14, create from macOS 15</small></td>
-            <td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr class="grp"><th scope="rowgroup" colspan="7">Codes and unlocking</th></tr>
-          <tr><th scope="row">Show one-time codes (TOTP)</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
-          <tr><th scope="row">Add a one-time code (TOTP) by scanning</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m n">No<small>Paste the setup key</small></td><td class="c-w n">No<small>Paste the setup key</small></td><td class="c-l n">No<small>Paste the setup key</small></td><td class="c-b n">No<small>Paste the setup key</small></td></tr>
-          <tr><th scope="row">Unlock with fingerprint or face</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes<small>Touch ID</small></td><td class="c-w n">No<small>The computer can keep the password for you</small></td><td class="c-l n">No<small>The computer can keep the password for you</small></td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">Lock by itself</th>
-            <td class="c-a s">From 1.10.0<small>After 5 idle minutes or with the screen. Android 12 or later</small></td>
-            <td class="c-i n">No</td><td class="c-m n">No</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr class="grp"><th scope="rowgroup" colspan="7">Where your vault can live</th></tr>
-          <tr><th scope="row"><a href="/docs/authpass-cloud/">AuthPass Cloud</a></th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
-          <tr><th scope="row">On the device</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes<small>In that one browser</small></td></tr>
-          <tr><th scope="row">Nextcloud and other WebDAV</th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">Dropbox</th>
-            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">Google Drive</th>
-            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">OneDrive</th>
-            <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr class="grp"><th scope="rowgroup" colspan="7">What you need</th></tr>
-          <tr><th scope="row">Oldest system</th>
-            <td class="c-a">Android 7</td><td class="c-i">iOS 15</td><td class="c-m">macOS 13</td><td class="c-w">Windows 10, 64-bit</td><td class="c-l">64-bit PC (x86) <small>for apt and .deb</small></td><td class="c-b">A current browser</td></tr>
-          <tr><th scope="row">Newest version there</th>
-            <td class="c-a">{{ releases.play.version }}</td><td class="c-i">{{ releases.ios.version }}</td><td class="c-m">{{ releases.github.version }}<small>{{ releases.macStore.version }} in the Mac App Store</small></td><td class="c-w">{{ releases.windows.version }}</td><td class="c-l">{{ releases.apt.version }}</td><td class="c-b">{{ releases.web.version }}</td></tr>
-        </tbody>
-      </table>
+      <p>AuthPass doesn’t do the same on every device. See what it does on yours, or compare all six platforms in one table.</p>
+      <p><a class="go" href="/features/">See the features on your devices</a></p>
     </div>
   </div>
   <div class="end"></div>
