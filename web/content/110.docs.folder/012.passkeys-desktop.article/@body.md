@@ -9,7 +9,7 @@ This page is about Chrome on Windows and Linux. **On a Mac**, macOS asks AuthPas
 ## What you need
 
 * Windows 11, or a 64-bit Linux PC (x86)
-* AuthPass @APPVERSION@ or later, and version 0.8.0 or later of the [extension from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). Chrome updates it by itself.
+* AuthPass 2.0.0 or later, and version 0.8.0 or later of the [extension from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). Chrome updates it by itself.
 * Chrome connected to AuthPass. If it isn’t yet, follow the guide for [Windows](/docs/chrome-extension-windows/) or [Linux](/docs/install/linux-installation/#fill-logins-in-chrome).
 
 ## 1. Allow the website
