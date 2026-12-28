@@ -1,18 +1,21 @@
 seo:
-  title: 'Use passkeys in Chrome on Windows and Linux with AuthPass'
-  description: 'Sign in with passkeys from your vault in Google Chrome on Windows and Linux, and save new ones in AuthPass.'
-date: 2026-12-27
-slug: chrome-passkeys
+  title: 'Use passkeys on your computer with AuthPass'
+  description: 'Sign in to websites with passkeys from your vault on Windows, Linux and Mac, and save new ones in AuthPass.'
+date: 2026-12-28
+slug: passkeys-desktop
 categories: ['Documentation']
 author: 'Herbert Poul'
 teaser: default-docs-teaser.png
-title: 'Use passkeys in Chrome'
-subTitle: 'Sign in with passkeys from your vault on Windows and Linux'
+title: 'Passkeys on your computer'
+subTitle: 'Sign in with passkeys from your vault on Windows, Linux and Mac'
 embed:
   figures:
-    create:
-      title: 'AuthPass asks before it saves a new passkey'
-      image: ./create.png
+    hero:
+      title: 'A website asks for a passkey, and AuthPass asks you'
+      image: ./desktop-sign-in.jpg
+    created:
+      title: 'The website asks to create a passkey'
+      image: ./desktop-create.jpg
     vaults:
       title: 'Choose the vault for the new passkey'
       image: ./vaults.png

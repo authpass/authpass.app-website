@@ -1,14 +1,16 @@
-When a website asks for a passkey in Chrome, AuthPass asks whether you want to use one from your vault. The private key stays in AuthPass. Neither Chrome nor the website gets to see it.
+With a passkey, you sign in without a password. When a website asks for one, AuthPass asks whether you want to use a passkey from your vault. The private key stays in AuthPass. Neither the browser nor the website gets to see it.
 
 <!--more-->
+
+{{render content=node.embed.figures.hero /}}
+
+This page is about Chrome on Windows and Linux. **On a Mac**, macOS asks AuthPass by itself, in Safari and in other apps. [Turn on AutoFill for Safari and other apps](/docs/#h-mac), and you’re done. You need macOS 14 or later to sign in with a passkey, and macOS 15 or later to create one. **On your phone**, see [Use passkeys with AuthPass](/docs/passkeys/) for Android.
 
 ## What you need
 
 * Windows 11, or a 64-bit Linux PC (x86)
 * AuthPass @APPVERSION@ or later, and version 0.8.0 or later of the [extension from the Chrome Web Store](https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli). Chrome updates it by itself.
 * Chrome connected to AuthPass. If it isn’t yet, follow the guide for [Windows](/docs/chrome-extension-windows/) or [Linux](/docs/install/linux-installation/#fill-logins-in-chrome).
-
-On a Mac, the extension leaves passkeys to macOS, which can [ask AuthPass by itself](/docs/#h-mac). On Android, see [Use passkeys with AuthPass](/docs/passkeys/).
 
 ## 1. Allow the website
 
@@ -24,11 +26,11 @@ Otherwise, right-click the AuthPass icon in Chrome’s toolbar and choose **Opti
 4. If Chrome can use several vaults, choose one.
 5. Confirm with Windows Hello or, on Linux, the password of your computer.
 
-{{render content=node.embed.figures.create /}}
+{{render content=node.embed.figures.created /}}
 
 {{render content=node.embed.figures.vaults /}}
 
-AuthPass adds a new entry with the website and your account name. Stay on the website until your vault is saved.
+AuthPass adds a new entry with the website and your account name. Don’t close or reload the page until your vault is saved.
 
 Keep another way to sign in, such as a password or recovery codes. Without your vault, you can’t use the passkeys in it.
 
