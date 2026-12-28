@@ -7,6 +7,8 @@ AuthPass Cloud does two things. It keeps your vault in sync between your devices
 
 Your vault is encrypted on your device before it’s uploaded. We store it, but we can’t open it. [See how to sync with AuthPass Cloud](/articles/sync-passwords-across-devices/).
 
+Attachments can be there too, separate from the vault, so that it stays small. [What that means for other apps](/docs/cloud-attachments/).
+
 ## A separate address for each website
 
 If every website gets its own address, you can tell who passed yours on. If one of them is hacked, your real address isn’t in the stolen data. You read all the mail in AuthPass.
