@@ -1,0 +1,14 @@
+seo:
+  title: 'Attachment only shows a link? It’s in AuthPass Cloud'
+  description: 'Why another KeePass app shows a link to authpass.app instead of your file, and how to open the file in AuthPass or keep it in the vault.'
+date: 2026-12-28
+slug: cloud-attachments
+# Every attachment in AuthPass Cloud contains this address, so it has to work
+# for as long as there are such vaults. Other KeePass apps show it.
+renderPathAliases:
+  - filecloud/
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: /docs/default-docs-teaser.png
+title: 'Your attachment is in AuthPass Cloud'
+subTitle: 'Why another app shows a link instead of your file'
