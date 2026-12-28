@@ -146,7 +146,7 @@
           <p>Android 7 or later. Autofill from Android 8, at the login field from Android 12, passkeys from Android 14.</p>
           <ul class="src">
             <li><div><h3>Google Play</h3><p>The best choice for most people. Updates come first here.</p></div><div class="ver"><b>{{ releases.play.version }}</b><span>{{ releases.play.note }}</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a></li>
-            <li><div><h3>F-Droid</h3><p>Without Google Drive, Dropbox and OneDrive, and without usage statistics. WebDAV works.</p></div><div class="ver old"><b>{{ releases.fdroid.version }}</b><span>{{ releases.fdroid.note }}</span></div><a class="btn line" href="https://f-droid.org/packages/design.codeux.authpass.fdroid/">F-Droid</a></li>
+            <li><div><h3>F-Droid</h3><p>Without Google Drive, Dropbox and OneDrive, and without usage statistics. AuthPass Cloud and WebDAV work.</p></div><div class="ver old"><b>{{ releases.fdroid.version }}</b><span>{{ releases.fdroid.note }}</span></div><a class="btn line" href="https://f-droid.org/packages/design.codeux.authpass.fdroid/">F-Droid</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/android-autofill/">Next: fill logins on Android</a><a class="go" href="/docs/passkeys/">Use passkeys</a></div>
         </section>

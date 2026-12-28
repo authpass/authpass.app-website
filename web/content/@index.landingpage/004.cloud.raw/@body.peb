@@ -1,6 +1,6 @@
 <section class="h-sec" id="cloud" aria-labelledby="h-cloud"><div class="wrap">
   <div class="h-split">
-    <h2 id="h-cloud">AuthPass Cloud keeps your devices in sync</h2>
+    <h2 id="h-cloud">AuthPass Cloud keeps your vault in sync</h2>
     <div class="h-stack"><p>An optional service for your vault and your sign-ups. It’s free for now and may cost money later. You sign in with your email address.</p></div>
   </div>
   <ul class="h-flow" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))">
