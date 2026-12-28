@@ -64,12 +64,12 @@ The [privacy notice for the extension](https://github.com/authpass/authpass/blob
 
 AuthPass Cloud is optional. AuthPass works without it. If you use it, we store this on our server:
 
-*   **Your email address.** You sign in with it. We store it as soon as somebody asks to sign in with it. We send an email to it when somebody asks for that, or wants to delete the account.
+*   **Your email address.** You sign in with it. We store it as soon as somebody asks to sign in with it. We send an email to it when somebody asks for that, and when the address changes or the account is deleted. While a new address waits for up to three days, we store both.
 *   **Your vaults.** AuthPass encrypts a vault on your device before it uploads it, so we cannot read what is in it. We never get your master password. We do see the name of a vault, its size, when it was saved and roughly when it was last opened. We also keep some earlier versions, the oldest for up to about five years, so that a mistake can be undone.
 *   **What belongs to a vault.** You can share a vault with a link, and store attachments separately. We can read the names of these links and attachments, but not what is in the attachments.
 *   **Your AuthPass mail.** If you create email addresses in AuthPass Cloud, the mail sent to them arrives on our server and is stored there. It is not encrypted like your vault, so we could technically read it. We also store the name you give to such an address, and which login it belongs to.
-*   **Your sign-ins.** For each one, we store the system of the device, the version of the app, the time, and when it was last used. If you use a page in your browser, we store the details your browser sends about itself instead.
-*   **Emails for signing in.** So that nobody can use us to flood somebody with emails, we count them. For about a day we keep a fingerprint (hash) of the email address and of the IP address which asked for the email.
+*   **Your sign-ins.** For each one, we store the system of the device, the version of the app, the time, when it was last used, whether you signed in with a code, and whether you reported the device as lost. If you use a page in your browser, we store the details your browser sends about itself instead. A device which is not used for 180 days is signed out.
+*   **Emails for signing in.** So that nobody can use us to flood somebody with emails, we count them. For about a day we keep a fingerprint (hash) of the email address and of the IP address which asked for the email. If somebody types a wrong code, we also keep a fingerprint of the email address for up to 30 days, to protect it against guessing.
 
 We only use this to run AuthPass Cloud and to protect it against abuse. For our own statistics about it, we only count totals, such as the number of accounts.
 
@@ -77,7 +77,7 @@ The pages of cloud.authpass.app where you confirm your email address or delete y
 
 If you delete a single vault, a mail or a mail address, AuthPass stops showing it. We erase it for good when you delete the account.
 
-You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too. Our backups still have what you deleted until they expire, after at most 15 months.
+You can [delete your account](https://cloud.authpass.app/user/delete) at any time. With a code from an email it closes right away, otherwise after three days. For seven days after that you can sign in and take it back, or erase it at once. Then we erase your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too. Our backups still have what you deleted until they expire, after at most 15 months.
 
 ## This website
 
