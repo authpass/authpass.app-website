@@ -1,10 +1,10 @@
 <section class="h-sec" id="cloud" aria-labelledby="h-cloud"><div class="wrap">
   <div class="h-split">
-    <h2 id="h-cloud">AuthPass Cloud, if you want it</h2>
-    <div class="h-stack"><p>An optional service for your vault and your sign-ups. It’s in beta, and free for now. It may cost money later. You sign in with your email address.</p></div>
+    <h2 id="h-cloud">AuthPass Cloud keeps your devices in sync</h2>
+    <div class="h-stack"><p>An optional service for your vault and your sign-ups. It’s free for now and may cost money later. You sign in with your email address.</p></div>
   </div>
   <ul class="h-flow" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))">
-    <li><b>Sync without another service</b><p>It works on phones, computers and in the web app. Your vault is encrypted before it leaves your device.</p></li>
+    <li><b>One vault on all your devices</b><p>It works on phones, computers and in the web app. Your vault is encrypted before it leaves your device.</p></li>
     <li><b>A new email address for each login</b><p>AuthPass creates the address and shows its mail in the app. If one gets spam, switch that address off. Our server handles this mail, so it isn’t protected like your vault.</p></li>
     <li><b>Share a vault</b><p>Send someone a code for a vault, with or without the right to change it. They also need its master password.</p></li>
   </ul>

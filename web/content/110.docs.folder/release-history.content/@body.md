@@ -90,7 +90,7 @@ You can also change the master password of a database.
 
 2021-08-08 · [GitHub](https://github.com/authpass/authpass/releases/tag/v1.9.1)
 
-The [AuthPass Cloud beta](/articles/sync-passwords-across-devices) introduced
+[AuthPass Cloud](/articles/sync-passwords-across-devices) introduced
 online storage for password databases.
 
 ## AuthPass 1.9.0

@@ -10,7 +10,7 @@ Nobody can reset your master password. If you lose it, the vault stays closed. W
 
 ## Where your vault is stored
 
-You choose: on your device, in Google Drive, Dropbox, OneDrive, on a WebDAV server such as Nextcloud, or in AuthPass Cloud. Each of them only gets the encrypted file.
+You choose: in [AuthPass Cloud](/docs/authpass-cloud/), Google Drive, Dropbox or OneDrive, on a WebDAV server such as Nextcloud, or only on your device. Each service only gets the encrypted file.
 
 If you turn on autofill on an iPhone or Mac, AuthPass keeps another encrypted copy of the vault on that device. It’s removed when you close the vault.
 

@@ -79,11 +79,11 @@
             <caption><span class="mine two">Keep it where both devices can reach it</span><span class="mine one">Keep it where a lost device can’t take it</span></caption>
             <thead><tr><th scope="col"><span class="vh">Storage</span></th><th scope="col" class="mine d-android">Android</th><th scope="col" class="mine d-iphone">iPhone</th><th scope="col" class="mine d-mac">Mac</th><th scope="col" class="mine d-windows">Windows</th><th scope="col" class="mine d-linux">Linux</th></tr></thead>
             <tbody>
+              <tr><th scope="row"><a href="/docs/authpass-cloud/"><b>AuthPass Cloud</b></a></th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
               <tr><th scope="row">Dropbox</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
               <tr><th scope="row">Nextcloud, WebDAV</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
               <tr><th scope="row">Google Drive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
               <tr><th scope="row">OneDrive</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="n mine d-windows">No</td><td class="n mine d-linux">No</td></tr>
-              <tr><th scope="row">AuthPass Cloud (beta)</th><td class="y mine d-android">Yes</td><td class="y mine d-iphone">Yes</td><td class="y mine d-mac">Yes</td><td class="y mine d-windows">Yes</td><td class="y mine d-linux">Yes</td></tr>
             </tbody>
           </table>
           <p class="small quiet mine two" style="margin-top:10px">If both devices change the vault, AuthPass merges the changes. <a href="/docs/#h-sync">How sync works</a></p>
@@ -250,6 +250,8 @@ sudo apt-get install authpass</pre>
             <td class="c-a s">From 1.10.0<small>After 5 idle minutes or with the screen. Android 12 or later</small></td>
             <td class="c-i n">No</td><td class="c-m n">No</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr class="grp"><th scope="rowgroup" colspan="7">Where your vault can live</th></tr>
+          <tr><th scope="row"><a href="/docs/authpass-cloud/">AuthPass Cloud</a></th>
+            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
           <tr><th scope="row">On the device</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes<small>In that one browser</small></td></tr>
           <tr><th scope="row">Nextcloud and other WebDAV</th>
@@ -260,8 +262,6 @@ sudo apt-get install authpass</pre>
             <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr><th scope="row">OneDrive</th>
             <td class="c-a y">Yes<small>Not from F-Droid</small></td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
-          <tr><th scope="row">AuthPass Cloud <small>Beta</small></th>
-            <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
           <tr class="grp"><th scope="rowgroup" colspan="7">What you need</th></tr>
           <tr><th scope="row">Oldest system</th>
             <td class="c-a">Android 7</td><td class="c-i">iOS 15</td><td class="c-m">macOS 13</td><td class="c-w">Windows 10, 64-bit</td><td class="c-l">64-bit PC (x86) <small>for apt and .deb</small></td><td class="c-b">A current browser</td></tr>

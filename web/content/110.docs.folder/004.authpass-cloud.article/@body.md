@@ -1,6 +1,6 @@
 AuthPass Cloud does two things. It keeps your vault in sync between your devices, and it gives you a separate email address for each website. You don’t need it to use AuthPass.
 
-!!! note "AuthPass Cloud is in beta"
+!!! hint "Good to know"
     Keep a copy of your vault somewhere else too. Use the email addresses for signing up to websites, not for important mail.
 
 ## Sync your vault
