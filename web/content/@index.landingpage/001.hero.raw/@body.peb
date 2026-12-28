@@ -1,7 +1,7 @@
 <section class="h-hero" aria-labelledby="h-home">
   <div class="wrap h-hero-text">
     <h1 id="h-home">Your passwords on every device, kept where you choose</h1>
-    <p class="h-lead">AuthPass is a free, open source password manager for phones, computers and the browser. Passwords, passkeys and one-time codes go in one encrypted vault. Sync it with AuthPass Cloud or with storage you already use.</p>
+    <p class="h-lead">AuthPass is a free, open source password manager for phones, computers and the browser. Passwords, passkeys and one-time codes (TOTP) go in one encrypted vault. Sync it with AuthPass Cloud or with storage you already use.</p>
     <div>
       <div class="h-get">
         <a class="btn big get" href="/download/">Download AuthPass</a>

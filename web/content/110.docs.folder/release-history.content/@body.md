@@ -11,7 +11,7 @@ Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [im
 * android — AutoFill checks which app or browser is requesting a password and asks before filling an unverified destination.
 * Discard entry edits without changing the saved entry. Renaming a protected field keeps its value hidden.
 * Refresh cached vaults without losing drafts. If an entry is deleted elsewhere, you can still copy your edits.
-* Fix password generator character selection and copying one-time codes after editing an entry.
+* Fix password generator character selection and copying one-time codes (TOTP) after editing an entry.
 * macos — Requires macOS 13 Ventura or later on Intel and Apple silicon.
 
 ## AuthPass 1.9.13
@@ -20,7 +20,7 @@ Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [im
 
 * Safer local saves and cloud sync, including recovery from interrupted writes.
 * Repair duplicate entries and keep unsaved edits when reloading.
-* Keep Quick Unlock after Save As and use the standard KeePass format for new one-time passwords.
+* Keep Quick Unlock after Save As and use the standard KeePass format for new one-time passwords (TOTP).
 * Fix WebDAV connections, password editing, and attachment refresh.
 * Recover Quick Unlock after a restore, keep vaults open in split screen, and improve saves to picked files.
 

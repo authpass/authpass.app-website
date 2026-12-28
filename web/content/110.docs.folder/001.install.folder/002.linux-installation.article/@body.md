@@ -62,6 +62,6 @@ Your system isn’t in the list? AuthPass may still work there. We just haven’
 
 ## Without Chrome
 
-In other browsers and apps, copy your logins. Search in AuthPass with <kbd>Ctrl</kbd>+<kbd>F</kbd>, then copy the username with <kbd>Ctrl</kbd>+<kbd>B</kbd>, the password with <kbd>Ctrl</kbd>+<kbd>C</kbd> and the one-time code with <kbd>Ctrl</kbd>+<kbd>T</kbd>.
+In other browsers and apps, copy your logins. Search in AuthPass with <kbd>Ctrl</kbd>+<kbd>F</kbd>, then copy the username with <kbd>Ctrl</kbd>+<kbd>B</kbd>, the password with <kbd>Ctrl</kbd>+<kbd>C</kbd> and the one-time code (TOTP) with <kbd>Ctrl</kbd>+<kbd>T</kbd>.
 
 Is something not working? [Ask in the forum](https://forum.authpass.app/c/user-help/5) and tell us which distribution you use.

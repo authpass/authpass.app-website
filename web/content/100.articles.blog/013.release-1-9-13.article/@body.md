@@ -37,7 +37,7 @@ into that entry’s history. AuthPass then saves the repaired database.
 
 * **Save As** keeps Quick Unlock working when you move a database.
 * **Split screen** keeps your database open while you switch between AuthPass and another app.
-* **New one-time passwords** use the standard KeePass format so other compatible apps can read them. Your existing codes still work.
+* **New one-time passwords (TOTP)** use the standard KeePass format so other compatible apps can read them. Your existing codes still work.
 
 It’s been a while since we wrote about [AuthPass Cloud](/articles/sync-passwords-across-devices).
 Since then we’ve added desktop search shortcuts, more ways to
