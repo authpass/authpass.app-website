@@ -1,0 +1,474 @@
+# What AuthPass can do on which platform. The only place for these facts: the features
+# page and the storage table on the download page read them from here. Check them for
+# each release, then set the version and the date.
+version: '2.0.0'
+checked: '28 December 2026'
+
+platforms:
+  - id: android
+    name: 'Android'
+    short: 'Android'
+    kind: phone
+    option: 'an Android phone'
+    title: 'On your Android phone'
+    summary: 'AuthPass fills in your logins in apps and on websites, and signs you in with passkeys.'
+    needs: 'Android 7 or later'
+    source: 'Google Play, F-Droid and others'
+  - id: iphone
+    name: 'iPhone, iPad'
+    short: 'iPhone'
+    kind: phone
+    option: 'an iPhone or iPad'
+    title: 'On your iPhone or iPad'
+    summary: 'AuthPass fills in your logins in apps and in Safari, and signs you in with passkeys.'
+    needs: 'iOS 15 or later'
+    source: 'App Store'
+  - id: mac
+    name: 'Mac'
+    short: 'Mac'
+    kind: computer
+    option: 'a Mac'
+    title: 'On your Mac'
+    summary: 'With Touch ID, AuthPass fills in your logins in apps and on websites, and signs you in with passkeys.'
+    needs: 'macOS 13 or later, Apple silicon or Intel'
+    source: 'Mac App Store, or a ZIP file'
+  - id: windows
+    name: 'Windows'
+    short: 'Windows'
+    kind: computer
+    option: 'a Windows PC'
+    title: 'On your Windows PC'
+    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
+    needs: 'Windows 10 or later, 64-bit'
+    source: 'Installer or Microsoft Store'
+  - id: linux
+    name: 'Linux'
+    short: 'Linux'
+    kind: computer
+    option: 'a Linux PC'
+    title: 'On your Linux PC'
+    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
+    needs: '64-bit PC (x86)'
+    source: 'apt, .deb and others'
+  - id: web
+    name: 'Web app'
+    short: 'Web app'
+    kind: web
+    option: 'only a browser'
+    title: 'In the web app'
+    summary: 'You open your vault without installing anything, and copy your logins from it.'
+    needs: 'A current browser'
+    source: 'Nothing to install'
+
+# The same on all six platforms.
+everywhere:
+  - name: 'Passwords, notes and files'
+    detail: 'in one encrypted vault'
+  - name: 'One-time codes (TOTP)'
+    detail: 'the 6 digits that change every 30 seconds, next to their login'
+  - name: 'A password generator'
+    detail: 'random characters, or words you can type'
+  - name: 'Weak and reused passwords'
+    detail: 'shown for the whole vault'
+  - name: 'Search, favorites and groups'
+    detail: 'search looks in your notes too'
+  - name: 'Import and export'
+    detail: 'from Bitwarden, 1Password, Chrome and others'
+    url: /docs/import-passwords/
+  - name: 'Sync with AuthPass Cloud'
+    detail: 'works on all six, free for now'
+    url: /docs/authpass-cloud/
+  - name: 'Changes on two devices'
+    detail: 'are merged, nothing gets lost'
+
+# works: 'yes', 'partly' or 'no'. short: at most four words, for the table. detail: all
+# conditions, or what to do instead. A row has either cells or, if all are the same, all.
+groups:
+  - id: signing-in
+    name: 'Signing in'
+    rows:
+      - id: apps
+        name: 'Fill logins in apps'
+        guide:
+          name: 'Set up AutoFill'
+          url: '/docs/#t-fill'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Android 8'
+            detail: 'Android 8 or later. From Android 12, your logins appear right at the login field.'
+          iphone:
+            works: 'yes'
+            short: 'iOS 17'
+            detail: 'iOS 17 or later. A vault in an older format needs an upgrade first.'
+          mac:
+            works: 'yes'
+            short: 'macOS 14, Touch ID'
+            detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
+          windows:
+            works: 'no'
+            short: 'Copy and paste'
+            detail: 'AuthPass fills logins in Chrome, but not in other programs. Copy them with one click.'
+          linux:
+            works: 'no'
+            short: 'Copy and paste'
+            detail: 'AuthPass fills logins in Chrome, but not in other programs. Copy them with one click.'
+          web:
+            works: 'no'
+            short: 'Copy and paste'
+            detail: 'A website can’t fill in other apps. Copy your logins with one click.'
+      - id: browser
+        name: 'Fill logins on websites'
+        guide:
+          name: 'Fill logins in the browser'
+          url: '/docs/#t-fill'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Chrome, Firefox, Brave'
+            detail: 'In Chrome, Firefox and Brave. It didn’t work in Edge and Samsung Internet when we tested it.'
+          iphone:
+            works: 'yes'
+            short: 'Safari, iOS 17'
+            detail: 'In Safari, on iOS 17 or later. A vault in an older format needs an upgrade first.'
+          mac:
+            works: 'yes'
+            short: 'Safari, Chrome'
+            detail: 'Safari: macOS 14 or later and Touch ID. Chrome: the AuthPass extension, Apple silicon and macOS 15 or later.'
+          windows:
+            works: 'yes'
+            short: 'Chrome, Windows 11'
+            detail: 'With the AuthPass extension, on Windows 11 with Windows Hello. Chrome has to be installed for all users, and AuthPass has to come from the installer, not from the Microsoft Store.'
+          linux:
+            works: 'yes'
+            short: 'Chrome'
+            detail: 'With the AuthPass extension and Chrome from google.com, on a 64-bit PC with a desktop such as GNOME, KDE Plasma or Xfce. Not with AuthPass or Chrome from Snap or Flathub.'
+          web:
+            works: 'no'
+            short: 'Copy and paste'
+            detail: 'The web app can’t fill in other websites. Copy your logins with one click.'
+      - id: passkeys
+        name: 'Sign in with a passkey'
+        guide:
+          name: 'Use passkeys'
+          url: '/docs/#t-codes'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Android 14'
+            detail: 'Android 14 or later, with a screen lock.'
+          iphone:
+            works: 'yes'
+            short: 'iOS 17'
+            detail: 'iOS 17 or later, with Face ID or Touch ID. A vault in an older format needs an upgrade first.'
+          mac:
+            works: 'yes'
+            short: 'macOS 14, Touch ID'
+            detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
+          windows:
+            works: 'yes'
+            short: 'Chrome, Windows 11'
+            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
+          linux:
+            works: 'yes'
+            short: 'Chrome'
+            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
+          web:
+            works: 'no'
+            detail: 'Sign in with your password and one-time code (TOTP) instead.'
+      - id: codes
+        name: 'Fill in one-time codes (TOTP)'
+        note: 'The digits an authenticator app shows'
+        guide:
+          name: 'Connect Chrome to AuthPass'
+          url: '/docs/chrome-autofill/'
+        cells:
+          android:
+            works: 'no'
+            short: 'Copy with a tap'
+            detail: 'AuthPass shows the code. Copy it with a tap.'
+          iphone:
+            works: 'no'
+            short: 'Copy with a tap'
+            detail: 'AuthPass shows the code. Copy it with a tap.'
+          mac:
+            works: 'partly'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+          windows:
+            works: 'partly'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+          linux:
+            works: 'partly'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+          web:
+            works: 'no'
+            short: 'Copy with a click'
+            detail: 'The web app shows the code. Copy it with a click.'
+  - id: signing-up
+    name: 'Signing up'
+    rows:
+      - id: new-passkey
+        name: 'Create a passkey'
+        guide:
+          name: 'Use passkeys'
+          url: '/docs/#t-codes'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Android 14'
+            detail: 'Android 14 or later, with a screen lock.'
+          iphone:
+            works: 'yes'
+            short: 'iOS 17'
+            detail: 'iOS 17 or later. It works at once on this device, and is added to your vault when you next open AuthPass.'
+          mac:
+            works: 'yes'
+            short: 'macOS 15, Touch ID'
+            detail: 'macOS 15 or later and a Mac with Touch ID.'
+          windows:
+            works: 'yes'
+            short: 'Chrome, Windows 11'
+            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
+          linux:
+            works: 'yes'
+            short: 'Chrome'
+            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
+          web:
+            works: 'no'
+            short: 'Use a password'
+            detail: 'Use a password instead, or create the passkey on your phone.'
+      - id: new-login
+        name: 'Create a login on the page'
+        note: 'With a new password, saved and filled in'
+        guide:
+          name: 'Connect Chrome to AuthPass'
+          url: '/docs/chrome-autofill/'
+        cells:
+          android:
+            works: 'no'
+            short: 'Create it in AuthPass'
+            detail: 'Create the login in AuthPass, which generates the password. Then copy it.'
+          iphone:
+            works: 'no'
+            short: 'Create it in AuthPass'
+            detail: 'Create the login in AuthPass, which generates the password. Then copy it.'
+          mac:
+            works: 'partly'
+            short: 'Chrome, some forms'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
+          windows:
+            works: 'partly'
+            short: 'Chrome, some forms'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
+          linux:
+            works: 'partly'
+            short: 'Chrome, some forms'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
+          web:
+            works: 'no'
+            short: 'Create it here'
+            detail: 'Create the login in the web app, which generates the password. Then copy it.'
+      - id: save-login
+        name: 'Save a login you just typed, or a changed password'
+        all:
+          works: 'no'
+          detail: 'Not yet, on any device. Add or change it in AuthPass.'
+  - id: opening
+    name: 'Opening your vault'
+    rows:
+      - id: unlock
+        name: 'Unlock with fingerprint or face'
+        cells:
+          android:
+            works: 'yes'
+            detail: 'With whatever your phone uses.'
+          iphone:
+            works: 'yes'
+            detail: 'Face ID or Touch ID.'
+          mac:
+            works: 'yes'
+            short: 'Touch ID'
+            detail: 'With Touch ID.'
+          windows:
+            works: 'partly'
+            short: 'Without fingerprint'
+            detail: 'Windows can keep the master password for you, so you don’t have to type it. It doesn’t ask for your fingerprint.'
+          linux:
+            works: 'partly'
+            short: 'Without fingerprint'
+            detail: 'Your computer can keep the master password for you, so you don’t have to type it. It doesn’t ask for your fingerprint.'
+          web:
+            works: 'no'
+            short: 'Type it'
+            detail: 'You type your master password each time.'
+      - id: auto-lock
+        name: 'Lock by itself'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Android 12'
+            detail: 'After 5 minutes without use or when the screen turns off, on Android 12 or later.'
+          iphone:
+            works: 'no'
+            short: 'Lock it yourself'
+            detail: 'Tap Lock, or close AuthPass.'
+          mac:
+            works: 'no'
+            short: 'Lock it yourself'
+            detail: 'Click Lock, or close AuthPass.'
+          windows:
+            works: 'no'
+            short: 'Lock it yourself'
+            detail: 'Click Lock, or close AuthPass.'
+          linux:
+            works: 'no'
+            short: 'Lock it yourself'
+            detail: 'Click Lock, or close AuthPass.'
+          web:
+            works: 'no'
+            short: 'Close the tab'
+            detail: 'Click Lock, or close the tab.'
+      - id: scan
+        name: 'Add a one-time code (TOTP) by scanning'
+        guide:
+          name: 'Add a one-time code (TOTP)'
+          url: '/docs/#t-codes'
+        cells:
+          android:
+            works: 'yes'
+            detail: 'With the camera.'
+          iphone:
+            works: 'yes'
+            detail: 'With the camera.'
+          mac:
+            works: 'no'
+            short: 'Paste the key'
+            detail: 'Paste the setup key that the website shows next to its QR code.'
+          windows:
+            works: 'no'
+            short: 'Paste the key'
+            detail: 'Paste the setup key that the website shows next to its QR code.'
+          linux:
+            works: 'no'
+            short: 'Paste the key'
+            detail: 'Paste the setup key that the website shows next to its QR code.'
+          web:
+            works: 'no'
+            short: 'Paste the key'
+            detail: 'Paste the setup key that the website shows next to its QR code.'
+  - id: places
+    name: 'Where your vault can live'
+    rows:
+      - id: cloud
+        name: 'AuthPass Cloud'
+        guide:
+          name: 'How AuthPass Cloud works'
+          url: '/docs/authpass-cloud/'
+        all:
+          works: 'yes'
+          detail: 'The simplest place. It works on every device and only needs your email address. Free for now.'
+      - id: drive
+        name: 'Google Drive'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Not from F-Droid'
+            detail: 'Not in the version from F-Droid. AuthPass only gets access to the vaults you choose.'
+          iphone:
+            works: 'yes'
+            detail: 'AuthPass only gets access to the vaults you choose.'
+          mac:
+            works: 'yes'
+            detail: 'AuthPass only gets access to the vaults you choose.'
+          windows:
+            works: 'yes'
+            detail: 'You sign in with your browser. AuthPass only gets access to the vaults you choose.'
+          linux:
+            works: 'yes'
+            detail: 'You sign in with your browser. AuthPass only gets access to the vaults you choose.'
+          web:
+            works: 'no'
+            short: 'Use AuthPass Cloud'
+            detail: 'The web app opens vaults from AuthPass Cloud.'
+      - id: dropbox
+        name: 'Dropbox'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Not from F-Droid'
+            detail: 'Not in the version from F-Droid.'
+          iphone:
+            works: 'yes'
+          mac:
+            works: 'yes'
+          windows:
+            works: 'yes'
+          linux:
+            works: 'yes'
+          web:
+            works: 'no'
+            short: 'Use AuthPass Cloud'
+            detail: 'The web app opens vaults from AuthPass Cloud.'
+      - id: onedrive
+        name: 'OneDrive'
+        cells:
+          android:
+            works: 'yes'
+            short: 'Not from F-Droid'
+            detail: 'Not in the version from F-Droid.'
+          iphone:
+            works: 'yes'
+          mac:
+            works: 'yes'
+          windows:
+            works: 'no'
+            short: 'Use another storage'
+            detail: 'Use AuthPass Cloud or one of the others.'
+          linux:
+            works: 'no'
+            short: 'Use another storage'
+            detail: 'Use AuthPass Cloud or one of the others.'
+          web:
+            works: 'no'
+            short: 'Use AuthPass Cloud'
+            detail: 'The web app opens vaults from AuthPass Cloud.'
+      - id: webdav
+        name: 'Nextcloud and WebDAV'
+        guide:
+          name: 'Keep your vault in Nextcloud'
+          url: '/docs/store-keepass-passwords-nextcloud-webdav/'
+        cells:
+          android:
+            works: 'yes'
+          iphone:
+            works: 'yes'
+          mac:
+            works: 'yes'
+          windows:
+            works: 'yes'
+          linux:
+            works: 'yes'
+          web:
+            works: 'no'
+            short: 'Use AuthPass Cloud'
+            detail: 'The web app opens vaults from AuthPass Cloud.'
+      - id: device
+        name: 'Only on the device'
+        cells:
+          android:
+            works: 'yes'
+          iphone:
+            works: 'yes'
+          mac:
+            works: 'yes'
+          windows:
+            works: 'yes'
+          linux:
+            works: 'yes'
+          web:
+            works: 'partly'
+            short: 'In that browser'
+            detail: 'The vault stays in that one browser, and is gone when you clear the browser’s data.'

@@ -67,6 +67,8 @@ embed:
     storeBadges: /partials/store-badges
 
 mainMenu:
+  - name: 'Features'
+    ref: '/features'
   - name: 'Download'
     ref: '/download'
   - name: 'Security'
@@ -111,6 +113,8 @@ helpTopics:
     children:
       - name: 'Passkeys on Android'
         ref: '/docs/passkeys'
+      - name: 'Passkeys on a computer'
+        ref: '/docs/passkeys-desktop'
       - name: 'Google Authenticator'
         ref: '/articles/google-authenticator'
   - id: t-sync
@@ -126,10 +130,10 @@ helpTopics:
 footerMenu:
   - name: 'AuthPass'
     children:
+      - name: 'Features'
+        ref: '/features'
       - name: 'Download'
         ref: '/download'
-      - name: 'What works where'
-        url: '/download/#matrix'
       - name: 'Security'
         ref: '/docs/security'
       - name: 'Release history'
