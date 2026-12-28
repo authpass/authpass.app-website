@@ -4,8 +4,8 @@ AuthPass Cloud keeps your vault in sync, so you can open it on your phone, your 
 
 Your vault is encrypted on your device before it’s uploaded. The server stores it, but nobody there can read your passwords.
 
-!!! note "AuthPass Cloud is in beta"
-    Keep a copy of your vault somewhere else too.
+!!! hint "Keep a copy"
+    Keep a copy of your vault somewhere else too, as with any storage.
 
 ## 1. Sign in
 

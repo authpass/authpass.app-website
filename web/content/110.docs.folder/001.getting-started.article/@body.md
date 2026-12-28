@@ -47,6 +47,6 @@ Everywhere else, you can copy the username and password from AuthPass.
 
 ## Keep a second copy
 
-If your vault is only on your phone and you lose the phone, the vault is gone too. Keep it in Google Drive, Dropbox, OneDrive, on a WebDAV server or in [AuthPass Cloud](/docs/authpass-cloud/). You can then [open it on your other devices](/docs/#h-sync) as well.
+If your vault is only on your phone and you lose the phone, the vault is gone too. Keep it in [AuthPass Cloud](/docs/authpass-cloud/), Google Drive, Dropbox, OneDrive or on a WebDAV server. You can then [open it on your other devices](/docs/#h-sync) as well.
 
 Your vault is encrypted before it leaves your device. Read [how AuthPass protects your passwords](/docs/security/).

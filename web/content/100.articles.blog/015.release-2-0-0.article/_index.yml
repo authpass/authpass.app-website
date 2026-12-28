@@ -1,0 +1,19 @@
+# Remove this line to publish the post, together with AuthPass 2.0.0. Set the date too.
+# Chrome fills one-time codes only once version 0.7.0 of the extension is public.
+# Refresh the release history first. Preview drafts with DC2F_DRAFTS=true.
+draft: true
+seo:
+  title: 'AuthPass 2.0.0 – Safer, easier, and there when you sign in'
+  description: 'AuthPass fills your logins in Safari, Chrome and your apps, keeps your passkeys, protects your vault better and imports your passwords from other apps.'
+date: 2026-12-27
+slug: authpass-2-0-0
+categories: ['Product']
+author: 'AuthPass Team'
+teaser: entry.png
+title: 'AuthPass 2.0.0 – Safer, easier, and there when you sign in'
+embed:
+  figures:
+    entry:
+      title: 'A login in AuthPass 2.0.0. Tap the user, the password or the code to copy it.'
+      image: ./entry.png
+      resize: { width: 720, fillType: Fit }
