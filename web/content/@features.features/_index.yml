@@ -38,7 +38,7 @@ platforms:
     kind: computer
     option: 'a Windows PC'
     title: 'On your Windows PC'
-    summary: 'AuthPass fills in your logins on websites in Chrome. In other programs, you copy them.'
+    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
     needs: 'Windows 10 or later, 64-bit'
     source: 'Installer or Microsoft Store'
   - id: linux
@@ -47,7 +47,7 @@ platforms:
     kind: computer
     option: 'a Linux PC'
     title: 'On your Linux PC'
-    summary: 'AuthPass fills in your logins on websites in Chrome. In other programs, you copy them.'
+    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
     needs: '64-bit PC (x86)'
     source: 'apt, .deb and others'
   - id: web
@@ -166,11 +166,13 @@ groups:
             short: 'macOS 14, Touch ID'
             detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
           windows:
-            works: 'no'
-            detail: 'Sign in with your password and one-time code (TOTP) instead.'
+            works: 'yes'
+            short: 'Chrome, Windows 11'
+            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
           linux:
-            works: 'no'
-            detail: 'Sign in with your password and one-time code (TOTP) instead.'
+            works: 'yes'
+            short: 'Chrome'
+            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
           web:
             works: 'no'
             detail: 'Sign in with your password and one-time code (TOTP) instead.'
@@ -227,13 +229,13 @@ groups:
             short: 'macOS 15, Touch ID'
             detail: 'macOS 15 or later and a Mac with Touch ID.'
           windows:
-            works: 'no'
-            short: 'Use a password'
-            detail: 'Use a password instead, or create the passkey on your phone.'
+            works: 'yes'
+            short: 'Chrome, Windows 11'
+            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
           linux:
-            works: 'no'
-            short: 'Use a password'
-            detail: 'Use a password instead, or create the passkey on your phone.'
+            works: 'yes'
+            short: 'Chrome'
+            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
           web:
             works: 'no'
             short: 'Use a password'

@@ -9,8 +9,9 @@ can’t use it.
 
 You need AuthPass 1.10.0 on **Android 14 or later**, and a screen lock on your
 phone. This page is about Android. Passkeys also work
-[on iPhone and iPad](/docs/#h-iphone-passkeys) with iOS 17 or later, and
-[on a Mac](/docs/#h-mac-passkeys) with Touch ID.
+[on iPhone and iPad](/docs/#h-iphone-passkeys) with iOS 17 or later,
+[on a Mac](/docs/#h-mac-passkeys) with Touch ID, and
+[in Chrome on Windows and Linux](/docs/passkeys-desktop).
 
 ## 1. Turn on passkeys
 

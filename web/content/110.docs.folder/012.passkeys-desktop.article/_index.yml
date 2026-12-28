@@ -1,0 +1,33 @@
+seo:
+  title: 'Use passkeys on your computer with AuthPass'
+  description: 'Sign in to websites with passkeys from your vault on Windows, Linux and Mac, and save new ones in AuthPass.'
+date: 2026-12-28
+slug: passkeys-desktop
+categories: ['Documentation']
+author: 'Herbert Poul'
+teaser: default-docs-teaser.png
+title: 'Passkeys on your computer'
+subTitle: 'Sign in with passkeys from your vault on Windows, Linux and Mac'
+embed:
+  figures:
+    hero:
+      title: 'A website asks for a passkey, and AuthPass asks you'
+      image: ./desktop-sign-in.jpg
+    created:
+      title: 'The website asks to create a passkey'
+      image: ./desktop-create.jpg
+    vaults:
+      title: 'Choose the vault for the new passkey'
+      image: ./vaults.png
+    signin:
+      title: 'A website asks for a passkey, on Windows'
+      image: ./sign-in.png
+    choose:
+      title: 'Choose between the passkeys of two accounts'
+      image: ./choose.png
+    linux:
+      title: 'A website asks for a passkey, on Ubuntu'
+      image: ./linux.png
+    password:
+      title: 'Ubuntu asks for the password of your computer'
+      image: ./linux-password.png

@@ -24,8 +24,8 @@ started and has a new look on every device.
   signs you in with passkeys too.
 * **Passkeys:** sign in without a password. AuthPass keeps your
   [passkeys](/docs/passkeys) in your vault. They work on Android 14 or later, and now also
-  on iPhone and iPad with iOS 17 or later and on Macs with Touch ID. Creating one on a Mac
-  needs macOS 15.
+  on iPhone and iPad with iOS 17 or later, on Macs with Touch ID, and in Chrome on
+  Windows 11 and Linux. Creating one on a Mac needs macOS 15.
 
 ## Safer
 

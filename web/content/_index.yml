@@ -113,6 +113,8 @@ helpTopics:
     children:
       - name: 'Passkeys on Android'
         ref: '/docs/passkeys'
+      - name: 'Passkeys on a computer'
+        ref: '/docs/passkeys-desktop'
       - name: 'Google Authenticator'
         ref: '/articles/google-authenticator'
   - id: t-sync
