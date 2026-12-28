@@ -15,7 +15,7 @@ started and has a new look on every device.
 * **Mac:** AuthPass fills logins in Safari and other apps, with Touch ID. You need macOS 14
   or later, and an older vault has to be upgraded once.
 * **Chrome:** the [AuthPass extension](/docs/chrome-autofill) fills logins and one-time
-  codes on Windows 11, on Macs with Apple silicon and macOS 15, and now on Linux too. On
+  codes (TOTP) on Windows 11, on Macs with Apple silicon and macOS 15, and now on Linux too. On
   Windows it needs AuthPass from the installer, not from the Microsoft Store. The guide
   says what else you need.
 * **Android:** your logins are right at the login field, on Android 12 or later. For an app

@@ -93,7 +93,7 @@ KeePassXC open it with everything in it. For all others, AuthPass can save a CSV
 
 AuthPass uses the columns of Bitwarden’s CSV file. If the other app asks what kind of
 file it is, choose **Bitwarden (csv)**. Some apps only take Bitwarden’s JSON file and
-can’t read this one. Chrome and Firefox leave out folders, one-time codes and
+can’t read this one. Chrome and Firefox leave out folders, one-time codes (TOTP) and
 other fields.
 
 Attachments, passkeys, icons, dates, earlier versions and the recycle bin are not in

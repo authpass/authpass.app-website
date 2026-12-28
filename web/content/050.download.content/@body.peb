@@ -114,7 +114,7 @@
           </div>
           <div class="dev mine d-linux">
             <h4>Linux <span class="since">from 2.0.0</span></h4>
-            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It doesn’t work with the versions from Flathub or the Snap Store. Without it, search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code with <kbd>Ctrl T</kbd>.</p>
+            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It doesn’t work with the versions from Flathub or the Snap Store. Without it, search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code (TOTP) with <kbd>Ctrl T</kbd>.</p>
             <a class="go" href="/docs/install/linux-installation/#fill-logins-in-chrome">Fill logins in Chrome on Linux</a>
           </div>
           <div class="dev mine zero">
@@ -240,9 +240,9 @@ sudo apt-get install authpass</pre>
             <td class="c-m s">From 1.10.0<small>Touch ID. Sign in from macOS 14, create from macOS 15</small></td>
             <td class="c-w n">No</td><td class="c-l n">No</td><td class="c-b n">No</td></tr>
           <tr class="grp"><th scope="rowgroup" colspan="7">Codes and unlocking</th></tr>
-          <tr><th scope="row">Show one-time codes</th>
+          <tr><th scope="row">Show one-time codes (TOTP)</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes</td><td class="c-w y">Yes</td><td class="c-l y">Yes</td><td class="c-b y">Yes</td></tr>
-          <tr><th scope="row">Add a code by scanning</th>
+          <tr><th scope="row">Add a one-time code (TOTP) by scanning</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m n">No<small>Paste the setup key</small></td><td class="c-w n">No<small>Paste the setup key</small></td><td class="c-l n">No<small>Paste the setup key</small></td><td class="c-b n">No<small>Paste the setup key</small></td></tr>
           <tr><th scope="row">Unlock with fingerprint or face</th>
             <td class="c-a y">Yes</td><td class="c-i y">Yes</td><td class="c-m y">Yes<small>Touch ID</small></td><td class="c-w n">No<small>The computer can keep the password for you</small></td><td class="c-l n">No<small>The computer can keep the password for you</small></td><td class="c-b n">No</td></tr>
