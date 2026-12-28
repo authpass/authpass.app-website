@@ -68,15 +68,16 @@ AuthPass Cloud is optional. AuthPass works without it. If you use it, we store t
 *   **Your vaults.** AuthPass encrypts a vault on your device before it uploads it, so we cannot read what is in it. We never get your master password. We do see the name of a vault, its size, when it was saved and roughly when it was last opened. We also keep some earlier versions, the oldest for up to about five years, so that a mistake can be undone.
 *   **What belongs to a vault.** You can share a vault with a link, and store attachments separately. We can read the names of these links and attachments, but not what is in the attachments.
 *   **Your AuthPass mail.** If you create email addresses in AuthPass Cloud, the mail sent to them arrives on our server and is stored there. It is not encrypted like your vault, so we could technically read it. We also store the name you give to such an address, and which login it belongs to.
-*   **Your sign-ins.** For each one, we store the system of the device, the version of the app and the time. If you use a page in your browser, we store the details your browser sends about itself instead.
+*   **Your sign-ins.** For each one, we store the system of the device, the version of the app, the time, and when it was last used. If you use a page in your browser, we store the details your browser sends about itself instead.
+*   **Emails for signing in.** So that nobody can use us to flood somebody with emails, we count them. For about a day we keep a fingerprint (hash) of the email address and of the IP address which asked for the email.
 
 We only use this to run AuthPass Cloud and to protect it against abuse. For our own statistics about it, we only count totals, such as the number of accounts.
 
-The pages of cloud.authpass.app where you confirm your email address or delete your account use Google Analytics and Google reCAPTCHA, and load a file from jsDelivr. These services receive your IP address and details about your browser, and Google can set cookies.
+The pages of cloud.authpass.app where you confirm your email address or delete your account load nothing from other services.
 
 If you delete a single vault, a mail or a mail address, AuthPass stops showing it. We erase it for good when you delete the account.
 
-You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too.
+You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too. Our backups still have what you deleted until they expire, after at most 90 days.
 
 ## This website
 
@@ -101,6 +102,8 @@ Brevo counts how often emails are opened and links are clicked. To do this, emai
 **Log data**
 
 Like other web services, our servers receive an IP address, request time and client information when a device connects. Matomo on stats.codeux.dev is configured to remove detailed visit data after 180 days during scheduled cleanup. Aggregate reports can be kept longer. This setting applies to Matomo analytics, separate from hosting logs.
+
+We delete the logs of AuthPass Cloud after at most five weeks. This includes the log of our mail server, which has the email addresses of senders and recipients.
 
 **Cookies**
 
