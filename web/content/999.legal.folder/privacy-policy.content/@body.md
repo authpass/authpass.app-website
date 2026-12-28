@@ -12,11 +12,15 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.
 
-**Website statistics**
+What we get depends on what you use:
 
-We use our own Matomo service at stats.codeux.dev to see which pages people read and which downloads, stores and help links they choose. On authpass.app we send the published page address, a page category and, for selected links, a destination category such as Google Play or Windows download. We also recognize a short list of campaign names such as newsletter and GitHub. We strip other query parameters, URL fragments and the referring address. A click on a link to the web app tells us someone chose that link. It tells us nothing about what they did inside the vault.
+*   [The app](#the-app) works without an account. Your vault and your master password stay with you.
+*   [AuthPass Cloud](#authpass-cloud) is optional. It stores your encrypted vault and needs your email address.
+*   [This website](#this-website), authpass.app, counts visits without cookies.
 
-This website's analytics use no cookies or persistent browser identifier. To skip these requests, enable Do Not Track or Global Privacy Control in your browser. The public website and the vault at web.authpass.app are separate applications.
+## The app
+
+You need no account, and no email address. Your vault stays on your device, or where you put it. Unless you use AuthPass Cloud, we never get it. Your master password never leaves your device.
 
 **App statistics**
 
@@ -28,11 +32,11 @@ Older app and web vault versions may still use earlier analytics code, including
 
 **Website icons**
 
-To show the icons of websites next to your logins, AuthPass sends the website addresses in your logins to our server. It does not send usernames or passwords. You can turn this off with **Load website icons** under **Settings → Security and privacy**. The version from F-Droid leaves it off until you turn it on.
+To show the icons of websites next to your logins, AuthPass sends the website addresses in your logins to our server. It does not send usernames or passwords. The server keeps the address of a website together with its icon, but not who asked for it. You can turn this off with **Load website icons** under **Settings → Security and privacy**. The version from F-Droid leaves it off until you turn it on.
 
-**AuthPass Cloud**
+**News in the app**
 
-AuthPass Cloud is optional. If you use it, we store your email address and your vaults. AuthPass encrypts a vault on your device before it uploads it, so we cannot read what is in it. If you create email addresses in AuthPass Cloud, the mail sent to them arrives on our server and is stored there. It is not encrypted like your vault.
+When it starts, the app asks our server whether there is a message for its users. It sends the version of the app and the system it runs on. The version from F-Droid only does this if you turn it on.
 
 **Google Drive**
 
@@ -56,6 +60,32 @@ The use of information received from Google APIs will adhere to the [Chrome Web 
 
 The [privacy notice for the extension](https://github.com/authpass/authpass/blob/main/browser_extensions/autofill/chrome/store/PRIVACY.md) has all the details.
 
+## AuthPass Cloud
+
+AuthPass Cloud is optional. AuthPass works without it. If you use it, we store this on our server:
+
+*   **Your email address.** You sign in with it. We store it as soon as somebody asks to sign in with it. We send an email to it when somebody asks for that, or wants to delete the account.
+*   **Your vaults.** AuthPass encrypts a vault on your device before it uploads it, so we cannot read what is in it. We never get your master password. We do see the name of a vault, its size, when it was saved and roughly when it was last opened. We also keep some earlier versions, the oldest for up to about five years, so that a mistake can be undone.
+*   **What belongs to a vault.** You can share a vault with a link, and store attachments separately. We can read the names of these links and attachments, but not what is in the attachments.
+*   **Your AuthPass mail.** If you create email addresses in AuthPass Cloud, the mail sent to them arrives on our server and is stored there. It is not encrypted like your vault, so we could technically read it. We also store the name you give to such an address, and which login it belongs to.
+*   **Your sign-ins.** For each one, we store the system of the device, the version of the app and the time. If you use a page in your browser, we store the details your browser sends about itself instead.
+
+We only use this to run AuthPass Cloud and to protect it against abuse. For our own statistics about it, we only count totals, such as the number of accounts.
+
+The pages of cloud.authpass.app where you confirm your email address or delete your account use Google Analytics and Google reCAPTCHA, and load a file from jsDelivr. These services receive your IP address and details about your browser, and Google can set cookies.
+
+If you delete a single vault, a mail or a mail address, AuthPass stops showing it. We erase it for good when you delete the account.
+
+You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too.
+
+## This website
+
+**Website statistics**
+
+We use our own Matomo service at stats.codeux.dev to see which pages people read and which downloads, stores and help links they choose. On authpass.app we send the published page address, a page category and, for selected links, a destination category such as Google Play or Windows download. We also recognize a short list of campaign names such as newsletter and GitHub. We strip other query parameters, URL fragments and the referring address. A click on a link to the web app tells us someone chose that link. It tells us nothing about what they did inside the vault.
+
+This website's analytics use no cookies or persistent browser identifier. To skip these requests, enable Do Not Track or Global Privacy Control in your browser. The public website and the vault at web.authpass.app are separate applications.
+
 **Forum comments on this website**
 
 Guides and articles show comments from our forum at forum.authpass.app. Your browser loads them directly from the forum, so the forum receives your IP address, browser details and the address of the page.
@@ -65,6 +95,8 @@ Guides and articles show comments from our forum at forum.authpass.app. Your bro
 If you subscribe to our newsletter, we use your email address to send you news about AuthPass. The newsletter is sent by [Brevo](https://www.brevo.com/legal/privacypolicy/), which stores your address and signup details for us. Brevo receives your address when you submit the form, but we only add you to the list after you click the link in a confirmation email. Your browser connects directly to Brevo when you sign up and confirm, so Brevo also receives your IP address and browser details.
 
 Brevo counts how often emails are opened and links are clicked. To do this, emails can contain a small image loaded from Brevo, and links pass through Brevo before they reach the page. We have set it up so that these counts are not linked to individual subscribers. To leave, use the unsubscribe link in any newsletter or write to hello@authpass.app.
+
+## For everything
 
 **Log data**
 
