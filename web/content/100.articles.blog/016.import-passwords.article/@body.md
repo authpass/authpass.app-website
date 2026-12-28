@@ -13,7 +13,7 @@ Apple Passwords, Chrome, Firefox and others.
 
 Save your logins as a CSV file in your old app and choose that file when you create your
 vault. Titles, usernames, passwords and notes come along, and so do folders and one-time
-codes if they are in the file.
+codes (TOTP) if they are in the file.
 
 ## Or add them to your vault
 

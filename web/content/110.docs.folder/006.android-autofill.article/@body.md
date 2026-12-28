@@ -64,7 +64,7 @@ the website, tap **Cancel**.
 
 {{render content=node.embed.figures.confirm /}}
 
-AuthPass fills usernames and passwords. It doesn’t fill one-time codes, and it
+AuthPass fills usernames and passwords. It doesn’t fill one-time codes (TOTP), and it
 doesn’t save new passwords you type into a form.
 
 ## See matching logins right away
