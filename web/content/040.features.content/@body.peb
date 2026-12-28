@@ -3,21 +3,20 @@
 {% macro word(works) %}{% if works == 'yes' %}Yes{% elseif works == 'partly' %}Partly{% else %}No{% endif %}{% endmacro %}
 {% macro login(x, y) %}<g transform="translate({{ x }} {{ y }})"><rect class="vf" width="60" height="13" rx="3"/><path class="vd" d="M7 6.5h.01M13 6.5h.01M19 6.5h.01M25 6.5h.01"/><path class="vk" d="m46 6.5 3 3 5.5-6"/></g>{% endmacro %}
 {% macro small(x, y) %}<g transform="translate({{ x }} {{ y }})"><rect class="vf" width="36" height="13" rx="3"/><path class="vd" d="M7 6.5h.01M13 6.5h.01M19 6.5h.01"/></g>{% endmacro %}
-  {# Without JavaScript, nobody can choose. Then the page shows every platform and all conditions. #}
-  <noscript><style>.feat .ft-on,.feat .ft-out,.feat .ft-more[hidden]{display:revert!important}.feat .ft-say,.feat .ft-hint,.feat .ft-tog,.feat .ft-one,.feat .ft-pair,.feat .ft-web,.feat .ft-open .ic{display:none!important}.feat .ft-app{display:inline-flex!important}.feat .ft-cells,.feat .ft-two{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr))}.feat .ft-cells .c{display:block!important}</style></noscript>
   <div class="feat" data-ph="android" data-co="windows">
     <div class="wrap ft-top">
       <h1>What AuthPass does on your devices</h1>
       <p class="ft-say">I use
-        <label class="vh" for="ph">Phone</label><select id="ph" autocomplete="off">{% for p in facts.platforms %}{% if p.kind == 'phone' %}<option value="{{ p.id }}"{% if p.id == 'android' %} selected{% endif %}>{{ p.option }}</option>{% endif %}{% endfor %}<option value="">no phone</option></select>
+        <select id="ph" aria-label="Phone" autocomplete="off">{% for p in facts.platforms %}{% if p.kind == 'phone' %}<option value="{{ p.id }}"{% if p.id == 'android' %} selected{% endif %}>{{ p.option }}</option>{% endif %}{% endfor %}<option value="">no phone</option></select>
         and
-        <label class="vh" for="co">Computer</label><select id="co" autocomplete="off">{% for p in facts.platforms %}{% if p.kind != 'phone' %}<option value="{{ p.id }}"{% if p.id == 'windows' %} selected{% endif %}>{{ p.option }}</option>{% endif %}{% endfor %}<option value="">no computer</option></select></p>
+        <select id="co" aria-label="Computer" autocomplete="off">{% for p in facts.platforms %}{% if p.kind != 'phone' %}<option value="{{ p.id }}"{% if p.id == 'windows' %} selected{% endif %}>{{ p.option }}</option>{% endif %}{% endfor %}<option value="">no computer</option></select></p>
       <p class="ft-hint"><span id="ft-guess">Pick what you have.</span> <a href="#all">Compare all six platforms</a></p>
+      <p class="vh" id="ft-status" role="status"></p>
     </div>
     <div class="ft-band">
       <div class="wrap">
         <p class="ft-none">Pick a phone or a computer to see what AuthPass does there.</p>
-        <div class="ft-two" aria-live="polite">
+        <div class="ft-two">
 {% for p in facts.platforms %}
           <div class="ft-dev ft-on d-{{ p.id }}">
 {% if p.id == 'android' %}<svg viewBox="0 0 60 118" aria-hidden="true"><rect x="2" y="3" width="56" height="112" rx="9"/><rect class="scr" x="7" y="8" width="46" height="102" rx="4"/>{{ small(12, 42) }}{{ small(12, 60) }}<circle class="vf" cx="30" cy="16" r="2"/></svg>
@@ -81,6 +80,7 @@
 {% for p in facts.platforms %}
               <div class="ft-on d-{{ p.id }} ft-own"><h3>{{ p.title }}</h3><ul data-on="{{ p.id }}">{% for row in group.rows %}{% if row.id != 'cloud' %}{% set cell = row.cells[p.id] %}{% if cell.works != 'no' %}<li data-place="{{ row.id }}">{% if row.id == 'device' %}the device itself (no sync){% else %}{{ row.name }}{% endif %}</li>{% endif %}{% endif %}{% endfor %}</ul></div>
 {% endfor %}
+              <div class="ft-pair"><h3>Without sync</h3><p>You can also keep a vault on just one device.</p></div>
               <div class="ft-on d-android"><h3>AuthPass from F-Droid</h3><p>Google Drive, Dropbox and OneDrive are missing in that version.</p></div>
               <div class="ft-on d-web"><h3>Without AuthPass Cloud</h3><p>A vault in the web app stays in that one browser, and is gone when you clear its data.</p></div>
             </div>
@@ -96,8 +96,8 @@
         <table class="ft-all">
           <caption class="vh">What AuthPass {{ facts.version }} does on each platform</caption>
           <thead><tr><th scope="col"><span class="vh">Feature</span></th>{% for p in facts.platforms %}<th scope="col" class="d-{{ p.id }}"><span>{{ p.name }}</span></th>{% endfor %}</tr></thead>
-          <tbody>
 {% for group in facts.groups %}
+          <tbody>
             <tr class="ft-grp"><th scope="rowgroup" colspan="7">{{ group.name }}</th></tr>
 {% for row in group.rows %}
             <tr class="ft-row"><th scope="row"><button type="button" class="ft-open" aria-expanded="false" aria-controls="more-{{ row.id }}">{{ row.name }}<svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></th>
@@ -114,8 +114,8 @@
 {% if row.guide is not null %}<p><a href="{{ row.guide.url }}">{{ row.guide.name }}</a></p>{% endif %}
             </td></tr>
 {% endfor %}
-{% endfor %}
           </tbody>
+{% endfor %}
         </table>
       </section>
       <section class="ft-sec">

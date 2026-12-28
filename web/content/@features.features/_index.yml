@@ -31,7 +31,7 @@ platforms:
     title: 'On your Mac'
     summary: 'With Touch ID, AuthPass fills in your logins in apps and on websites, and signs you in with passkeys.'
     needs: 'macOS 13 or later, Apple silicon or Intel'
-    source: 'Mac App Store'
+    source: 'Mac App Store, or a ZIP file'
   - id: windows
     name: 'Windows'
     short: 'Windows'
@@ -95,14 +95,16 @@ groups:
         cells:
           android:
             works: 'yes'
+            short: 'Android 8'
             detail: 'Android 8 or later. From Android 12, your logins appear right at the login field.'
           iphone:
             works: 'yes'
-            detail: 'iOS 17 or later.'
+            short: 'iOS 17'
+            detail: 'iOS 17 or later. A vault in an older format needs an upgrade first.'
           mac:
             works: 'yes'
-            short: 'With Touch ID'
-            detail: 'macOS 14 or later and a Mac with Touch ID.'
+            short: 'macOS 14, Touch ID'
+            detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
           windows:
             works: 'no'
             short: 'Copy and paste'
@@ -127,8 +129,8 @@ groups:
             detail: 'In Chrome, Firefox and Brave. It didn’t work in Edge and Samsung Internet when we tested it.'
           iphone:
             works: 'yes'
-            short: 'Safari'
-            detail: 'In Safari, on iOS 17 or later.'
+            short: 'Safari, iOS 17'
+            detail: 'In Safari, on iOS 17 or later. A vault in an older format needs an upgrade first.'
           mac:
             works: 'yes'
             short: 'Safari, Chrome'
@@ -136,11 +138,11 @@ groups:
           windows:
             works: 'yes'
             short: 'Chrome, Windows 11'
-            detail: 'With the AuthPass extension, on Windows 11 with Windows Hello. AuthPass has to come from the installer, not from the Microsoft Store.'
+            detail: 'With the AuthPass extension, on Windows 11 with Windows Hello. Chrome has to be installed for all users, and AuthPass has to come from the installer, not from the Microsoft Store.'
           linux:
             works: 'yes'
             short: 'Chrome'
-            detail: 'With the AuthPass extension and Chrome from google.com, on a 64-bit PC. Not with AuthPass or Chrome from Snap or Flathub.'
+            detail: 'With the AuthPass extension and Chrome from google.com, on a 64-bit PC with a desktop such as GNOME, KDE Plasma or Xfce. Not with AuthPass or Chrome from Snap or Flathub.'
           web:
             works: 'no'
             short: 'Copy and paste'
@@ -158,20 +160,20 @@ groups:
           iphone:
             works: 'yes'
             short: 'iOS 17'
-            detail: 'iOS 17 or later, with Face ID or Touch ID.'
+            detail: 'iOS 17 or later, with Face ID or Touch ID. A vault in an older format needs an upgrade first.'
           mac:
             works: 'yes'
             short: 'macOS 14, Touch ID'
-            detail: 'macOS 14 or later and a Mac with Touch ID.'
+            detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
           windows:
             works: 'no'
-            detail: 'Sign in with your password and one-time code (TOTP), or use the passkey on your phone.'
+            detail: 'Sign in with your password and one-time code (TOTP) instead.'
           linux:
             works: 'no'
-            detail: 'Sign in with your password and one-time code (TOTP), or use the passkey on your phone.'
+            detail: 'Sign in with your password and one-time code (TOTP) instead.'
           web:
             works: 'no'
-            detail: 'Sign in with your password and one-time code (TOTP), or use the passkey on your phone.'
+            detail: 'Sign in with your password and one-time code (TOTP) instead.'
       - id: codes
         name: 'Fill in one-time codes (TOTP)'
         note: 'The digits an authenticator app shows'
@@ -189,16 +191,16 @@ groups:
             detail: 'AuthPass shows the code. Copy it with a tap.'
           mac:
             works: 'partly'
-            short: 'Chrome'
-            detail: 'In Chrome with the AuthPass extension. In Safari and other apps, copy the code.'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           windows:
             works: 'partly'
-            short: 'Chrome'
-            detail: 'In Chrome with the AuthPass extension. In other programs, copy the code.'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           linux:
             works: 'partly'
-            short: 'Chrome'
-            detail: 'In Chrome with the AuthPass extension. In other programs, copy the code.'
+            short: 'Chrome, some pages'
+            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           web:
             works: 'no'
             short: 'Copy with a click'
@@ -254,15 +256,15 @@ groups:
           mac:
             works: 'partly'
             short: 'Chrome, some forms'
-            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it.'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
           windows:
             works: 'partly'
             short: 'Chrome, some forms'
-            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it.'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
           linux:
             works: 'partly'
             short: 'Chrome, some forms'
-            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it.'
+            detail: '“New login” in the AuthPass extension for Chrome. Many sign-up forms don’t offer it yet. There, create the login in AuthPass and copy it. You need the same as for filling logins in Chrome.'
           web:
             works: 'no'
             short: 'Create it here'

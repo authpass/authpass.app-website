@@ -542,3 +542,59 @@ $platforms: android, iphone, mac, windows, linux, web;
     }
   }
 }
+
+// Paper can't open anything, so it shows the conditions for the chosen devices.
+@media print {
+  .ft-hint,
+  .ft-tog,
+  .ft-cloud .btn {
+    display: none;
+  }
+  .ft-cells {
+    .t {
+      display: none;
+    }
+    .c {
+      display: block;
+    }
+  }
+  .ft-all thead th {
+    position: static;
+  }
+}
+
+// Nobody can choose without JavaScript. Then the page shows every platform.
+@media (scripting: none) {
+  .feat .ft-on {
+    display: revert !important;
+  }
+  .ft-more[hidden] {
+    display: table-row !important;
+  }
+  .ft-say,
+  .ft-hint,
+  .ft-tog,
+  .ft-pair,
+  .ft-one,
+  .ft-open .ic {
+    display: none !important;
+  }
+  .ft-two,
+  .ft-cells {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+    grid-auto-flow: row;
+  }
+  .ft-cells .t {
+    display: none;
+  }
+  .ft-cells .c {
+    display: block;
+  }
+  .ft-row {
+    cursor: auto;
+  }
+  .feat .ft-all [class*="d-"] {
+    background: var(--bg) !important;
+    color: inherit !important;
+  }
+}

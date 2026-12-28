@@ -38,13 +38,13 @@ AuthPass Cloud is optional. If you use it, we store your email address and your 
 
 You can keep a vault in your Google Drive. This is optional, and AuthPass only connects to Google after you sign in there. You sign in with Google, so AuthPass never sees your Google password.
 
-Google asks you to give AuthPass access to the files in your Google Drive. AuthPass uses this access to show you the names of your files and folders when you look for a vault, to open the vault you choose, and to create and save vaults for you. It also shows the email address of your Google account, so you can see where a vault is stored.
+From version 2.0.0, AuthPass only gets access to the files you choose on a page of Google, and to the vaults it creates for you. It cannot see your other files. AuthPass uses this access to list these vaults, to open the one you pick, and to save your changes. Older versions ask for access to all files in your Google Drive, and show you the names of your files and folders when you look for a vault. AuthPass also shows the email address of your Google account, so you can see where a vault is stored.
 
 AuthPass connects your device directly to Google. Your Google Drive data does not pass through our servers, and we do not sell it, use it for advertising or share it with anyone. The app keeps this on your device:
 
 *   your sign-in, so that you do not have to sign in every time;
 *   a copy of your encrypted vault, so that you can open it without an internet connection; and
-*   a technical log, which can contain the names of files in your Google Drive and the name and email address of your Google account. We only receive it if you send it to us, for example when you report a problem.
+*   a technical log, which can contain the names of these files and the name and email address of your Google account. We only receive it if you send it to us, for example when you report a problem.
 
 You can sign out of Google Drive in AuthPass. You can also remove AuthPass from the [connections of your Google account](https://myaccount.google.com/connections) at any time.
 

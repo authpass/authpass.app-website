@@ -11,6 +11,8 @@ function listPlaces(page: HTMLElement, chosen: string[]) {
 
     const places = chosen.map(id => all(`[data-on="${id}"] > li`, page));
     const names = places.map(items => items.map(item => item.dataset.place));
+    // A vault that stays on one device is on neither list.
+    const synced = (item: HTMLElement) => item.dataset.place !== 'device';
     const add = (title: string, items: HTMLElement[]) => {
         if (!items.length) return;
         const heading = document.createElement('h3');
@@ -23,9 +25,9 @@ function listPlaces(page: HTMLElement, chosen: string[]) {
         const title = first(`.ft-own.d-${id} h3`, page)?.textContent ?? '';
         return `Only ${title.charAt(0).toLowerCase()}${title.slice(1)}`;
     };
-    add('Other places, on both', places[0].filter(item => names[1].indexOf(item.dataset.place) >= 0));
+    add('Other places, on both', places[0].filter(item => synced(item) && names[1].indexOf(item.dataset.place) >= 0));
     chosen.forEach((id, index) => add(on(id),
-        places[index].filter(item => names[1 - index].indexOf(item.dataset.place) < 0)));
+        places[index].filter(item => synced(item) && names[1 - index].indexOf(item.dataset.place) < 0)));
 }
 
 export function startFeatures() {
@@ -33,6 +35,7 @@ export function startFeatures() {
     const phone = first<HTMLSelectElement>('#ph', page);
     const computer = first<HTMLSelectElement>('#co', page);
     const hint = first('#ft-guess', page);
+    const status = first('#ft-status', page);
     if (!page || !phone || !computer || !hint) return;
     const has = (select: HTMLSelectElement, id: string) => Array.from(select.options).some(option => option.value === id);
     const chosen = () => [phone.value, computer.value].filter(Boolean);
@@ -46,26 +49,33 @@ export function startFeatures() {
     // #iphone+mac is somebody's choice, all other targets are places on this page.
     function readAddress(): boolean {
         const ids = location.hash.slice(1).split('+');
-        if (!ids.every(id => id && (has(phone!, id) || has(computer!, id)))) return false;
-        phone!.value = ids.find(id => has(phone!, id)) ?? '';
-        computer!.value = ids.find(id => has(computer!, id)) ?? '';
+        const phones = ids.filter(id => id && has(phone!, id));
+        const computers = ids.filter(id => id && has(computer!, id));
+        if (phones.length + computers.length !== ids.length || phones.length > 1 || computers.length > 1) return false;
+        phone!.value = phones[0] ?? '';
+        computer!.value = computers[0] ?? '';
         hint!.textContent = 'From the link you opened.';
         return true;
     }
 
     const here = system();
     if (!readAddress() && here) {
-        (has(phone, here) ? phone : computer).value = here;
-        hint.textContent = 'We guessed this. Change it if it’s wrong.';
+        const onPhone = has(phone, here);
+        (onPhone ? phone : computer).value = here;
+        hint.textContent = onPhone ? 'We guessed your phone. Pick your computer too.' : 'We guessed your computer. Pick your phone too.';
     }
     draw();
 
     [phone, computer].forEach(select => select.addEventListener('change', () => {
-        hint.textContent = 'Your choice is in the address of this page, so you can share it.';
+        hint.textContent = 'Copy the address of this page to share your choice.';
         history.replaceState(null, '', chosen().length ? `#${chosen().join('+')}` : location.pathname + location.search);
         draw();
+        if (status) status.textContent = `Now showing ${[phone, computer].map(part => part.selectedOptions[0].text).join(' and ')}.`;
     }));
-    addEventListener('hashchange', () => { if (readAddress()) draw(); });
+    addEventListener('hashchange', () => {
+        if (readAddress()) draw();
+        else hint.textContent = 'Pick what you have.';
+    });
 
     page.addEventListener('click', event => {
         const button = event.target instanceof Element ? event.target.closest('.ft-tog') ??
