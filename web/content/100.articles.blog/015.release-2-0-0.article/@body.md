@@ -15,14 +15,17 @@ started and has a new look on every device.
 * **Mac:** AuthPass fills logins in Safari and other apps, with Touch ID. You need macOS 14
   or later, and an older vault has to be upgraded once.
 * **Chrome:** the [AuthPass extension](/docs/chrome-autofill) fills logins and one-time
-  codes on Windows 11, on Macs with Apple silicon and macOS 15, and now on Linux too. Its
-  guide says what else you need.
+  codes on Windows 11, on Macs with Apple silicon and macOS 15, and now on Linux too. On
+  Windows it needs AuthPass from the installer, not from the Microsoft Store. The guide
+  says what else you need.
 * **Android:** your logins are right at the login field, on Android 12 or later. For an app
   or website you trust, AuthPass can fill a login without asking each time.
-* **iPhone and iPad:** as before, AuthPass fills passwords in Safari and other apps.
+* **iPhone and iPad:** AuthPass fills passwords in Safari and other apps as before, and now
+  signs you in with passkeys too.
 * **Passkeys:** sign in without a password. AuthPass keeps your
-  [passkeys](/docs/passkeys) in your vault, on Android 14 or later and now on Macs with
-  Touch ID. Creating one on a Mac needs macOS 15. They aren’t on iPhone and iPad yet.
+  [passkeys](/docs/passkeys) in your vault. They work on Android 14 or later, and now also
+  on iPhone and iPad with iOS 17 or later and on Macs with Touch ID. Creating one on a Mac
+  needs macOS 15.
 
 ## Safer
 
