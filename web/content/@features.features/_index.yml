@@ -192,15 +192,15 @@ groups:
           mac:
             works: 'partly'
             short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           windows:
             works: 'partly'
             short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           linux:
             works: 'partly'
             short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages that have a single field for the code and mark it as one. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
           web:
             works: 'no'
             short: 'Copy with a click'

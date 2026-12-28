@@ -46,6 +46,11 @@ export function startFeatures() {
         listPlaces(page!, chosen());
     }
 
+    function redraw() {
+        draw();
+        if (status) status.textContent = `Now showing ${[phone!, computer!].map(part => part.selectedOptions[0].text).join(' and ')}.`;
+    }
+
     // #iphone+mac is somebody's choice, all other targets are places on this page.
     function readAddress(): boolean {
         const ids = location.hash.slice(1).split('+');
@@ -69,12 +74,11 @@ export function startFeatures() {
     [phone, computer].forEach(select => select.addEventListener('change', () => {
         hint.textContent = 'Copy the address of this page to share your choice.';
         history.replaceState(null, '', chosen().length ? `#${chosen().join('+')}` : location.pathname + location.search);
-        draw();
-        if (status) status.textContent = `Now showing ${[phone, computer].map(part => part.selectedOptions[0].text).join(' and ')}.`;
+        redraw();
     }));
     addEventListener('hashchange', () => {
-        if (readAddress()) draw();
-        else hint.textContent = 'Pick what you have.';
+        if (readAddress()) redraw();
+        else hint.textContent = 'Change it to see other devices.';
     });
 
     page.addEventListener('click', event => {
