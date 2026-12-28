@@ -77,7 +77,7 @@ The pages of cloud.authpass.app where you confirm your email address or delete y
 
 If you delete a single vault, a mail or a mail address, AuthPass stops showing it. We erase it for good when you delete the account.
 
-You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too. Our backups still have what you deleted until they expire, after at most 90 days.
+You can [delete your account](https://cloud.authpass.app/user/delete) at any time. This erases your email address, your own vaults with all their versions, your mail and your sign-ins. We keep a random number for the account, the dates when it was created and deleted, and a fingerprint (hash) of the address. The address can't be read from it, but somebody who already knows an address could check whether it matches. What you saved in a vault which somebody else shared with you stays there. Copies of your vault on your own devices stay, too. Our backups still have what you deleted until they expire, after at most 15 months.
 
 ## This website
 
