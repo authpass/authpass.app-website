@@ -61,7 +61,7 @@ Instead of Windows Hello, your desktop asks for the password of your computer. T
 
 On Wayland, AuthPass can’t come to the front by itself. GNOME shows a notification, and KDE highlights AuthPass in the panel. Click there.
 
-## Why can’t I use AuthPass passkeys in Firefox on Linux?
+## Firefox passkeys on Linux
 
 Before AuthPass creates a passkey or signs you in, it checks that the website allows the current page to request that action. With its default settings, Firefox doesn’t give extensions a reliable way to check this. AuthPass won’t handle the request without that check.
 
