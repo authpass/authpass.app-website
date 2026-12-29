@@ -208,6 +208,24 @@ class WebsiteTest {
         }
     }
 
+    @Test
+    fun linuxPasskeyLimitations() {
+        val page = Jsoup.parse(localFile("/features/"), "UTF-8")
+        val issue = "https://bugzilla.mozilla.org/show_bug.cgi?id=1983767"
+        for (id in listOf("passkeys", "new-passkey")) {
+            val row = page.select("button[aria-controls=more-$id]").single().closest("tr")!!
+            val linux = row.select("td.d-linux").single()
+            val explanation = linux.attr("title")
+            assertTrue(explanation.contains("Firefox"))
+            assertTrue(linux.select("small").text().contains("Chrome"))
+            for (selector in listOf("#more-$id .d-linux dd", "#c-$id .d-linux .c")) {
+                val detail = page.select(selector).single()
+                assertTrue(detail.text().contains(explanation), selector)
+                assertEquals(issue, detail.select("a").single().attr("href"))
+            }
+        }
+    }
+
     private fun checkLinks(page: Document) {
         val base = URI(page.baseUri())
         val links = page.select("[href]").eachAttr("href") + page.select("[src]").eachAttr("src")
