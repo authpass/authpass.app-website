@@ -129,4 +129,25 @@ val renderSite by tasks.registering(JavaExec::class) {
 tasks.test {
     dependsOn(renderSite)
     inputs.dir("public")
+    inputs.files(fileTree("web/content/100.articles.blog") { include("*.article/_index.yml") })
+}
+
+// Keep unpublished pages and their assets outside the production sync directory.
+val draftPreviewDir = layout.buildDirectory.dir("draft-preview")
+val prepareDraftPreview by tasks.registering(Sync::class) {
+    into(draftPreviewDir)
+    from("web/content") { into("web/content") }
+    from("web/static") { into("web/static") }
+    from("src/main/resources") { into("src/main/resources") }
+}
+
+tasks.register<JavaExec>("renderDraftPreview") {
+    dependsOn(prepareDraftPreview)
+    classpath = sourceSets.main.get().runtimeClasspath
+    mainClass.set(application.mainClass)
+    jvmArgs(application.applicationDefaultJvmArgs)
+    environment("DC2F_ENV", "production")
+    environment("DC2F_DRAFTS", "true")
+    args("build")
+    workingDir(draftPreviewDir)
 }

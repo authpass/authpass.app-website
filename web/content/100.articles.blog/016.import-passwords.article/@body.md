@@ -1,44 +1,58 @@
-Changing your password manager shouldn’t mean typing hundreds of logins again. From
-version 2.0.0, AuthPass imports them from Bitwarden, LastPass, 1Password, Proton Pass,
-Apple Passwords, Chrome, Firefox and others.
+Your browser remembers a few logins. Your password manager has the rest.
+What happens if they disagree? AuthPass 2.0.0 lets you compare the two
+before you change a password in your vault.
 
 <!--more-->
+
+## Choose the shortest route
+
+Already have a KeePass or KeePassXC file? Choose **Open an existing vault**
+in AuthPass. That keeps your attachments, passkeys and history together.
+
+For Chrome, Firefox, Apple Passwords, Bitwarden, LastPass, 1Password or
+Proton Pass, export your logins as a CSV file on the device where you’ll
+import them. [Find the export steps for your app](/docs/import-passwords).
+
+!!! warning "Anyone with the CSV can read your passwords"
+    Keep the file out of email and shared folders. Import it on the device
+    where you saved it, then delete it and empty the trash. If you also
+    want your logins on your phone, sync the encrypted vault.
+
+## Try it with an existing vault
+
+Open **Settings → Vaults**, choose your vault’s details, then select
+**Import passwords from another app** under **Manage**. Choose the CSV
+file. Here’s what you’ll see.
 
 <figure>
 <video controls playsinline preload="none" width="1440" height="1080" poster="/video/import-passwords.jpg" aria-label="Importing passwords into an open vault, 35 seconds without sound"><source src="/video/import-passwords.mp4" type="video/mp4"></video>
 <figcaption><h4>Importing into a vault you already have (35 seconds, no sound).</h4></figcaption>
 </figure>
 
-## Start with everything you have
-
-Save your logins as a CSV file in your old app and choose that file when you create your
-vault. Titles, usernames, passwords and notes come along, and so do folders and one-time
-codes (TOTP) if they are in the file.
-
-## Or add them to your vault
-
-Maybe you already use AuthPass, but your browser still has a few logins of its own. You
-can import those into the vault you have. AuthPass compares first:
-
-* **New logins** are added.
-* **Logins you already have** aren’t added twice.
-* **A different password** is only replaced if you say so. The old one stays in the
-  entry’s history, unless your vault is set to keep none.
+Suppose your browser and your vault both have a login for the same website
+and username. AuthPass matches them. If the passwords differ, the file
+can’t tell you which one is newer, so AuthPass leaves that change unchecked.
+Open the comparison and select the change only if the browser has the
+password you want.
 
 {{render content=node.embed.figures.compare /}}
 
-Nothing changes until you choose **Import**.
+New logins and extra details such as notes are already selected. Review
+those too, then choose **Import**. Importing the same logins again won’t
+give you a second copy.
 
-## You can leave again
+**Starting with an empty vault?** Choose **Import passwords from another
+app** while creating the vault. Check the preview and choose **Continue**
+to set your master password.
 
-Your passwords belong to you. So AuthPass can now also save a vault as a CSV file.
-It uses the columns of Bitwarden’s CSV file, which other apps know too. AuthPass asks
-for your master password first and tells you what such a file leaves out.
+## Before you retire your old app
 
-## Delete the file afterwards
+Try a few logins and check your one-time codes. Some exports leave those
+out. Passkeys and attachments don’t travel in the CSV, so keep access to
+your old app until you’ve accounted for them. Delete the CSV after use.
 
-A CSV file is not encrypted, so anyone who gets it can read your passwords. AuthPass
-reminds you to delete it after the import and the export.
+AuthPass can export a CSV too, using Bitwarden’s column names. Keep the
+original vault as your backup so you can recover everything the CSV leaves out.
 
 [Read how to import and export, step by step](/docs/import-passwords)
 

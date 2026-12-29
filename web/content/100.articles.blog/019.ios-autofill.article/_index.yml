@@ -1,0 +1,10 @@
+draft: true
+seo:
+  title: 'Set up AuthPass AutoFill on iPhone and iPad'
+  description: 'Choose which KeePass vaults appear in Safari and apps, try a login and check what to do if a suggestion is missing.'
+date: 2027-01-13
+slug: ios-autofill
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: series.png
+title: 'Choose which logins appear on your iPhone or iPad'

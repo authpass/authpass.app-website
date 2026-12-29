@@ -1,65 +1,58 @@
-More and more websites offer a passkey instead of a password. Phones and browsers like to
-keep it in the account of Google or Apple. With AuthPass, it goes into your own vault, on
-Android, iPhone, iPad and Mac.
+You made a passkey on your phone. Now you’re at your Mac and the same
+website asks you to sign in. Where did the passkey go? If you chose
+AuthPass when you created it, you can take it with you in your KeePass vault.
 
 <!--more-->
 
-## What a passkey does for you
+## What goes in the vault?
 
-You don’t type anything. You unlock your vault or confirm with your fingerprint, face or
-screen lock, and you’re signed in.
-
-* **A fake login page can’t use it.** A passkey only works on the website it was created
-  for.
-* **A leak at the website can’t give it away.** The website only gets a public key, which
-  nobody can use to sign in.
+When you create a passkey, the website gets a public key. AuthPass keeps
+the matching private key in your encrypted vault. When you return, you
+confirm on your device and AuthPass uses that private key to prove it’s
+you. The passkey is tied to the site, so a lookalike address can’t use it.
 
 {{render content=node.embed.figures.signin /}}
 
-## Why keep it in a vault?
-
-Your passkeys are encrypted together with your passwords, in one file that belongs to you.
-You decide where it’s stored and how it’s backed up. Open the same vault on your phone
-and on your Mac, and your passkeys work on both.
-
-AuthPass stores them the same way as KeePassXC, so they aren’t tied to one app.
-
-## What you need
+## Choose where to start
 
 You need AuthPass 2.0.0. On Android, passkeys already work with 1.10.0.
 
-* **Android:** Android 14 or later, with a screen lock.
-* **iPhone and iPad:** iOS 17 or later, with Face ID or Touch ID.
-* **Mac:** Touch ID. Signing in works on macOS 14 or later, creating a passkey on macOS 15
-  or later.
-* **Windows 11 and Linux:** Chrome with the AuthPass extension. The
-  [guide for computers](/docs/passkeys-desktop) says what else you need.
+* [Android](/docs/passkeys) needs Android 14 or later and a screen lock.
+* [iPhone and iPad](/docs/iphone-autofill/) need iOS or iPadOS 17 or
+  later and Face ID or Touch ID.
+* [Mac](/docs/mac-autofill/) needs Touch ID. You can sign in on macOS 14
+  or later and create a passkey on macOS 15 or later.
+* [Chrome on Windows 11 and Linux](/docs/passkeys-desktop) needs the
+  AuthPass extension **0.8.0 or later**. Check the [available version](/download/#dl-chrome)
+  first. If you have 0.7.0, you can fill passwords and codes while you wait.
 
-On iPhone, iPad and Mac, a vault in an older format has to be upgraded to KDBX 4 first. You
-can do that under **Settings → Vaults → Details of** your vault.
+On iPhone, iPad and Mac, AutoFill needs KDBX 4. Before upgrading an older
+vault, back it up and check that all your other KeePass apps support KDBX 4.
 
-## Create your first one
+## Create one on your phone
 
-1. Turn on passkeys:
-    * **Android:** in AuthPass, open **Settings → AutoFill** and tap **Passkeys**. Then turn
-      on **AuthPass Autofill** in Android’s settings.
-    * **iPhone and iPad:** open your vault in AuthPass once. Then open the **Settings** app of
-      your device, go to **General → AutoFill & Passwords** and turn on **AuthPass**.
-    * **Mac:** in AuthPass, open **Settings → AutoFill** and click **Turn on** under **Safari
-      and other apps**.
-    * **Windows and Linux:** [connect Chrome to AuthPass](/docs/chrome-autofill).
-2. Sign in to a website and look for passkeys in its security settings.
-3. Create the passkey and check that **AuthPass** is shown before you confirm. On a
-   computer, your vault has to be open in AuthPass for that.
+1. Follow the setup guide above for your phone and open the vault you want to use.
+2. Sign in to a familiar website. In its account settings, look for **Add a passkey**.
+3. Check the website, account and provider. Choose **AuthPass** and confirm.
+   If you’ve already saved a passkey with another provider, this creates a
+   separate one on sites that allow several.
 
 !!! hint "On iPhone and iPad, open AuthPass afterwards"
-    A new passkey works on that device at once. It’s added to your vault when you next open
-    the vault in AuthPass. Only then is it on your other devices and in your backups.
+    A new passkey works on that device at once. Reopen the vault in AuthPass
+    to write the passkey to the file before you sync or back it up.
 
 On Android, Chrome may offer Google’s password manager first. The
 [passkey guide](/docs/passkeys) shows how to pick AuthPass instead.
 
-## Keep a second way to sign in
+## Try it on your Mac
+
+Sync the updated vault, then open it in AuthPass on your Mac. In Safari,
+visit the same website, choose to sign in with a passkey and select the
+account you used on the phone. Confirm with Touch ID.
+
+If the passkey is missing, check that it appears in the vault on your
+phone and that your Mac has the latest copy. Using the same filename on
+two devices doesn’t keep those files in sync.
 
 Without your vault, you can’t use the passkeys in it. So keep a password or recovery codes
 for the website, and a backup of your vault.

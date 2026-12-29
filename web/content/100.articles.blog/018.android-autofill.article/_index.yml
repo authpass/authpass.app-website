@@ -1,0 +1,16 @@
+draft: true
+seo:
+  title: 'Android AutoFill with AuthPass 2.0.0'
+  description: 'Find a saved login in an Android app, choose when to allow a fill and save a changed password back to your KeePass vault.'
+date: 2027-01-09
+slug: android-autofill
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: series.png
+title: 'Two accounts, one Android sign-in screen'
+embed:
+  figures:
+    suggestions:
+      title: 'With account suggestions on, you can pick a login or search the rest of your vault.'
+      image: /docs/android-autofill/suggestions.png
+      resize: { width: 300, fillType: Fit }
