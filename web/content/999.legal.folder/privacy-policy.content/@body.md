@@ -30,7 +30,9 @@ Newer native versions save a random visitor ID locally while reporting is on. Ma
 
 Reports include the app version and build, platform, processor architecture, distribution and release track when known. Newer versions also report the OS version (up to major and minor), device type, manufacturer and model family when available. They exclude your device name, serial number and hardware identifiers. On Linux, reports include the distribution and desktop, such as Ubuntu and GNOME, if they are on our lists of common names. Otherwise they say "other" or "unknown".
 
-AuthPass counts selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
+AuthPass counts selected screens, setup steps, vault creation, opening and saving, merge outcomes, Quick Unlock and error categories. Timings are grouped into ranges. Newer versions also report which storage option you choose and use, such as a file picker, a URL or a supported cloud service. Reports exclude paths, URLs, server addresses and account details.
+
+AutoFill statistics include whether a provider is enabled, selected AutoFill settings, whether Chrome is paired with AuthPass, and counts of requests to fill or save logins, fill codes and create or use passkeys. They include outcomes such as submission, cancellation and failure where available. Apple credential extensions keep local counts for the main app to collect. They do not contact Matomo. Reports exclude vault contents, credentials, codes, filenames, field names, visited sites, app names and error messages.
 
 Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
 
