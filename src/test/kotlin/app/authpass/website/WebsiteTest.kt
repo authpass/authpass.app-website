@@ -208,6 +208,32 @@ class WebsiteTest {
         }
     }
 
+    @Test
+    fun linuxPasskeyLimitations() {
+        val page = Jsoup.parse(localFile("/features/"), "UTF-8")
+        val issue = "https://bugzilla.mozilla.org/show_bug.cgi?id=1983767"
+        val help = Jsoup.parse(localFile("/docs/"), "UTF-8")
+        val faq = help.select("#topics a[href='/docs/passkeys-desktop/#firefox-passkeys-on-linux']").single()
+        assertTrue(faq.text().contains("Firefox"))
+        val guide = Jsoup.parse(localFile("/docs/passkeys-desktop/"), "UTF-8")
+        assertNotNull(guide.getElementById("firefox-passkeys-on-linux"))
+        assertEquals(issue, guide.select("a[href*='1983767']").single().attr("href"))
+        for (id in listOf("passkeys", "new-passkey")) {
+            val row = page.select("button[aria-controls=more-$id]").single().closest("tr")!!
+            val linux = row.select("td.d-linux").single()
+            val explanation = linux.attr("title")
+            assertTrue(explanation.contains("Firefox"))
+            assertTrue(linux.select("small").text().contains("Chrome"))
+            for (selector in listOf("#more-$id .d-linux dd", "#c-$id .d-linux .c")) {
+                val detail = page.select(selector).single()
+                assertTrue(detail.text().contains(explanation), selector)
+                val link = detail.select("a").single()
+                assertEquals(issue, link.attr("href"))
+                assertTrue(link.text().contains("Linux passkey portal"))
+            }
+        }
+    }
+
     private fun checkLinks(page: Document) {
         val base = URI(page.baseUri())
         val links = page.select("[href]").eachAttr("href") + page.select("[src]").eachAttr("src")

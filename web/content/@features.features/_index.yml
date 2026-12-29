@@ -173,6 +173,11 @@ groups:
             works: 'no'
             short: 'Needs Chrome extension 0.8.0'
             detail: 'Requires the upcoming extension 0.8.0 and the same setup as filling logins in Chrome. Confirm with your computer password.'
+            limitation:
+              explanation: 'In Firefox, AuthPass can’t reliably check whether the website allows this page to use a passkey.'
+              issue:
+                name: 'Linux passkey portal (Mozilla bug)'
+                url: 'https://bugzilla.mozilla.org/show_bug.cgi?id=1983767'
           web:
             works: 'no'
             detail: 'Sign in with your password and one-time code (TOTP) instead.'
@@ -236,6 +241,11 @@ groups:
             works: 'no'
             short: 'Needs Chrome extension 0.8.0'
             detail: 'Creating a passkey requires the upcoming extension 0.8.0 and the Linux setup for filling logins.'
+            limitation:
+              explanation: 'In Firefox, AuthPass can’t reliably check whether the website allows this page to create a passkey.'
+              issue:
+                name: 'Linux passkey portal (Mozilla bug)'
+                url: 'https://bugzilla.mozilla.org/show_bug.cgi?id=1983767'
           web:
             works: 'no'
             short: 'Use a password'

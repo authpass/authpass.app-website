@@ -1,6 +1,7 @@
 {% set facts = renderContext.rootNode.features %}
 {% macro mark(works) %}<svg class="ft-m {{ works }}" viewBox="0 0 20 20" aria-hidden="true">{% if works == 'yes' %}<circle cx="10" cy="10" r="9"/><path d="m6 10.3 2.8 2.8 5.4-5.7"/>{% elseif works == 'partly' %}<circle cx="10" cy="10" r="8.2"/><path class="h" d="M10 1.8a8.2 8.2 0 0 1 0 16.4z"/>{% else %}<path d="M4.5 10h11"/>{% endif %}</svg>{% endmacro %}
 {% macro word(works) %}{% if works == 'yes' %}Yes{% elseif works == 'partly' %}Partly{% else %}No{% endif %}{% endmacro %}
+{% macro limitation(cell) %}{% if cell.limitation is not null %} {{ cell.limitation.explanation }} <a href="{{ cell.limitation.issue.url }}">{{ cell.limitation.issue.name }}</a>{% endif %}{% endmacro %}
 {% macro login(x, y) %}<g transform="translate({{ x }} {{ y }})"><rect class="vf" width="60" height="13" rx="3"/><path class="vd" d="M7 6.5h.01M13 6.5h.01M19 6.5h.01M25 6.5h.01"/><path class="vk" d="m46 6.5 3 3 5.5-6"/></g>{% endmacro %}
 {% macro small(x, y) %}<g transform="translate({{ x }} {{ y }})"><rect class="vf" width="36" height="13" rx="3"/><path class="vd" d="M7 6.5h.01M13 6.5h.01M19 6.5h.01"/></g>{% endmacro %}
   <div class="feat" data-ph="android" data-co="windows">
@@ -64,7 +65,7 @@
 {% if row.all is null %}
               <div class="ft-cells" id="c-{{ row.id }}">
 {% for p in facts.platforms %}{% set cell = row.cells[p.id] %}
-                <div class="ft-on d-{{ p.id }} {{ cell.works }}"><span class="who">{{ p.short }}</span><b>{{ mark(cell.works) }}{{ word(cell.works) }}</b>{% if cell.short is not null %}<span class="t">{{ cell.short }}</span>{% endif %}{% if cell.detail is not null %}<span class="c">{{ cell.detail }}</span>{% endif %}</div>
+                <div class="ft-on d-{{ p.id }} {{ cell.works }}"><span class="who">{{ p.short }}</span><b>{{ mark(cell.works) }}{{ word(cell.works) }}</b>{% if cell.short is not null %}<span class="t">{{ cell.short }}</span>{% endif %}{% if cell.detail is not null %}<span class="c">{{ cell.detail }}{{ limitation(cell) }}</span>{% endif %}</div>
 {% endfor %}
               </div>
               <button type="button" class="ft-tog" aria-expanded="false" aria-controls="c-{{ row.id }}">What you need<span class="vh"> for: {{ row.name }}</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
@@ -109,12 +110,12 @@
 {% for row in group.rows %}
             <tr class="ft-row"><th scope="row"><button type="button" class="ft-open" aria-expanded="false" aria-controls="more-{{ row.id }}">{{ row.name }}<svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></th>
 {% for p in facts.platforms %}{% if row.all is null %}{% set cell = row.cells[p.id] %}{% else %}{% set cell = row.all %}{% endif %}
-              <td class="d-{{ p.id }} {{ cell.works }}">{{ mark(cell.works) }}<span class="w">{{ word(cell.works) }}</span>{% if cell.short is not null %}<small>{{ cell.short }}</small>{% endif %}</td>
+              <td class="d-{{ p.id }} {{ cell.works }}"{% if cell.limitation is not null %} title="{{ cell.limitation.explanation }}"{% endif %}>{{ mark(cell.works) }}<span class="w">{{ word(cell.works) }}</span>{% if cell.short is not null %}<small>{{ cell.short }}</small>{% endif %}</td>
 {% endfor %}
             </tr>
             <tr class="ft-more" id="more-{{ row.id }}" hidden><td colspan="7">
 {% if row.all is null %}
-              <dl>{% for p in facts.platforms %}{% set cell = row.cells[p.id] %}<div class="d-{{ p.id }}"><dt>{{ mark(cell.works) }}{{ p.short }}</dt><dd>{% if cell.detail is null %}{% if cell.works == 'yes' %}Nothing else needed.{% else %}Not available.{% endif %}{% else %}{{ cell.detail }}{% endif %}</dd></div>{% endfor %}</dl>
+              <dl>{% for p in facts.platforms %}{% set cell = row.cells[p.id] %}<div class="d-{{ p.id }}"><dt>{{ mark(cell.works) }}{{ p.short }}</dt><dd>{% if cell.detail is null %}{% if cell.works == 'yes' %}Nothing else needed.{% else %}Not available.{% endif %}{% else %}{{ cell.detail }}{% endif %}{{ limitation(cell) }}</dd></div>{% endfor %}</dl>
 {% else %}
               <p>{{ row.all.detail }}</p>
 {% endif %}

@@ -89,6 +89,13 @@ interface FeatureCell : ContentDef {
     val short: String?
     /** All conditions, or what to do instead. */
     val detail: String?
+    /** Optional explanation of a platform limitation, with a link for more information. */
+    val limitation: FeatureLimitation?
+}
+
+interface FeatureLimitation : ContentDef {
+    val explanation: String
+    val issue: MenuEntry
 }
 
 @Suppress("unused")
