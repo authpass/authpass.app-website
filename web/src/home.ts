@@ -26,7 +26,10 @@ function nameDownload() {
         link.href = href;
     });
     const text = first('#get-note');
-    if (text) text.textContent = `${note} Free, no ads, no account needed.`;
+    if (text) {
+        const version = text.dataset[on];
+        text.textContent = `${version ? 'Version ' + version + '. ' : ''}${note} Free, no ads, no account needed.`;
+    }
 }
 
 interface Login {

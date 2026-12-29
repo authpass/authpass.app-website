@@ -19,7 +19,7 @@ storeUrls:
   macos: 'https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&ct=website&at=11l8ru'
 
 # Shown on the download page. Compare them with the stores after each release.
-releasesChecked: '25 December 2026'
+releasesChecked: '29 December 2026'
 releases:
   play:
     version: '1.10.0'
@@ -28,8 +28,8 @@ releases:
     version: '1.9.10'
     note: 'behind Google Play'
   ios:
-    version: '1.9.13'
-    note: '21 December 2026'
+    version: '1.10.0'
+    note: '26 December 2026'
   macStore:
     version: '1.9.13'
     note: '22 December 2026'
@@ -37,20 +37,20 @@ releases:
     version: '1.9.14'
     note: '21 December 2026'
   windowsStore:
-    version: '1.10.0'
-    note: '25 December 2026'
+    version: 'Store'
+    note: 'Check the listing'
   windows:
-    version: '1.10.0'
-    note: '25 December 2026'
+    version: '2.0.0 beta'
+    note: 'Build 3111 when checked'
   chocolatey:
     version: '1.9.14'
     note: 'before 1.10.0'
   apt:
-    version: '1.10.0'
-    note: 'newest on Linux'
+    version: '2.0.0 beta'
+    note: 'Also lists 1.10.0'
   flathub:
-    version: '1.9.11'
-    note: 'February 2024'
+    version: 'Flatpak'
+    note: 'Check the installed version'
   snap:
     version: '1.9.7'
     note: 'June 2022'
@@ -58,8 +58,8 @@ releases:
     version: '1.10.0'
     note: 'nothing to install'
   chrome:
-    version: '0.6.0'
-    note: '25 December 2026'
+    version: '0.7.0'
+    note: '28 December 2026'
 
 embed:
   references:
@@ -87,6 +87,8 @@ helpTopics:
     children:
       - name: 'Getting started'
         ref: '/docs/getting-started'
+      - name: 'What’s new in 2.0.0'
+        ref: '/docs/whats-new-2'
       - name: 'Import passwords'
         ref: '/docs/import-passwords'
       - name: 'Install on Windows'
@@ -99,9 +101,9 @@ helpTopics:
       - name: 'Android'
         ref: '/docs/android-autofill'
       - name: 'iPhone and iPad'
-        url: '/docs/#h-iphone'
+        ref: '/docs/iphone-autofill'
       - name: 'Mac'
-        url: '/docs/#h-mac'
+        ref: '/docs/mac-autofill'
       - name: 'Chrome on Windows'
         ref: '/docs/chrome-extension-windows'
       - name: 'Connect Chrome'

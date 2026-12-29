@@ -9,7 +9,7 @@ With a test version you get new features early and help us find bugs before ever
 
 ## Android
 
-[Get the test version on Google Play](https://play.google.com/apps/testing/design.codeux.authpass.dev). It’s a separate app, so you can keep the normal AuthPass.
+[Check beta enrollment on Google Play](https://play.google.com/apps/testing/design.codeux.authpass) for the regular app. This updates your existing installation. The [development app](https://play.google.com/apps/testing/design.codeux.authpass.dev) installs separately.
 
 ## Mac, Windows and Linux
 

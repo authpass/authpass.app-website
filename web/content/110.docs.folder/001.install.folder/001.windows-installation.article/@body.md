@@ -1,4 +1,4 @@
-There are two ways to install AuthPass on Windows 10 or later. Both need a 64-bit PC.
+We recommend the signed Microsoft Store app for Windows 10 or later on a 64-bit PC. The separate installer is for beta testers who need Chrome filling.
 
 <table>
 <thead><tr><td></td><th scope="col">Microsoft Store</th><th scope="col">Installer</th></tr></thead>
@@ -17,11 +17,7 @@ You can change later. Your vault is a file of its own, and both versions open it
 
 ## Installer
 
-The installer is a beta of AuthPass 2.0.0, so keep a copy of your vault.
-
-1. [Download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe) and open it.
-2. If Windows shows a warning, choose **More info**, then **Run anyway**. The installer isn’t signed yet.
-3. Follow the steps and open AuthPass.
+The [2.0.0 beta installer](/download/#dl-windows) is unsigned. Back up your vault and key file before testing, or try a separate vault. If Windows can’t verify the publisher, use the signed Store app instead.
 
 Next, [connect Chrome](/docs/chrome-extension-windows/) if you want AuthPass to fill your logins there.
 

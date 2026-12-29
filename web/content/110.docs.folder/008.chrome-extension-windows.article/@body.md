@@ -6,9 +6,9 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 
 * Windows 11 (64-bit) with [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) set up, for example with a PIN
 * Google Chrome, installed for all users
-* AuthPass for Windows, version 1.10.0 or later: [download the installer](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). The version from the Microsoft Store can’t connect to Chrome yet.
+* AuthPass for Windows, version 1.10.0 or later from the [installer](/download/#dl-windows). The version from the Microsoft Store can’t connect to Chrome yet.
 
-The installer is a beta of AuthPass 2.0.0, so keep a copy of your vault. It isn’t signed yet, so Windows shows a warning. Choose **More info**, then **Run anyway**.
+The current installer is an unsigned 2.0.0 beta. Back up your vault first. If you need a signed app, use the Microsoft Store and copy your logins instead.
 
 ## 1. Open the Chrome settings in AuthPass
 
@@ -89,7 +89,7 @@ Click **Pair Chrome** again, then **Compare codes** in Chrome within 90 seconds.
 You probably installed the extension by hand. [Move to the Chrome Web Store version](../chrome-extension-manual#move-to-the-chrome-web-store-version), which Chrome keeps up to date.
 
 **Chrome says “Update required”**\
-Your AuthPass is older than the extension. [Install the newest version](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe), then pair again.
+Check the [Windows versions](/download/#dl-windows) and update AuthPass before pairing again.
 
 **AuthPass can’t open Chrome**\
 It needs Chrome installed for all users, in `C:\Program Files`. Install Chrome again as an administrator.

@@ -1,4 +1,4 @@
-AuthPass keeps your passwords in an encrypted vault. This guide takes you from the download to your first saved login.
+This guide follows AuthPass 2.0.0 beta. Already have a KeePass file? Choose **Open an existing vault**, select the `.kdbx` file and enter your master password. If you also use a key file, choose it under **Key file**.
 
 ## Install AuthPass
 
@@ -20,26 +20,33 @@ Would you rather choose the password yourself? Tap **I’d rather use my own** a
 !!! warning "Write your master password down"
     Nobody can restore it, and that includes us. Keep a copy on paper in a safe place.
 
-Do you already have a vault or a KeePass file (`.kdbx`)? Choose **Open an existing vault** instead.
+## Choose where to keep it
+
+After you create the vault, AuthPass asks **Where do you want to keep your vault?**
+
+* Choose **Only this phone** or **Only this computer** to keep it here. Make a separate backup before relying on it.
+* Choose **AuthPass Cloud** to use it on your other devices. Enter your email address and leave AuthPass open. Follow the link or enter the code from the email, then return to AuthPass and check that the vault finished saving.
+* Choose **another cloud** for storage such as Google Drive or WebDAV. Choose a folder you can also access on your other device.
+
+On the second device, open the existing vault from the same storage. Use the master password you wrote down.
 
 ## Save your first login
 
-1. Choose **New entry** and name it after the website.
-2. Enter your username and the address of the website. AuthPass needs the address to fill the login later.
-3. Type your password, or let AuthPass generate a new one.
-4. Save the entry.
+1. Open **Your first login** from the setup card. If the card is gone, choose **New entry** instead.
+2. Enter the website address, your username or email and the password you already use there. AuthPass matches the address when you ask it to fill a login.
+3. Choose **Save**. Use **Show all fields** if you need the full entry form.
 
 {{render content=node.embed.figures.entry /}}
 
-Start with the accounts you use most. You can add the others whenever you sign in to them.
+To practise, use a test account with invented details. When **Let AuthPass type it for you** opens, follow the prompts, return to AuthPass and try filling the login. Check that the right account appears before submitting anything.
 
 ## Let AuthPass fill your logins
 
 Choose the guide for your device:
 
 * [Android](/docs/android-autofill/)
-* [iPhone and iPad](/docs/#h-iphone)
-* [Mac](/docs/#h-mac)
+* [iPhone and iPad](/docs/iphone-autofill/)
+* [Mac](/docs/mac-autofill/)
 * [Chrome on Windows](/docs/chrome-extension-windows/)
 * [Chrome on Linux](/docs/install/linux-installation/#fill-logins-in-chrome), from version 2.0.0
 

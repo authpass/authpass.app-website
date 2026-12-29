@@ -48,6 +48,7 @@ class WebsiteTest {
         val versions = history.select(".txt h2").eachText()
         assertEquals(versions.distinct(), versions)
         assertTrue("AuthPass 1.9.13" in versions)
+        assertTrue("AuthPass 1.10.0" in versions)
         val android = history.getElementById("authpass-1913")!!
         val release = android.nextElementSibling()!!
         assertTrue(release.text().contains("2026-12-20"))
@@ -96,6 +97,10 @@ class WebsiteTest {
         val urls = sitemap.select("url > loc").eachText()
         assertTrue(urls.containsAll(listOf("$origin/", "$origin/features/", "$origin/download/", "$origin/docs/", "$origin/docs/security/", "$origin/articles/")))
         assertEquals(urls.distinct(), urls)
+        for (guide in listOf("whats-new-2", "iphone-autofill", "mac-autofill")) {
+            assertTrue("$origin/docs/$guide/" in urls, guide)
+        }
+        assertTrue(sitemap.select("lastmod").isEmpty())
         assertTrue(output.resolve("robots.txt").readText().contains("Sitemap: $origin/sitemap.xml"))
 
         for (url in urls + "$origin/404.html") {
@@ -109,7 +114,7 @@ class WebsiteTest {
             assertEquals(1, page.select("h1").size, "Headings of $url")
             val ids = page.select("[id]").eachAttr("id")
             assertEquals(ids.distinct(), ids, "Repeated id on $url")
-            assertTrue(page.select("meta[name=description]").attr("content").isNotBlank() || "/legal/" in url, url)
+            assertTrue(page.select("meta[name=description]").attr("content").isNotBlank(), url)
             // Nobody rated AuthPass on this website, so it must not claim a rating.
             assertFalse(page.html().contains("aggregateRating"), url)
             // Fonts and styles come from this website only.
@@ -137,6 +142,11 @@ class WebsiteTest {
     fun downloadPageShowsReleases() {
         val page = Jsoup.parse(localFile("/download/"), "UTF-8")
         assertTrue(page.select(".ver b").isNotEmpty())
+        val installer = page.select("a[href$=.exe]").single().parent()!!
+        assertTrue(installer.text().contains("beta", ignoreCase = true))
+        assertTrue(installer.text().contains("unsigned", ignoreCase = true))
+        assertTrue(page.select("#dl-linux a[href*=releases/tag/]").isNotEmpty())
+        assertFalse(page.text().contains("Run anyway"))
         for (version in page.select(".ver b, .ver span").eachText()) assertTrue(version.isNotBlank())
         assertFalse(page.html().contains("{{"))
     }
@@ -174,7 +184,7 @@ class WebsiteTest {
         for (storage in storages) {
             val name = storage.select("th").text()
             val row = rows.single { it.select("th").text() == name }
-            val expected = row.select("td").dropLast(1).map { if (it.hasClass("no")) "No" else "Yes" }
+            val expected = row.select("td").map { if (it.hasClass("no")) "No" else "Yes" }
             assertEquals(expected, storage.select("td").eachText(), name)
         }
     }

@@ -6,6 +6,7 @@
   <div class="feat" data-ph="android" data-co="windows">
     <div class="wrap ft-top">
       <h1>What AuthPass does on your devices</h1>
+      <p class="ft-when">This guide covers <a href="/docs/whats-new-2/">AuthPass {{ facts.version }} beta</a>. <a href="/download/#all-downloads">Check your store’s version</a> before you start. Updated {{ facts.checked }}.</p>
       <p class="ft-say">I use
         <select id="ph" aria-label="Phone" autocomplete="off">{% for p in facts.platforms %}{% if p.kind == 'phone' %}<option value="{{ p.id }}"{% if p.id == 'android' %} selected{% endif %}>{{ p.option }}</option>{% endif %}{% endfor %}<option value="">no phone</option></select>
         and
@@ -26,7 +27,13 @@
 {% elseif p.id == 'linux' %}<svg viewBox="18 0 164 118" aria-hidden="true"><rect x="34" y="14" width="132" height="86" rx="3"/><rect class="scr" x="40" y="20" width="120" height="74" rx="1"/><path d="M20 102h160v10a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4z"/>{{ login(70, 41) }}{{ login(70, 60) }}</svg>
 {% else %}<svg viewBox="22 6 156 112" aria-hidden="true"><rect x="24" y="10" width="152" height="106" rx="8"/><path class="scr" d="M25 33h150v74a8 8 0 0 1-8 8H33a8 8 0 0 1-8-8z"/><path d="M24 32h152"/><rect x="60" y="16" width="100" height="10" rx="5"/>{{ login(70, 57) }}{{ login(70, 76) }}</svg>
 {% endif %}
-            <div><h2>{{ p.title }}</h2><p>{{ p.summary }}</p></div>
+            <div><h2>{{ p.title }}</h2><p>{{ p.summary }}</p>
+{% if p.id == 'iphone' %}<a href="/docs/iphone-autofill/">iPhone and iPad setup</a>
+{% elseif p.id == 'mac' %}<a href="/docs/mac-autofill/">Mac setup</a>
+{% elseif p.id == 'android' %}<a href="/docs/android-autofill/">Android setup</a>
+{% elseif p.id == 'windows' %}<a href="/docs/chrome-extension-windows/">Chrome on Windows</a>
+{% elseif p.id == 'linux' %}<a href="/docs/install/linux-installation/">Linux setup</a>
+{% endif %}</div>
           </div>
 {% endfor %}
         </div>
@@ -125,7 +132,6 @@
           <li><h3>{{ p.name }}</h3><p>{{ p.needs }}</p><p>{{ p.source }}</p></li>
 {% endfor %}
         </ul>
-        <p class="ft-when">This page describes AuthPass {{ facts.version }} and was checked on {{ facts.checked }}. The stores don’t all get a new version on the same day. <a href="/download/#dl-android">The download page</a> shows which version each of them has.</p>
       </section>
     </div>
   </div>

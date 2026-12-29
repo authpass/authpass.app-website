@@ -1,5 +1,18 @@
 import { all, first, system } from './dom';
 
+function applyDevices() {
+    // Only copy supported choices from Features. Never interpret a fragment as a selector.
+    const choices = new URLSearchParams(location.hash.slice(1));
+    const phone = choices.get('phone');
+    const computer = choices.get('computer');
+    for (const option of all<HTMLInputElement>('.ask input[type=radio]')) {
+        if ((option.name === 'ph' && option.id === 'ph-' + phone) ||
+            (option.name === 'co' && option.id === 'co-' + computer)) {
+            option.checked = true;
+        }
+    }
+}
+
 function chooseDevice() {
     const on = system();
     if (!on) return;
@@ -28,6 +41,8 @@ export function startDownload() {
     const status = first('#copied');
     if (!button || !status) return;
     chooseDevice();
+    applyDevices();
+    addEventListener('hashchange', applyDevices);
     button.addEventListener('click', async () => {
         try {
             await navigator.clipboard.writeText(steps());

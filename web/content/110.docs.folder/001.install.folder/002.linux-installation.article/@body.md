@@ -1,25 +1,26 @@
-On Debian, Ubuntu, Linux Mint and related systems, use our apt repository. It has the newest version and updates with your system. For everything else there are packages on GitHub and Flathub.
+For a stable release on a 64-bit PC (x86), [choose the .deb or .tar.gz package](/download/#dl-linux). The apt repository currently includes beta builds.
 
 ## Debian, Ubuntu and Linux Mint
 
-The repository is for 64-bit PCs (x86). These commands add it and install AuthPass:
+Use the stable `.deb` on Debian, Ubuntu or Linux Mint. Open the downloaded file with your system’s package installer.
+
+## If you use apt
+
+The [packagecloud repository](https://packagecloud.io/authpass/authpass) includes both 1.10.0 and the 2.0.0 beta. A normal update can select the beta. On a system with this repository configured, check before you install or update.
 
 ```shell
-curl -fsSL https://packagecloud.io/install/repositories/authpass/authpass/script.deb.sh | sudo env os=any dist=any bash
-sudo apt-get install authpass
+apt-cache policy authpass
 ```
 
-The first command runs a script from [packagecloud](https://packagecloud.io/authpass/authpass), which hosts our packages. `os=any dist=any` picks the repository that works on every distribution.
-
-If you see `Unable to locate package authpass`, run both commands again.
+Look at **Installed** and **Candidate**. If the candidate is a beta and you want to keep the stable version, disable the AuthPass repository in your software sources before updating. If you already have the beta, back up your vault and key file before changing versions.
 
 ## Download a package
 
-The [newest release on GitHub](https://github.com/authpass/authpass/releases/latest) has a `.deb` and a `.tar.gz`. They don’t update by themselves.
+The [stable packages](/download/#dl-linux) don’t update by themselves. Check for new releases periodically.
 
 ## Flathub and Snap Store
 
-AuthPass is on [Flathub](https://flathub.org/apps/app.authpass.AuthPass) and in the [Snap Store](https://snapcraft.io/authpass), but both have older versions right now. They miss the safer saves of [version 1.9.13](/articles/release-1-9-13/). The [download page](/download/#dl-linux) shows which version is where.
+For [Flathub](https://flathub.org/apps/app.authpass.AuthPass), check your installed version with `flatpak info app.authpass.AuthPass`. The [Snap Store](https://snapcraft.io/authpass) stable channel is older than [version 1.9.13](/articles/release-1-9-13/), which improved how AuthPass saves changes.
 
 ## Fill logins in Chrome
 

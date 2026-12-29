@@ -950,6 +950,9 @@ button {
   font-weight: 700;
 }
 .h-plan-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
   margin-top: 14px;
   font-size: 1rem;
 }

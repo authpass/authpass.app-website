@@ -1,8 +1,25 @@
-These dates show when each version appeared on Google Play or GitHub. Availability varies by platform.
+These dates cover published releases. Availability varies by platform. [Check your store](/download/#all-downloads) or [see what changes in the 2.0.0 beta](/docs/whats-new-2/).
 
 Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [import Google Authenticator codes](/articles/google-authenticator).
 
 <!-- Start of generated notes. -->
+
+## AuthPass 1.10.0
+
+2026-12-25 · [Google Play](https://play.google.com/store/apps/details?id=design.codeux.authpass)
+
+26 December 2026 · [iPhone and iPad](https://apps.apple.com/app/id1479297675)
+
+Changes on Android
+
+* AutoFill: pick a login right at the login field. Android 12 or later.
+* Create and use passkeys. Android 14 or later.
+* Locks after 5 idle minutes or when the screen turns off. Android 12 or later.
+* Fix saves that could overwrite changes made elsewhere in local and WebDAV files.
+* Upgrading to KDBX 4 offers a copy first and checks the result.
+* Fix files lost when using Save As with Google Drive.
+* Turn off usage statistics in Preferences.
+* Scrollbars can be dragged again.
 
 ## AuthPass 1.9.14
 
@@ -11,7 +28,7 @@ Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [im
 * android — AutoFill checks which app or browser is requesting a password and asks before filling an unverified destination.
 * Discard entry edits without changing the saved entry. Renaming a protected field keeps its value hidden.
 * Refresh cached vaults without losing drafts. If an entry is deleted elsewhere, you can still copy your edits.
-* Fix password generator character selection and copying one-time codes (TOTP) after editing an entry.
+* Fix password generator character selection and copying one-time codes after editing an entry.
 * macos — Requires macOS 13 Ventura or later on Intel and Apple silicon.
 
 ## AuthPass 1.9.13
@@ -20,7 +37,7 @@ Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [im
 
 * Safer local saves and cloud sync, including recovery from interrupted writes.
 * Repair duplicate entries and keep unsaved edits when reloading.
-* Keep Quick Unlock after Save As and use the standard KeePass format for new one-time passwords (TOTP).
+* Keep Quick Unlock after Save As and use the standard KeePass format for new one-time passwords.
 * Fix WebDAV connections, password editing, and attachment refresh.
 * Recover Quick Unlock after a restore, keep vaults open in split screen, and improve saves to picked files.
 
