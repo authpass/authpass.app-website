@@ -3,7 +3,7 @@ username and password.
 
 <!--more-->
 
-This page describes AuthPass 1.10.0 on Android 12 or later. It fills logins in
+These steps cover AuthPass 2.0.0 and 1.10.0 on Android 12 or later. AuthPass fills logins in
 apps and in Chrome, Firefox and Brave. In our tests on a Galaxy A54, it didn’t
 work in Edge and Samsung Internet. [Passkeys](/docs/passkeys) work in all five
 browsers.

@@ -1,8 +1,22 @@
 .ask {
   padding-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  column-gap: 16px;
+}
+.ask fieldset {
+  min-width: 0;
+  max-width: 100%;
+}
+.ask .promise {
+  flex-basis: 100%;
 }
 .opts label {
-  padding: 0 13px 0 11px;
+  padding: 0 7px;
+}
+.steps > li > .p-new {
+  margin-bottom: 14px;
 }
 .steps {
   display: grid;
@@ -63,11 +77,20 @@
   }
 }
 @media (max-width: 719px) {
+  .ask fieldset {
+    flex-basis: 100%;
+  }
   .btn.big {
     width: 100%;
   }
   .opts label {
     font-size: 0.95rem;
+    padding: 0 4px;
+  }
+}
+@media (max-width: 369px) {
+  .opts {
+    flex-wrap: wrap;
   }
 }
 :root {

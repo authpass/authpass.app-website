@@ -1,5 +1,6 @@
 Options -Indexes
 ErrorDocument 404 /404.html
+RedirectMatch 301 ^/docs/about-authpass-password-manager/?$ /docs/contact/
 
 # The preview is only for people with the password, and never for search engines.
 AuthType Basic

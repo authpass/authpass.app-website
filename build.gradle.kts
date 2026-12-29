@@ -116,6 +116,14 @@ val renderSite by tasks.registering(JavaExec::class) {
         delete(".dc2f/cache/dc2f-assetpipeline")
         delete(fileTree(".dc2f/cache/file") { include("assetPipeline_*/**") })
     }
+    // dc2f uses checkout times even for untouched articles. Omit optional
+    // lastmod dates until we can supply reliable per-page revision dates.
+    doLast {
+        val sitemap = file("public/sitemap.xml")
+        val xml = sitemap.readText()
+        val cleaned = xml.replace(Regex("""(?m)^[ \t]*<lastmod>[^<]+</lastmod>\r?\n"""), "")
+        if (cleaned != xml) sitemap.writeText(cleaned)
+    }
 }
 
 tasks.test {

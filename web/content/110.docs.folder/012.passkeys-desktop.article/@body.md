@@ -2,9 +2,12 @@ With a passkey, you sign in without a password. When a website asks for one, Aut
 
 <!--more-->
 
+!!! note "Coming to Chrome on Windows and Linux"
+    These steps need AuthPass 2.0.0 and extension 0.8.0 or later. The [current store release](/download/#dl-chrome) can fill passwords. Wait for 0.8.0 before trying passkeys.
+
 {{render content=node.embed.figures.hero /}}
 
-This page is about Chrome on Windows and Linux. **On a Mac**, macOS asks AuthPass by itself, in Safari and in other apps. [Turn on AutoFill for Safari and other apps](/docs/#h-mac), and you’re done. You need macOS 14 or later to sign in with a passkey, and macOS 15 or later to create one. **On your phone**, see [Use passkeys with AuthPass](/docs/passkeys/) for Android.
+On a Mac, [turn on AutoFill for Safari and other apps](/docs/mac-autofill/). On your phone, see the [Android](/docs/passkeys/) or [iPhone and iPad](/docs/iphone-autofill/) guide.
 
 ## What you need
 

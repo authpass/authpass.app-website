@@ -43,6 +43,14 @@ export function startFeatures() {
     function draw() {
         page!.dataset.ph = phone!.value;
         page!.dataset.co = computer!.value;
+        const download = first<HTMLAnchorElement>('.ft-app', page);
+        if (download) {
+            const devices = new URLSearchParams({
+                phone: phone!.value || 'none',
+                computer: computer!.value || 'none',
+            });
+            download.href = '/download/#' + devices.toString();
+        }
         listPlaces(page!, chosen());
     }
 

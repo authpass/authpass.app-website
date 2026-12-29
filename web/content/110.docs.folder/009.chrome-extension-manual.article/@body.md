@@ -11,9 +11,9 @@ The easiest way is to [add AuthPass from the Chrome Web Store](https://chromeweb
 
 ## Install it by hand
 
-If you can’t use the store, you can download the extension and load it in Chrome yourself. Chrome doesn’t update this copy. AuthPass tells you when it’s out of date.
+For AuthPass 2.0.0, wait for the **0.8.0 or later** manual package. An older ZIP may trigger an update warning. If you only need login filling, use the [Chrome Web Store version](/download/#dl-chrome).
 
-1. [Download the extension](https://github.com/authpass/authpass/releases/download/chrome-extension-0.6.0/authpass-autofill-chrome-0.6.0-manual.zip) from the [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases/tag/chrome-extension-0.6.0).
+1. Check [AuthPass releases on GitHub](https://github.com/authpass/authpass/releases) for a compatible Chrome extension release. Download its manual ZIP only when the required version is available.
 2. Extract the ZIP into a folder that you keep, for example `AuthPass Chrome extension` in your documents. Chrome loads the extension from there each time it starts.
 3. In Chrome, enter `chrome://extensions` in the address bar.
 4. Turn on **Developer mode** at the top right.
@@ -29,11 +29,10 @@ Now connect it: [Fill logins in Chrome on Windows](../chrome-extension-windows).
 
 ## Update it
 
-1. Download the current version with the link above. Right now that’s 0.6.0, even if AuthPass 2.0.0 says it’s out of date.
+1. Check the version under `chrome://extensions`. If AuthPass asks for an update, get the matching manual ZIP from GitHub or switch to the store version.
 2. Replace the files in your folder with the new ones.
 3. Open `chrome://extensions` and click the round arrow on the AuthPass extension.
 
 Your connection to AuthPass stays.
 
-!!! note "Update AuthPass too"
-    Extension 0.6.0 pairs only with the newest AuthPass, and the newest AuthPass pairs only with extension 0.6.0 or later. If you tried an earlier test version, update both: [download AuthPass for Windows](https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe). A Chrome that’s already paired stays connected.
+For [passkeys on Windows and Linux](/docs/passkeys-desktop/), check both the app and the extension version.

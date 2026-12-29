@@ -397,7 +397,7 @@ h1:focus {
   color: var(--text2);
   font-size: 0.95rem;
 }
-body:not(:has(#ph-none:checked)) .dev:is(.d-mac, .d-windows, .d-linux) {
+body:not(:has(#ph-none:checked)) .dev:is(.d-mac, .d-windows, .d-linux, .d-web) {
   margin-top: 18px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
@@ -506,6 +506,7 @@ body:not(:has(#ph-iphone:checked)) .mine.d-iphone,
 body:not(:has(#co-mac:checked)) .mine.d-mac,
 body:not(:has(#co-windows:checked)) .mine.d-windows,
 body:not(:has(#co-linux:checked)) .mine.d-linux,
+body:not(:has(#co-web:checked)) .mine.d-web,
 body:not(:has(#pw-new:checked)) .mine.p-new,
 body:not(:has(#pw-have:checked)) .mine.p-have,
 body:has(#ph-none:checked) .mine.two,

@@ -7,6 +7,9 @@ const repo = 'authpass/authpass';
 // A changelog section can precede a store rollout. Add a store-only release
 // here once its listing is live, with the platform whose notes may be shown.
 const stores = [
+  { version: '1.10.0', date: '2026-12-25', platform: 'android', source: 'Google Play',
+    url: 'https://play.google.com/store/apps/details?id=design.codeux.authpass',
+    also: '26 December 2026 · [iPhone and iPad](https://apps.apple.com/app/id1479297675)' },
   { version: '1.9.13', date: '2026-12-20', platform: 'android', source: 'Google Play',
     url: 'https://play.google.com/store/apps/details?id=design.codeux.authpass' },
 ];
@@ -67,7 +70,8 @@ const history = [];
 const published = new Map([...releases, ...stores].map(r => [r.version, r]));
 for (const release of [...published.values()].sort((a, b) => b.date.localeCompare(a.date))) {
   history.push('## AuthPass ' + release.version, '',
-    release.date + ' · [' + release.source + '](' + release.url + ')', '', ...notes(release), '');
+    release.date + ' · [' + release.source + '](' + release.url + ')', '',
+    ...(release.also ? [release.also, '', 'Changes on Android', ''] : []), ...notes(release), '');
 }
 const output = current.slice(0, before + start.length) + '\n\n' + history.join('\n') + '\n' + current.slice(after);
 if (output !== current) await writeFile(page, output);

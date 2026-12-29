@@ -2,7 +2,7 @@
 # page and the storage table on the download page read them from here. Check them for
 # each release, then set the version and the date.
 version: '2.0.0'
-checked: '28 December 2026'
+checked: '29 December 2026'
 
 platforms:
   - id: android
@@ -20,7 +20,7 @@ platforms:
     kind: phone
     option: 'an iPhone or iPad'
     title: 'On your iPhone or iPad'
-    summary: 'AuthPass fills in your logins in apps and in Safari, and signs you in with passkeys.'
+    summary: 'Fill logins in apps and Safari on iOS 17 or later. Passkeys need AuthPass 2.0.0.'
     needs: 'iOS 15 or later'
     source: 'App Store'
   - id: mac
@@ -29,7 +29,7 @@ platforms:
     kind: computer
     option: 'a Mac'
     title: 'On your Mac'
-    summary: 'With Touch ID, AuthPass fills in your logins in apps and on websites, and signs you in with passkeys.'
+    summary: 'Fill logins and use passkeys with Touch ID on macOS 14 or later. You need AuthPass 1.10.0 or later.'
     needs: 'macOS 13 or later, Apple silicon or Intel'
     source: 'Mac App Store, or a ZIP file'
   - id: windows
@@ -38,7 +38,7 @@ platforms:
     kind: computer
     option: 'a Windows PC'
     title: 'On your Windows PC'
-    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
+    summary: 'Chrome filling needs the installer, Windows 11 and Windows Hello. Passkeys need the upcoming extension 0.8.0.'
     needs: 'Windows 10 or later, 64-bit'
     source: 'Installer or Microsoft Store'
   - id: linux
@@ -47,7 +47,7 @@ platforms:
     kind: computer
     option: 'a Linux PC'
     title: 'On your Linux PC'
-    summary: 'In Chrome, AuthPass fills in your logins and signs you in with passkeys. In other programs, you copy your logins.'
+    summary: 'Fill logins in Chrome with the 2.0.0 beta on a supported desktop. Passkeys need the upcoming extension 0.8.0.'
     needs: '64-bit PC (x86)'
     source: 'apt, .deb and others'
   - id: web
@@ -166,13 +166,13 @@ groups:
             short: 'macOS 14, Touch ID'
             detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
           windows:
-            works: 'yes'
-            short: 'Chrome, Windows 11'
-            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
+            works: 'no'
+            short: 'Needs Chrome extension 0.8.0'
+            detail: 'Requires the upcoming extension 0.8.0, Windows 11 with Windows Hello and the AuthPass installer.'
           linux:
-            works: 'yes'
-            short: 'Chrome'
-            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
+            works: 'no'
+            short: 'Needs Chrome extension 0.8.0'
+            detail: 'Requires the upcoming extension 0.8.0 and the same setup as filling logins in Chrome. Confirm with your computer password.'
           web:
             works: 'no'
             detail: 'Sign in with your password and one-time code (TOTP) instead.'
@@ -229,13 +229,13 @@ groups:
             short: 'macOS 15, Touch ID'
             detail: 'macOS 15 or later and a Mac with Touch ID.'
           windows:
-            works: 'yes'
-            short: 'Chrome, Windows 11'
-            detail: 'In Chrome with the AuthPass extension, on Windows 11 with Windows Hello. You need the same as for filling logins in Chrome.'
+            works: 'no'
+            short: 'Needs Chrome extension 0.8.0'
+            detail: 'Creating a passkey requires the upcoming extension 0.8.0 and the Windows 11 setup for filling logins.'
           linux:
-            works: 'yes'
-            short: 'Chrome'
-            detail: 'In Chrome with the AuthPass extension. You confirm with the password of your computer. You need the same as for filling logins in Chrome.'
+            works: 'no'
+            short: 'Needs Chrome extension 0.8.0'
+            detail: 'Creating a passkey requires the upcoming extension 0.8.0 and the Linux setup for filling logins.'
           web:
             works: 'no'
             short: 'Use a password'
