@@ -24,9 +24,13 @@ You need no account, and no email address. Your vault stays on your device, or w
 
 **App statistics**
 
-AuthPass uses Matomo to understand which app releases are in use and where features fail. In native versions with **Preferences → Share usage statistics**, reporting is on by default. Turn it off there to stop future requests on that device. F-Droid builds do not send these statistics.
+AuthPass uses Matomo to estimate how many installations are active, which releases people use and where features fail. In native versions with **Share usage statistics**, reporting is on by default. You can turn it off in **Settings → Security and privacy** to stop future reports on that device. F-Droid builds do not send these statistics.
 
-Versions with this switch send the app version and build, platform, processor architecture, distribution and release track when known. On Linux, they also send the name of the Linux distribution and desktop, such as Ubuntu and GNOME, if it is on our list of common ones. Otherwise they send "other" or "unknown". They count selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. A random identifier lasts for the app session. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
+Newer native versions save a random visitor ID locally while reporting is on. Matomo uses it to recognize the same installation across restarts and updates. AuthPass does not derive this ID from your hardware or link it to your email address, AuthPass Cloud account or vault. Turning reporting off deletes the local ID. It does not erase reports already sent. Turning it back on creates a new ID. Earlier versions with this switch used a new ID for each app session.
+
+Reports include the app version and build, platform, processor architecture, distribution and release track when known. Newer versions also report the OS version (up to major and minor), device type, manufacturer and model family when available. They exclude your device name, serial number and hardware identifiers. On Linux, reports include the distribution and desktop, such as Ubuntu and GNOME, if they are on our lists of common names. Otherwise they say "other" or "unknown".
+
+AuthPass counts selected screens, onboarding choices, vault creation, opening and saving, merge outcomes, Quick Unlock, AutoFill and error categories. Timings are grouped into ranges. These reports exclude vault contents, filenames, field names, visited sites and error messages. The iOS credential provider sends no analytics.
 
 Older app and web vault versions may still use earlier analytics code, including [Google Analytics](https://policies.google.com/privacy). Older native versions may report device and screen details, field labels, file metadata or error text and may lack the switch. Updating is the way to get the new controls when available.
 
