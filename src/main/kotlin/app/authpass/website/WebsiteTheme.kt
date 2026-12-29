@@ -318,12 +318,16 @@ private fun renderDiscourseEmbed(renderContext: RenderContext<*>): String {
     <div id='discourse-comments'></div>
 
     <script type="text/javascript">
-      DiscourseEmbed = { discourseUrl: 'https://forum.authpass.app/',
-                         discourseEmbedUrl: '$permalink' };
-
       (function() {
+        // A preview must not ask the public forum to start a topic for a draft.
+        if (window.location.origin !== 'https://authpass.app') {
+          document.getElementById('discourse-comments').closest('section').hidden = true;
+          return;
+        }
+        window.DiscourseEmbed = { discourseUrl: 'https://forum.authpass.app/',
+                                  discourseEmbedUrl: '$permalink' };
         var d = document.createElement('script'); d.type = 'text/javascript'; d.async = true;
-        d.src = DiscourseEmbed.discourseUrl + 'javascripts/embed.js';
+        d.src = window.DiscourseEmbed.discourseUrl + 'javascripts/embed.js';
         (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(d);
       })();
     </script>

@@ -91,6 +91,8 @@ GitHub is unavailable. Ordinary `npm test` uses that checked-in copy.
 
 An article with `draft: true` in its `_index.yml` can be committed and stays out
 of the production build. Preview it with `DC2F_DRAFTS=true ./dc2f.sh serve`.
+See the [2.0.0 publication plan](publication-2.0.0.md) for all five posts,
+release checks and instructions for publishing one at a time.
 
 Keep other unpublished articles in the ignored `drafts/` directory. To publish,
 set the article date and move its folder into `web/content/100.articles.blog/`
@@ -120,9 +122,13 @@ check the generated pages. Never send test events to the production property.
 _tools/deploy_preview.sh
 ```
 
-This uploads the site as it is in your checkout. The preview needs a password
-and stays out of search engines. Forum comments and statistics only work on
-authpass.app.
+By default this uploads the tested production build without drafts. Use
+`_tools/deploy_preview.sh --drafts` to include draft articles on the protected
+preview. It still tests production first, then runs `./gradlew renderDraftPreview`
+in a separate directory and uploads `build/draft-preview/public/`. Production
+always uses `public/`. Run the default command again to remove the drafts
+from the preview. The preview needs a password and stays out of search engines.
+Forum comments and statistics only work on authpass.app.
 
 ## Deploying to https://authpass.app/
 

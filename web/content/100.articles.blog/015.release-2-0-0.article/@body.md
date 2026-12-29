@@ -1,33 +1,43 @@
-AuthPass is now there when you sign in: in Safari, in Chrome and in your apps, with your
-password or a passkey. Version 2.0.0 also protects your vault better, helps you get
-started and has a new look on every device.
+Open AuthPass 2.0.0 and you’ll see a new name for a familiar file. Your
+KeePass database is now called a **vault**. Open the same file you used
+yesterday to try the new search, recover an earlier password or fill a
+login right where you need it.
 
 <!--more-->
 
-!!! warning "Did you sign in to Google Drive in AuthPass?"
-    On Android, iPhone, iPad and Mac, AuthPass then asks you to choose your vault in
-    Google Drive once more. Your vault stays where it is. From now on, AuthPass only asks
-    for the vaults you choose, no longer for all your files. On Windows and Linux, Google
-    Drive works again.
+!!! warning "If you use Google Drive"
+    On Android, iPhone, iPad and Mac, choose your existing vault again when
+    AuthPass asks. Sign in with the same Google account and select the file
+    you already use. It stays where it is. AuthPass now asks for access only
+    to the files you choose. Google Drive works again on Windows and Linux, too.
+
+## Find the password you meant to use
+
+Forgot what you called an entry? Search now looks in your notes, too.
+Mark a login as a favorite to keep it handy. Open it to copy a value with
+one tap, or choose **Edit** to change it. On a phone you can also swipe
+an entry in the list to copy its username or password.
+
+{{render content=node.embed.figures.entry /}}
+
+Changed a password in your vault before the website accepted it? Open
+**History** to look for the previous value. You can also bring back a
+deleted entry if your vault still has it.
 
 ## There when you sign in
 
-* **Mac:** AuthPass fills logins in Safari and other apps, with Touch ID. You need macOS 14
-  or later, and an older vault has to be upgraded once.
-* **Chrome:** the [AuthPass extension](/docs/chrome-autofill) fills logins and one-time
-  codes (TOTP) on Windows 11, on Macs with Apple silicon and macOS 15, and now on Linux too. On
-  Windows it needs AuthPass from the installer, not from the Microsoft Store. The guide
-  says what else you need.
-* **Android:** your logins are right at the login field, on Android 12 or later. For an app
-  or website you trust, AuthPass can fill a login without asking each time.
-* **iPhone and iPad:** AuthPass fills passwords in Safari and other apps as before, and now
-  signs you in with passkeys too.
-* **Passkeys:** sign in without a password. AuthPass keeps your
-  [passkeys](/docs/passkeys) in your vault. They work on Android 14 or later, and now also
-  on iPhone and iPad with iOS 17 or later, on Macs with Touch ID, and in Chrome on
-  Windows 11 and Linux. Creating one on a Mac needs macOS 15.
+* On [Android](/docs/android-autofill), AuthPass can offer to save a new login
+  or update a password. You decide which apps can fill a login without asking again.
+* On [iPhone and iPad](/docs/iphone-autofill/), you can now keep passkeys
+  alongside passwords. You need iOS or iPadOS 17 or later and Face ID or Touch ID.
+* On a [Mac with Touch ID](/docs/mac-autofill/), fill logins and sign in with
+  passkeys in Safari on macOS 14 or later. Creating a passkey needs macOS 15.
+* The [Chrome extension](/docs/chrome-autofill) fills passwords and one-time
+  codes on supported Windows, Mac and Linux computers. Windows needs the
+  installer. Passkeys in Chrome on Windows and Linux need extension 0.8.0
+  or later. [Check which version is available](/download/#dl-chrome).
 
-## Safer
+## Protect your vault
 
 * **A master password you can remember.** AuthPass suggests five random words for a new
   vault. They are hard to guess and easy to type.
@@ -39,13 +49,7 @@ started and has a new look on every device.
 * **Safer saving.** On Android and Mac, AuthPass can restore your last save if it was
   interrupted and the file is damaged.
 
-## Easier
-
-An entry now opens for reading, and one tap copies what you need. On phones, you can
-also swipe an entry in the list to copy its username or password. Mark the logins you use
-most as favorites. Search shows the best results first and also looks in your notes.
-
-{{render content=node.embed.figures.entry /}}
+## Bring your logins along
 
 **New to AuthPass?** It leads you to your first login, to AutoFill and to a second place for
 your vault, for example [AuthPass Cloud](/docs/authpass-cloud).
@@ -54,13 +58,10 @@ your vault, for example [AuthPass Cloud](/docs/authpass-cloud).
 LastPass, 1Password, Chrome, Firefox and others. AuthPass shows what is new before anything
 changes. You can also export your vault, so you’re free to leave again.
 
-What used to be called a database is now a **vault**. Only the word is new. Your file stays
-the same, and other apps for KeePass files can still open it.
-
 ## Get the update
 
 The [download page](/download) shows which version each store has. The update may reach
-your devices on different days.
+your devices on different days. [Take a tour of the new layout](/docs/whats-new-2/).
 
 There is much more in the [release history](/docs/release-history). If something doesn’t
 work as you expect, tell us on the [forum](https://forum.authpass.app/). Please leave out

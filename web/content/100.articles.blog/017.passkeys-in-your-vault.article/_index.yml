@@ -1,15 +1,12 @@
-# Remove this line to publish the post, after AuthPass 2.0.0 is in both of Apple’s stores.
-# Set the date too. Before that, try passkeys once with the released Mac and iPhone apps.
-# Preview drafts with DC2F_DRAFTS=true.
 draft: true
 seo:
   title: 'Keep your passkeys in your own vault'
-  description: 'AuthPass creates passkeys on Android, iPhone, Mac, Windows and Linux and keeps them in your encrypted vault, next to your passwords. You decide where the vault is stored.'
-date: 2026-12-27
+  description: 'Create a passkey with AuthPass, sync it in your KeePass vault and test it on a second device. Check what Android, iPhone, iPad, Mac and Chrome need.'
+date: 2027-01-17
 slug: passkeys-in-your-vault
 categories: ['Product']
 author: 'AuthPass Team'
-teaser: /docs/default-docs-teaser.png
+teaser: series.png
 title: 'Keep your passkeys in your own vault'
 embed:
   figures:

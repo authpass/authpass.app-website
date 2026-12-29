@@ -1,5 +1,6 @@
 package app.authpass.website
 
+import com.fasterxml.jackson.dataformat.yaml.YAMLMapper
 import com.dc2f.common.contentdef.ResizeConfig
 import com.dc2f.loader.ContentDefPropertyReflectionPrimitive
 import com.dc2f.loader.ContentDefReflection
@@ -56,6 +57,24 @@ class WebsiteTest {
         val notes = release.nextElementSibling()!!.text()
         assertTrue("Quick Unlock" in notes)
         assertFalse("Safari" in notes)
+    }
+
+    @Test
+    fun draftArticlesStayOutOfProduction() {
+        val yaml = YAMLMapper()
+        val indexes = listOf("/articles/", "/articles/feed-rss.xml", "/sitemap.xml", "/")
+            .associateWith { localFile(it).readText() }
+        val blog = File("web/content/100.articles.blog")
+        for (dir in requireNotNull(blog.listFiles()).filter { it.name.endsWith(".article") }) {
+            val article = yaml.readTree(dir.resolve("_index.yml"))
+            if (!article.path("draft").asBoolean()) continue
+            val slug = article.required("slug").asText()
+            val path = "/articles/$slug/"
+            assertFalse(localFile(path).exists(), "Draft rendered at $path")
+            for ((file, content) in indexes) {
+                assertFalse(path in content, "Draft $path linked from $file")
+            }
+        }
     }
 
     @Test
