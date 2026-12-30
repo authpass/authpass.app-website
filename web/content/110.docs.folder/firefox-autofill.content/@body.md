@@ -15,7 +15,15 @@ On Mac and Windows, look for **AuthPass 2.0.0-beta.4** (build **3210**) or later
 1. Open a vault in AuthPass. In **Settings → AutoFill**, select **Firefox** and choose **Pair browser**. You can connect one browser profile at a time.
 2. On a Mac, if asked, select or create the folder `~/Library/Application Support/Mozilla/NativeMessagingHosts`. This lets Firefox contact AuthPass.
 3. In Firefox, open the AuthPass add-on’s settings and click **Compare codes** within 90 seconds. If time runs out, start again in AuthPass.
-4. Check the codes in both windows. If they differ, cancel. If they match, select the vaults Firefox can use and confirm in AuthPass.
+
+<figure>
+<svg role="img" aria-label="The Connect to AuthPass screen in Firefox. Compare codes is the blue button to the left of Check connection." viewBox="11 8 552 275" width="552" height="275" overflow="hidden" style="display:block;max-width:100%;height:auto;border-radius:12px">
+<image href="/images/firefox/compare.png" width="974" height="294"/>
+</svg>
+<figcaption><h4>Click <strong>Compare codes</strong> to see a code in Firefox and another in AuthPass.</h4></figcaption>
+</figure>
+
+**Check the codes in both windows.** If they differ, cancel. If they match, select the vaults Firefox can use and confirm in AuthPass.
 
 <figure>
 <svg role="img" aria-label="The Firefox add-on shows Connected to AuthPass and Ready to fill above the Check connection button." viewBox="206 110 552 254" width="552" height="254" overflow="hidden" style="display:block;max-width:100%;height:auto;border-radius:12px">
