@@ -33,6 +33,7 @@
           <li class="o-windows" data-k="autofill extension pair hello chrome"><a class="r" href="/docs/chrome-extension-windows/"><b>Fill logins in Chrome on Windows</b><span class="on">Windows 11, from 1.10.0</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></li>
           <li class="o-linux" data-k="autofill extension pair chrome"><a class="r" href="/docs/install/linux-installation/#fill-logins-in-chrome"><b>Fill logins in Chrome on Linux</b><span class="on">Linux, from 2.0.0</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></li>
           <li class="o-chrome" data-k="extension pair code"><a class="r" href="/docs/chrome-autofill/"><b>Connect Chrome to AuthPass</b><span class="on">Mac, Windows, Linux</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></li>
+          <li class="o-chrome" data-k="autofill add-on extension pair code mozilla"><a class="r" href="/docs/firefox-autofill/"><b>Connect Firefox to AuthPass</b><span class="on">Desktop, in testing</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></li>
           <li class="o-chrome" data-k="extension zip developer mode manual"><a class="r" href="/docs/chrome-extension-manual/"><b>Install the Chrome extension by hand</b><span class="on">Mac, Windows, Linux</span><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></li>
         </ul>
       </section>
