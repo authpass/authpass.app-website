@@ -5,7 +5,7 @@
 Use Firefox 162 or later in a regular window and a [desktop version of AuthPass](/download/) that lists **Firefox** under **Settings → AutoFill**. Check your computer before pairing.
 
 - **Mac** — Use Firefox from Mozilla on an Apple silicon Mac with macOS 15 or later.
-- **Windows** — Install Firefox for all users in `C:\Program Files\Mozilla Firefox`. Use the x64 AuthPass installer or portable version and set up Windows Hello. The Microsoft Store version does not support this add-on yet.
+- **Windows** — Install Firefox for all users in `C:\Program Files\Mozilla Firefox` and set up Windows Hello. Use the x64 AuthPass installer, portable version or a Microsoft Store build with Firefox support on Windows 11. If you use the Store version, open AuthPass once after each update so Firefox can find it.
 - **Linux** — Use the x64 AuthPass desktop build with a working keyring and polkit. Use Mozilla’s Firefox installed by an administrator in `/opt/firefox`. Snap, Flatpak and other Firefox locations are unsupported.
 
 ## Pair Firefox
