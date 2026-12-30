@@ -166,6 +166,22 @@ class WebsiteTest {
     }
 
     @Test
+    fun macAutofillGuideMedia() {
+        val guide = Jsoup.parse(localFile("/docs/mac-autofill/"), "UTF-8")
+        val screenshots = guide.select("article figure img[alt][width][height]")
+        assertEquals(
+            listOf("turn-on", "system-settings", "choose-login").map { "/images/mac-autofill/$it.png" },
+            screenshots.eachAttr("src")
+        )
+        assertTrue(screenshots.all { it.attr("alt").isNotBlank() })
+        val video = guide.select("article video[controls][playsinline][aria-label][preload=none]").single()
+        assertFalse(video.hasAttr("autoplay"))
+        assertEquals("/video/mac-autofill.mp4", video.select("source[type=video/mp4]").single().attr("src"))
+        assertEquals("/video/mac-autofill.jpg", video.attr("poster"))
+        assertTrue(localFile(video.attr("poster")).isFile)
+    }
+
+    @Test
     fun downloadPageShowsReleases() {
         val page = Jsoup.parse(localFile("/download/"), "UTF-8")
         assertTrue(page.select(".ver b").isNotEmpty())
