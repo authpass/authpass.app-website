@@ -156,6 +156,11 @@ class WebsiteTest {
         val firefox = Jsoup.parse(localFile("/docs/firefox-autofill/"), "UTF-8")
         assertTrue(firefox.text().contains("Compare codes"))
         assertTrue(firefox.select("a[href='/docs/passkeys-desktop/']").isNotEmpty())
+        val screenshots = firefox.select("article figure svg[role=img][aria-label] image")
+        assertEquals(
+            listOf("compare", "connected", "login").map { "/images/firefox/$it.png" },
+            screenshots.eachAttr("href")
+        )
         val windows = Jsoup.parse(localFile("/docs/chrome-extension-windows/"), "UTF-8")
         assertNotNull(windows.getElementById("if-something-doesnt-work"))
     }
