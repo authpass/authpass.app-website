@@ -153,6 +153,9 @@ class WebsiteTest {
         }
         val help = Jsoup.parse(localFile("/docs/chrome-autofill/"), "UTF-8")
         assertNotNull(help.getElementById("download"))
+        val firefox = Jsoup.parse(localFile("/docs/firefox-autofill/"), "UTF-8")
+        assertTrue(firefox.text().contains("Compare codes"))
+        assertTrue(firefox.select("a[href='/docs/passkeys-desktop/']").isNotEmpty())
         val windows = Jsoup.parse(localFile("/docs/chrome-extension-windows/"), "UTF-8")
         assertNotNull(windows.getElementById("if-something-doesnt-work"))
     }

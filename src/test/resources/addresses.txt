@@ -28,6 +28,7 @@
 /docs/chrome-extension-windows/
 /docs/chrome-extension-manual/
 /docs/chrome-autofill/
+/docs/firefox-autofill/
 /docs/cloud-attachments/
 /filecloud/
 /docs/contact/
