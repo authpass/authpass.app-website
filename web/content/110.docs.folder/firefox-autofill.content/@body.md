@@ -1,12 +1,14 @@
-**Firefox support is in testing.** The signed AuthPass add-on is not available on Firefox Add-ons yet. Wait for the official link here before connecting a personal vault. If you already have a test build, use a separate Firefox profile and a vault with made-up logins.
+**Firefox support is in beta.** Mozilla is reviewing the AuthPass for Firefox add-on. Wait for the official link here before installing it. If you already have a test build, use a separate Firefox profile and a vault with made-up logins.
 
 ## What you need
 
-Use Firefox 162 or later in a regular window and a [desktop version of AuthPass](/download/) that lists **Firefox** under **Settings → AutoFill**. Check your computer before pairing.
+Use **Firefox 162 or later** in a regular window. In AuthPass, open **Settings → AutoFill** and look for **Firefox**. If it’s missing, check for a [desktop beta](/docs/beta-testing/) with Firefox support. AuthPass 1.10.0 and the first three 2.0.0 betas can’t pair with Firefox.
+
+On Mac and Windows, look for **AuthPass 2.0.0-beta.4** (build **3210**) or later. TestFlight and the Microsoft Store may take time to offer the update to testers. Linux packages are released separately.
 
 - **Mac** — Use Firefox from Mozilla on an Apple silicon Mac with macOS 15 or later.
 - **Windows** — Install Firefox for all users in `C:\Program Files\Mozilla Firefox` and set up Windows Hello. Use the x64 AuthPass installer, portable version or a Microsoft Store build with Firefox support on Windows 11. If you use the Store version, open AuthPass once after each update so Firefox can find it.
-- **Linux** — Use the x64 AuthPass desktop build with a working keyring and polkit. Use Mozilla’s Firefox installed by an administrator in `/opt/firefox`. Snap, Flatpak and other Firefox locations are unsupported.
+- **Linux** — Use an x64 AuthPass tarball or Debian package that lists Firefox in AutoFill. You need a working keyring, polkit and Mozilla’s Firefox installed by an administrator in `/opt/firefox`. Snap, Flatpak and other Firefox locations are unsupported.
 
 ## Pair Firefox
 
