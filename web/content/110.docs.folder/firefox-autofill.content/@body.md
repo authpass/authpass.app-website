@@ -17,9 +17,23 @@ On Mac and Windows, look for **AuthPass 2.0.0-beta.4** (build **3210**) or later
 3. In Firefox, open the AuthPass add-on’s settings and click **Compare codes** within 90 seconds. If time runs out, start again in AuthPass.
 4. Check the codes in both windows. If they differ, cancel. If they match, select the vaults Firefox can use and confirm in AuthPass.
 
+<figure>
+<svg role="img" aria-label="The Firefox add-on shows Connected to AuthPass and Ready to fill above the Check connection button." viewBox="206 110 552 254" width="552" height="254" overflow="hidden" style="display:block;max-width:100%;height:auto;border-radius:12px">
+<image href="/images/firefox/connected.png" width="1366" height="760"/>
+</svg>
+<figcaption><h4>When Firefox shows <strong>Ready to fill</strong>, you can close the setup tab.</h4></figcaption>
+</figure>
+
 ## Fill a login
 
 On an HTTPS sign-in page, click **AuthPass** in the Firefox extensions menu or toolbar. Check the site address in AuthPass before you choose a login. The page can read filled fields immediately. You decide when to submit.
+
+<figure>
+<svg role="img" aria-label="A sample sign-in form with the username filled in, the password masked and the Sign in button still available." viewBox="438 211 490 350" width="490" height="350" overflow="hidden" style="display:block;max-width:100%;height:auto;border-radius:12px">
+<image href="/images/firefox/login.png" width="1366" height="713"/>
+</svg>
+<figcaption><h4>In this example, both fields are filled. Check the username before you click <strong>Sign in</strong>.</h4></figcaption>
+</figure>
 
 If the site asks for your password or a one-time code on a second page, click AuthPass again. For a new account, AuthPass can generate and save a password before filling it. If you leave the page, check the vault before trying again.
 
