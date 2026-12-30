@@ -29,4 +29,4 @@ To stop sharing access, disconnect the browser in **Settings → AutoFill** in A
 
 ## What about passkeys?
 
-The add-on leaves passkeys to Firefox. It cannot reliably check whether the current page allows a passkey request. Mozilla is tracking [passkey support for extensions](https://bugzilla.mozilla.org/show_bug.cgi?id=2067055#c8). See [passkeys on desktop](/docs/passkeys-desktop/) for options through your operating system.
+The add-on leaves passkeys to Firefox. It cannot reliably check whether the current page allows a passkey request. A [Mozilla engineer explains the limits of Firefox extensions](https://bugzilla.mozilla.org/show_bug.cgi?id=2067055#c8). See [passkeys on desktop](/docs/passkeys-desktop/) for options through your operating system.
