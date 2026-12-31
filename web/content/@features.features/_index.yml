@@ -2,7 +2,7 @@
 # page and the storage table on the download page read them from here. Check them for
 # each release, then set the version and the date.
 version: '2.0.0'
-checked: '29 December 2026'
+checked: '31 December 2026'
 
 platforms:
   - id: android
@@ -38,7 +38,7 @@ platforms:
     kind: computer
     option: 'a Windows PC'
     title: 'On your Windows PC'
-    summary: 'Chrome filling needs the installer, Windows 11 and Windows Hello. Passkeys need the upcoming extension 0.8.0.'
+    summary: 'Use the Store app for Windows passkeys. Pair Chrome, Edge or Brave with the installer on Windows 11 with Windows Hello.'
     needs: 'Windows 10 or later, 64-bit'
     source: 'Installer or Microsoft Store'
   - id: linux
@@ -47,7 +47,7 @@ platforms:
     kind: computer
     option: 'a Linux PC'
     title: 'On your Linux PC'
-    summary: 'Fill logins in Chrome with the 2.0.0 beta on a supported desktop. Passkeys need the upcoming extension 0.8.0.'
+    summary: 'Fill logins and use passkeys in Chrome with AuthPass 2.0.0 on a supported desktop.'
     needs: '64-bit PC (x86)'
     source: 'apt, .deb and others'
   - id: web
@@ -137,8 +137,8 @@ groups:
             detail: 'Safari: macOS 14 or later and Touch ID. Chrome: the AuthPass extension, Apple silicon and macOS 15 or later.'
           windows:
             works: 'yes'
-            short: 'Chrome, Windows 11'
-            detail: 'With the AuthPass extension, on Windows 11 with Windows Hello. Chrome has to be installed for all users, and AuthPass has to come from the installer, not from the Microsoft Store.'
+            short: 'Chrome, Edge, Brave'
+            detail: 'On Windows 11 with Windows Hello, use the standalone installer and install your browser for all users. Store build 3173 does not support pairing.'
           linux:
             works: 'yes'
             short: 'Chrome'
@@ -166,13 +166,13 @@ groups:
             short: 'macOS 14, Touch ID'
             detail: 'macOS 14 or later and a Mac with Touch ID. A vault in an older format needs an upgrade first.'
           windows:
-            works: 'no'
-            short: 'Needs Chrome extension 0.8.0'
-            detail: 'Requires the upcoming extension 0.8.0, Windows 11 with Windows Hello and the AuthPass installer.'
+            works: 'yes'
+            short: 'Windows 11'
+            detail: 'Use the Microsoft Store app on supported Windows 11 PCs, or the standalone installer with Windows Hello and Chrome extension 0.8.0 or later.'
           linux:
-            works: 'no'
-            short: 'Needs Chrome extension 0.8.0'
-            detail: 'Requires the upcoming extension 0.8.0 and the same setup as filling logins in Chrome. Confirm with your computer password.'
+            works: 'partly'
+            short: 'Chrome extension 0.8.0+'
+            detail: 'Pair Chrome with AuthPass 2.0.0 and confirm with your computer password.'
             limitation:
               explanation: 'In Firefox, AuthPass can’t reliably check whether the website allows this page to use a passkey.'
               issue:
@@ -198,16 +198,16 @@ groups:
             detail: 'AuthPass shows the code. Copy it with a tap.'
           mac:
             works: 'partly'
-            short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            short: 'Browser extension'
+            detail: 'The extension can fill a single code field or a row of digit boxes. If it doesn’t recognize the fields, copy the code from AuthPass.'
           windows:
             works: 'partly'
-            short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            short: 'Browser extension'
+            detail: 'The extension can fill a single code field or a row of digit boxes. If it doesn’t recognize the fields, copy the code from AuthPass.'
           linux:
             works: 'partly'
-            short: 'Chrome, some pages'
-            detail: 'In Chrome with the AuthPass extension, on pages with one field for the whole code, which the page has to mark as a code field. Everywhere else, copy the code. You need the same as for filling logins in Chrome.'
+            short: 'Browser extension'
+            detail: 'The extension can fill a single code field or a row of digit boxes. If it doesn’t recognize the fields, copy the code from AuthPass.'
           web:
             works: 'no'
             short: 'Copy with a click'
@@ -234,13 +234,13 @@ groups:
             short: 'macOS 15, Touch ID'
             detail: 'macOS 15 or later and a Mac with Touch ID.'
           windows:
-            works: 'no'
-            short: 'Needs Chrome extension 0.8.0'
-            detail: 'Creating a passkey requires the upcoming extension 0.8.0 and the Windows 11 setup for filling logins.'
+            works: 'yes'
+            short: 'Windows 11'
+            detail: 'Use the Store app on supported Windows 11 PCs, or pair Chrome extension 0.8.0 or later with the standalone installer.'
           linux:
-            works: 'no'
-            short: 'Needs Chrome extension 0.8.0'
-            detail: 'Creating a passkey requires the upcoming extension 0.8.0 and the Linux setup for filling logins.'
+            works: 'partly'
+            short: 'Chrome extension 0.8.0+'
+            detail: 'To create a passkey, pair Chrome with AuthPass 2.0.0 on a supported Linux desktop.'
             limitation:
               explanation: 'In Firefox, AuthPass can’t reliably check whether the website allows this page to create a passkey.'
               issue:
@@ -283,9 +283,29 @@ groups:
             detail: 'Create the login in the web app, which generates the password. Then copy it.'
       - id: save-login
         name: 'Save a login you just typed, or a changed password'
-        all:
-          works: 'no'
-          detail: 'Not yet, on any device. Add or change it in AuthPass.'
+        cells:
+          android:
+            works: 'partly'
+            short: 'Supported forms'
+            detail: 'AuthPass 2.0.0 can offer to save a login on Android 12 or later.'
+          iphone:
+            works: 'no'
+            detail: 'Add or change the login in AuthPass.'
+          mac:
+            works: 'partly'
+            short: 'Browser extension 0.9.0+'
+            detail: 'Use the Mac beta. Click the extension before submitting the form and review the change in AuthPass.'
+          windows:
+            works: 'partly'
+            short: 'Browser extension 0.9.0+'
+            detail: 'Use the standalone installer. Click the extension before submitting the form and review the change in AuthPass.'
+          linux:
+            works: 'partly'
+            short: 'Browser extension 0.9.0+'
+            detail: 'With a compatible desktop build, click the extension before submitting the form and review the change in AuthPass.'
+          web:
+            works: 'no'
+            detail: 'Add or change the login in AuthPass.'
   - id: opening
     name: 'Opening your vault'
     rows:

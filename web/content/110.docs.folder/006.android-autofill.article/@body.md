@@ -64,8 +64,8 @@ the website, tap **Cancel**.
 
 {{render content=node.embed.figures.confirm /}}
 
-AuthPass fills usernames and passwords. It doesn’t fill one-time codes (TOTP), and it
-doesn’t save new passwords you type into a form.
+AuthPass fills usernames and passwords. On Android 12 or later, AuthPass 2.0.0
+can also offer to save a new login. To enter a one-time code (TOTP), copy it from AuthPass.
 
 ## See matching logins right away
 

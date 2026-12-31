@@ -1,8 +1,8 @@
-AuthPass 2.0.0 is in beta. [Check what your store offers](/download/#all-downloads) or [join the test](/docs/beta-testing/). Different devices can be on different versions.
+AuthPass 2.0.0 is rolling out. [Check what your store offers](/download/#all-downloads) or [join the beta](/docs/beta-testing/) to try updates early.
 
 ## Before you upgrade
 
-1. Save a separate copy of your database and any key file. Make sure you know the master password before you try the beta.
+1. Save a separate copy of your database and any key file. Make sure you know the master password before upgrading.
 2. AuthPass now calls a database a **vault**. Choose **Open an existing vault** to use your KeePass file. You don’t have to export or convert it.
 3. If you use Google Drive, you may need to choose the vault again. Sign in to the same Google account and select the existing file. AuthPass now asks for access to the files you choose.
 
@@ -22,6 +22,6 @@ If you’re coming from another password manager, [import a CSV file](/docs/impo
 
 * [Android](/docs/android-autofill/) can offer to save a new login. [Passkeys on Android](/docs/passkeys/) need Android 14 or later.
 * [iPhone and iPad](/docs/iphone-autofill/) can use passkeys with AuthPass 2.0.0 on iOS or iPadOS 17 or later. [Mac setup](/docs/mac-autofill/) needs Touch ID.
-* [Chrome on Windows](/docs/chrome-extension-windows/) and [Linux](/docs/install/linux-installation/#fill-logins-in-chrome) can fill logins. [Chrome passkeys](/docs/passkeys-desktop/) need extension 0.8.0, which is still pending.
+* [Chrome on Windows](/docs/chrome-extension-windows/) and [Linux](/docs/install/linux-installation/#fill-logins-in-chrome) can fill logins. [Chrome passkeys](/docs/passkeys-desktop/) need extension 0.8.0 or later.
 
 [Compare features on your devices](/features/) or [read the release history](/docs/release-history/).

@@ -2,8 +2,8 @@ With a passkey, you sign in without a password. When a website asks for one, Aut
 
 <!--more-->
 
-!!! note "Coming to Chrome on Windows and Linux"
-    These steps need AuthPass 2.0.0 and extension 0.8.0 or later. The [current store release](/download/#dl-chrome) can fill passwords. Wait for 0.8.0 before trying passkeys.
+!!! note "Choose the right Windows download"
+    For the Chrome extension, use the [standalone installer](/download/#dl-windows). Microsoft Store build 3173 provides passkeys through Windows 11 itself and can’t pair with the extension.
 
 {{render content=node.embed.figures.hero /}}
 

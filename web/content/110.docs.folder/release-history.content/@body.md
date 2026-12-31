@@ -1,4 +1,4 @@
-These dates cover published releases. Availability varies by platform. [Check your store](/download/#all-downloads) or [see what changes in the 2.0.0 beta](/docs/whats-new-2/).
+These dates cover published releases. Availability varies by platform. [Check your store](/download/#all-downloads) or [see what’s new in 2.0.0](/docs/whats-new-2/).
 
 Read about [safer saves in 1.9.13](/articles/release-1-9-13) or learn how to [import Google Authenticator codes](/articles/google-authenticator).
 

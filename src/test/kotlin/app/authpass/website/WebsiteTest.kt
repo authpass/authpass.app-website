@@ -170,8 +170,16 @@ class WebsiteTest {
         val page = Jsoup.parse(localFile("/download/"), "UTF-8")
         assertTrue(page.select(".ver b").isNotEmpty())
         val installer = page.select("a[href$=.exe]").single().parent()!!
-        assertTrue(installer.text().contains("beta", ignoreCase = true))
+        val store = page.select("#dl-windows a[href*=9P5N6ZNPSFBN]").single().parent()!!
+        assertTrue(store.text().contains("signed", ignoreCase = true))
+        assertFalse(store.text().contains("unsigned", ignoreCase = true))
+        assertTrue(store.select(".ver span").text().startsWith("Build "))
+        assertTrue(installer.select(".ver span").text().startsWith("Build "))
         assertTrue(installer.text().contains("unsigned", ignoreCase = true))
+        assertTrue(page.select("#dl-chrome a[href*=chromewebstore.google.com]").isNotEmpty())
+        assertTrue(page.select("#dl-firefox a[href='/docs/firefox-autofill/']").isNotEmpty())
+        assertFalse(page.text().contains("upcoming extension"))
+        assertFalse(page.text().contains("2.0.0 is in beta"))
         assertTrue(page.select("#dl-linux a[href*=releases/tag/]").isNotEmpty())
         assertFalse(page.text().contains("Run anyway"))
         for (version in page.select(".ver b, .ver span").eachText()) assertTrue(version.isNotBlank())

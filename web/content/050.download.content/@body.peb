@@ -3,7 +3,7 @@
   <div class="wrap">
     <div class="lead" id="plan">
       <h1>Get AuthPass</h1>
-      <p>Choose your devices for setup instructions or <a href="#all-downloads">see all downloads</a>. <a href="/docs/whats-new-2/">2.0.0 is in beta</a>.</p>
+      <p>Choose your devices for setup instructions or <a href="#all-downloads">see all downloads</a>. <a href="/docs/whats-new-2/">What’s new in 2.0.0</a></p>
     </div>
     <div class="ask">
       <fieldset>
@@ -43,27 +43,27 @@
           <div class="dev mine d-android">
             <h4>Android</h4>
             <a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a>
-            <p class="small">Android 7 or later. <a href="#dl-android">F-Droid</a> has it too, without Google Drive, Dropbox and OneDrive.</p>
+            <p class="small">Android 7 or later. Google Play is rolling out {{ releases.play.version }} gradually. You may still see 1.10.0. <a href="#dl-android">Compare Android versions</a>.</p>
           </div>
           <div class="dev mine d-iphone">
             <h4>iPhone and iPad</h4>
             <a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a>
-            <p class="small">iOS 15 or later. Autofill needs iOS 17.</p>
+            <p class="small">iOS 15 or later. AutoFill needs iOS 17. To get {{ releases.ios.version }} before your automatic update, tap <b>Update</b> in the App Store.</p>
           </div>
           <div class="dev mine d-mac">
             <h4>Mac</h4>
             <a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a>
-            <p class="small">macOS 13 or later, Apple silicon and Intel. There is also <a href="#dl-mac">a ZIP on GitHub</a>.</p>
+            <p class="small">macOS 13 or later, Apple silicon or Intel. The Mac App Store offers {{ releases.macStore.version }} while Apple reviews 2.0.0. <a href="#dl-mac">Compare Mac downloads</a>.</p>
           </div>
           <div class="dev mine d-windows">
             <h4>Windows</h4>
             <a class="btn" href="https://www.microsoft.com/store/apps/9P5N6ZNPSFBN">Microsoft Store</a>
-            <p class="small">Windows 10 or later. The signed Store app updates automatically. Chrome filling requires the <a href="#dl-windows">unsigned beta installer</a>.</p>
+            <p class="small">Windows 10 or later. The signed Store app updates automatically. For browser extensions on Windows 11, <a href="#dl-windows">compare the Store app and installer</a>.</p>
           </div>
           <div class="dev mine d-linux">
             <h4>Linux</h4>
             <a class="btn" href="#dl-linux">Choose a Linux package</a>
-            <p class="small">Use the GitHub release for a stable build. The apt repository can install the 2.0.0 beta.</p>
+            <p class="small">Choose GitHub for the stable release or the apt repository for the {{ releases.apt.version }} with browser support.</p>
           </div>
           <div class="dev mine d-web">
             <h4>Web app</h4>
@@ -108,18 +108,18 @@
             <a class="go" href="/docs/iphone-autofill/">Fill logins on iPhone and iPad</a>
           </div>
           <div class="dev mine d-mac">
-            <h4>Mac <span class="since">from AuthPass 1.10.0</span></h4>
-            <p>On earlier versions, copy your login. AutoFill needs Touch ID and macOS 14 or later.</p>
+            <h4>Mac</h4>
+            <p>Copy your login in the current Mac release. With AuthPass 2.0.0, you can use AutoFill on macOS 14 or later with Touch ID.</p>
             <a class="go" href="/docs/mac-autofill/">Fill logins on a Mac</a>
           </div>
           <div class="dev mine d-windows">
-            <h4>Windows <span class="since">from 1.10.0</span></h4>
-            <p>With the Store app, copy your login. With the installer, add the extension and choose <b>Settings → AutoFill → Pair Chrome</b>. This needs Windows 11 and Windows Hello.</p>
+            <h4>Windows</h4>
+            <p>With the current Store app, copy your login. With the installer on Windows 11, set up Windows Hello and <a href="#dl-chrome">add the extension</a>. In <b>Settings → AutoFill</b>, choose Chrome, Edge or Brave and click <b>Pair browser</b>.</p>
             <a class="go" href="/docs/chrome-extension-windows/">Fill logins in Chrome on Windows</a>
           </div>
           <div class="dev mine d-linux">
             <h4>Linux <span class="since">from 2.0.0</span></h4>
-            <p>Add the Chrome extension, then choose <b>Settings → AutoFill → Pair Chrome</b>. It doesn’t work with the versions from Flathub or the Snap Store. Without it, search with <kbd>Ctrl F</kbd>, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code (TOTP) with <kbd>Ctrl T</kbd>.</p>
+            <p>With AuthPass 2.0.0, <a href="#dl-chrome">add the extension</a>, then choose your browser in <b>Settings → AutoFill</b> and click <b>Pair browser</b>. On older versions, copy the username with <kbd>Ctrl B</kbd>, the password with <kbd>Ctrl C</kbd> and the one-time code with <kbd>Ctrl T</kbd>.</p>
             <a class="go" href="/docs/install/linux-installation/#fill-logins-in-chrome">Fill logins in Chrome on Linux</a>
           </div>
           <div class="dev mine d-web">
@@ -140,13 +140,13 @@
     </div>
     <div class="lead all-dl" id="all-downloads">
       <h2>All downloads</h2>
-      <p>The versions differ, and a few are far behind. Checked on {{ checked }}.</p>
+      <p>Each store releases updates on its own schedule. Versions checked on {{ checked }}.</p>
     </div>
     <div class="duo">
       <nav class="side" aria-label="Platforms">
         <p class="hd">Platforms</p>
         <ul>
-          <li><a href="#dl-android">Android</a></li><li><a href="#dl-iphone">iPhone and iPad</a></li><li><a href="#dl-mac">Mac</a></li><li><a href="#dl-windows">Windows</a></li><li><a href="#dl-linux">Linux</a></li><li><a href="#dl-web">Web</a></li><li><a href="#dl-chrome">Chrome extension</a></li>
+          <li><a href="#dl-android">Android</a></li><li><a href="#dl-iphone">iPhone and iPad</a></li><li><a href="#dl-mac">Mac</a></li><li><a href="#dl-windows">Windows</a></li><li><a href="#dl-linux">Linux</a></li><li><a href="#dl-web">Web</a></li><li><a href="#dl-chrome">Browser extensions</a></li>
         </ul>
       </nav>
       <div>
@@ -154,7 +154,7 @@
           <h2>Android <span class="mine d-android">your device</span></h2>
           <p>Android 7 or later. Autofill from Android 8, at the login field from Android 12, passkeys from Android 14.</p>
           <ul class="src">
-            <li><div><h3>Google Play</h3><p>The best choice for most people. Updates come first here.</p></div><div class="ver"><b>{{ releases.play.version }}</b><span>{{ releases.play.note }}</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a></li>
+            <li><div><h3>Google Play</h3><p>If you still see 1.10.0, keep it installed. Google Play will offer the update when it reaches your device.</p></div><div class="ver"><b>{{ releases.play.version }}</b><span>{{ releases.play.note }}</span></div><a class="btn" href="https://play.google.com/store/apps/details?id=design.codeux.authpass">Google Play</a></li>
             <li><div><h3>F-Droid</h3><p>Without Google Drive, Dropbox and OneDrive, and without usage statistics. AuthPass Cloud and WebDAV work.</p></div><div class="ver old"><b>{{ releases.fdroid.version }}</b><span>{{ releases.fdroid.note }}</span></div><a class="btn line" href="https://f-droid.org/packages/design.codeux.authpass.fdroid/">F-Droid</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/android-autofill/">Next: fill logins on Android</a><a class="go" href="/docs/passkeys/">Use passkeys</a></div>
@@ -163,26 +163,26 @@
           <h2>iPhone and iPad <span class="mine d-iphone">your device</span></h2>
           <p>iOS 15 or later. AutoFill needs iOS 17. Passkeys also need AuthPass 2.0.0.</p>
           <ul class="src">
-            <li><div><h3>App Store</h3><p>One app for iPhone and iPad. Fills passwords in Safari and in apps.</p></div><div class="ver"><b>{{ releases.ios.version }}</b><span>{{ releases.ios.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a></li>
+            <li><div><h3>App Store</h3><p>Get the latest version now from the App Store or wait for the automatic update.</p></div><div class="ver"><b>{{ releases.ios.version }}</b><span>{{ releases.ios.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1479297675">App Store</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/iphone-autofill/">Set up iPhone or iPad AutoFill</a></div>
         </section>
         <section class="plat" id="dl-mac">
           <h2>Mac <span class="mine d-mac">your device</span></h2>
-          <p>macOS 13 or later, Apple silicon and Intel. Autofill and passkeys need macOS 14 and Touch ID.</p>
+          <p>macOS 13 or later, Apple silicon or Intel. Neither public download includes AutoFill yet. To try it on macOS 14 or later with Touch ID, <a href="/docs/help-us-beta-testing/">join the Mac beta</a>.</p>
           <ul class="src">
-            <li><div><h3>Mac App Store</h3><p>Updates automatically. AutoFill needs AuthPass 1.10.0 or later.</p></div><div class="ver"><b>{{ releases.macStore.version }}</b><span>{{ releases.macStore.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a></li>
+            <li><div><h3>Mac App Store</h3><p>Get updates automatically when Apple releases a new version.</p></div><div class="ver"><b>{{ releases.macStore.version }}</b><span>{{ releases.macStore.note }}</span></div><a class="btn" href="https://apps.apple.com/app/authpass-password-manager/id1478552452?mt=12">Mac App Store</a></li>
             <li><div><h3>ZIP from GitHub</h3><p>You update it yourself.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn line" href="https://github.com/authpass/authpass/releases/tag/v{{ releases.github.version }}">GitHub release</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/mac-autofill/">Check Mac AutoFill requirements</a></div>
         </section>
         <section class="plat" id="dl-windows">
           <h2>Windows <span class="mine d-windows">your device</span></h2>
-          <p>Windows 10 or later, 64-bit. Filling logins in Chrome needs Windows 11 and Windows Hello.</p>
+          <p>Windows 10 or later, 64-bit. Choose the Store for automatic updates and native passkeys on supported Windows 11 PCs. Choose the installer to fill logins in Chrome, Edge or Brave.</p>
           <ul class="src">
-            <li><div><h3>Microsoft Store</h3><p>Signed and updated by the store. Can’t connect to Chrome yet.</p></div><div class="ver"><b>{{ releases.windowsStore.version }}</b><span>{{ releases.windowsStore.note }}</span></div><a class="btn" href="https://www.microsoft.com/store/apps/9P5N6ZNPSFBN">Microsoft Store</a></li>
-            <li><div><h3>Unsigned beta installer</h3><p>For testing Chrome on Windows 11. Back up your vault first. For a signed copy, use the Microsoft Store.</p></div><div class="ver old"><b>{{ releases.windows.version }}</b><span>{{ releases.windows.note }}</span></div><a class="btn line" href="https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe">Download beta</a></li>
-            <li><div><h3>Chocolatey</h3><p><code>choco install authpass</code></p></div><div class="ver"><b>{{ releases.chocolatey.version }}</b><span>{{ releases.chocolatey.note }}</span></div><a class="btn line" href="https://community.chocolatey.org/packages/authpass">Chocolatey</a></li>
+            <li><div><h3>Microsoft Store</h3><p>Recommended for most people. The app is signed by Microsoft. The public build doesn’t pair with browser extensions yet.</p></div><div class="ver"><b>{{ releases.windowsStore.version }}</b><span>{{ releases.windowsStore.note }}</span></div><a class="btn" href="https://www.microsoft.com/store/apps/9P5N6ZNPSFBN">Microsoft Store</a></li>
+            <li><div><h3>Standalone installer</h3><p>Browser filling requires Windows 11 and Windows Hello. The installer is unsigned, so Windows may warn you. Back up your vault and key file before switching. AuthPass checks for updates and verifies their signatures.</p></div><div class="ver"><b>{{ releases.windows.version }}</b><span>{{ releases.windows.note }}</span></div><a class="btn line" href="https://data.authpass.app/data/artifacts/AuthPass-setup-latest.exe">Download .exe</a></li>
+            <li><div><h3>Chocolatey</h3><p><code>choco install authpass</code></p></div><div class="ver old"><b>{{ releases.chocolatey.version }}</b><span>{{ releases.chocolatey.note }}</span></div><a class="btn line" href="https://community.chocolatey.org/packages/authpass">Chocolatey</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/chrome-extension-windows/">Next: fill logins in Chrome on Windows</a></div>
         </section>
@@ -192,8 +192,8 @@
           <ul class="src">
             <li><div><h3>Stable .deb and .tar.gz</h3><p>For 64-bit PCs. You install updates yourself.</p></div><div class="ver"><b>{{ releases.github.version }}</b><span>{{ releases.github.note }}</span></div><a class="btn" href="https://github.com/authpass/authpass/releases/tag/v{{ releases.github.version }}">GitHub release</a></li>
             <li><div><h3>apt repository</h3><p>Installs and updates can select a beta. Back up your vault and <a href="/docs/install/linux-installation/">check the candidate version</a> first.</p></div><div class="ver old"><b>{{ releases.apt.version }}</b><span>{{ releases.apt.note }}</span></div><a class="btn line" href="https://packagecloud.io/authpass/authpass">See repository</a></li>
-            <li><div><h3>Flathub</h3><p>Run <code>flatpak info app.authpass.AuthPass</code> to check your copy. Chrome integration requires a different package.</p></div><div class="ver"><b>{{ releases.flathub.version }}</b><span>{{ releases.flathub.note }}</span></div><a class="btn line" href="https://flathub.org/apps/app.authpass.AuthPass">Flathub</a></li>
-            <li><div><h3>Snap Store</h3><p>The stable channel has not been updated for four years.</p></div><div class="ver old"><b>{{ releases.snap.version }}</b><span>{{ releases.snap.note }}</span></div><a class="btn line" href="https://snapcraft.io/authpass">Snap Store</a></li>
+            <li><div><h3>Flathub</h3><p>Check your version with <code>flatpak info app.authpass.AuthPass</code>. Browser pairing requires a different package.</p></div><div class="ver old"><b>{{ releases.flathub.version }}</b><span>{{ releases.flathub.note }}</span></div><a class="btn line" href="https://flathub.org/apps/app.authpass.AuthPass">Flathub</a></li>
+            <li><div><h3>Snap Store</h3><p>The stable Snap predates browser pairing.</p></div><div class="ver old"><b>{{ releases.snap.version }}</b><span>{{ releases.snap.note }}</span></div><a class="btn line" href="https://snapcraft.io/authpass">Snap Store</a></li>
           </ul>
           <div class="next"><a class="go" href="/docs/install/linux-installation/">Full Linux guide</a></div>
         </section>
@@ -205,10 +205,11 @@
           </ul>
         </section>
         <section class="plat" id="dl-chrome">
-          <h2>Chrome extension</h2>
-          <p>Login filling needs AuthPass 1.10.0 or later on Windows 11 (installer) or a Mac with Apple silicon and macOS 15. Linux needs AuthPass 2.0.0. <a href="/docs/passkeys-desktop/">Chrome passkeys</a> on Windows and Linux need the upcoming extension 0.8.0.</p>
+          <h2>Browser extensions</h2>
+          <p>Install AuthPass on the same computer first. Use the <a href="#dl-windows">Windows installer</a>, a <a href="#dl-linux">supported Linux package</a> or the <a href="/docs/help-us-beta-testing/">Mac beta</a> on Apple silicon with macOS 15 or later.</p>
           <ul class="src">
-            <li><div><h3>Chrome Web Store</h3><p>Fills the login you choose in the app. Your logins stay in AuthPass until then.</p></div><div class="ver"><b>{{ releases.chrome.version }}</b><span>{{ releases.chrome.note }}</span></div><a class="btn line" href="https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli">Chrome Web Store</a></li>
+            <li><div><h3>Chrome, Edge and Brave</h3><p>All three use the same extension. Fill passwords and one-time codes, save new logins and update passwords with a compatible desktop app. <a href="/docs/passkeys-desktop/">Use passkeys in Chrome</a> on Windows or Linux.</p></div><div class="ver"><b>{{ releases.chrome.version }}</b><span>{{ releases.chrome.note }}</span></div><a class="btn line" href="https://chromewebstore.google.com/detail/authpass-password-manager/ihihmaghjcnhlgihikkiopeikigoicli">Chrome Web Store</a></li>
+            <li id="dl-firefox"><div><h3>Firefox</h3><p>Mozilla is reviewing the desktop add-on. The setup guide will link to the download once it’s available.</p></div><div class="ver"><b>{{ releases.firefox.version }}</b><span>{{ releases.firefox.note }}</span></div><a class="btn line" href="/docs/firefox-autofill/">Firefox setup</a></li>
           </ul>
         </section>
       </div>
