@@ -124,6 +124,8 @@ helpTopics:
     children:
       - name: 'AuthPass Cloud'
         ref: '/docs/authpass-cloud'
+      - name: 'Sign up or sign in'
+        ref: '/docs/authpass-cloud-sign-in'
       - name: 'Sync with AuthPass Cloud'
         ref: '/articles/sync-passwords-across-devices'
       - name: 'Nextcloud and WebDAV'

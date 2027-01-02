@@ -17,13 +17,13 @@ Mail that arrives there isn’t encrypted like your vault. Our server receives i
 
 ## Sign in
 
-1. Open your vault, then **Settings → Vaults**. Choose **Authenticate with AuthPass Cloud**.
+1. Open **Settings → AuthPass Cloud**. If you don’t have a vault open, choose **Open an existing vault** on the first screen, then **AuthPass Cloud**.
 2. Enter your email address. We use it to sign you in and to prevent abuse.
-3. Open the link in the email you get and confirm that you’re a person. Keep AuthPass open meanwhile.
+3. Open the link in the email you get, or type the code from there into AuthPass.
+
+The first time, this creates your account. [All steps with pictures, and what to do if no email arrives](/docs/authpass-cloud-sign-in/).
 
 Before AuthPass 2.0.0, you find this and your mailboxes in the **⋮** menu.
-
-{{render content=node.embed.figures.authenticate/}}
 
 ## Create an address
 
@@ -45,6 +45,8 @@ An open email shows which address it was sent to and which entry the address bel
 
 ## Sign out
 
-Choose **Mail**, then **Sign out** in the menu at the top right. This only affects the device you’re using. Your mail and vaults stay in AuthPass Cloud. To read your mail, or to open and save those vaults on this device, sign in again with a new link.
+Choose **Settings → AuthPass Cloud**, then **Sign out**. This only affects the device you’re using. Your mail and vaults stay in AuthPass Cloud. To read your mail, or to save changes to those vaults on this device, sign in again.
+
+On the same page you can [see your other devices, change your address or delete the account](/docs/authpass-cloud-sign-in/#your-account).
 
 Do you have a question? [Ask in the forum](https://forum.authpass.app/) or [write to us](/docs/contact/).

@@ -10,12 +10,6 @@ slug: authpass-cloud
 subTitle: 'Sync your vault and use a separate email address for each website'
 embed:
   figures:
-    authenticate:
-      title: 'Sign in with your email address'
-      image: ./authenticate-authpass.png
-      resize:
-        fillType: Fit
-        width: 500
     generate:
       title: 'Create an email address for an entry'
       image: ./generate-email-address.gif

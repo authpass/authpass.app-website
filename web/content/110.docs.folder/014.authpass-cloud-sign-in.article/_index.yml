@@ -1,0 +1,28 @@
+seo:
+  title: 'Sign up or sign in to AuthPass Cloud'
+  description: 'How to create an AuthPass Cloud account or sign in with a link or code by email, what to do if no email arrives, and how to manage your devices.'
+date: 2027-01-02
+slug: authpass-cloud-sign-in
+categories: ['Guide']
+author: 'AuthPass Team'
+teaser: /docs/default-docs-teaser.png
+title: 'Sign up or sign in to AuthPass Cloud'
+subTitle: 'With your email address, and no extra password'
+embed:
+  figures:
+    address:
+      title: 'Your email address is enough'
+      image: ./address.png
+      resize: { width: 300, fillType: Fit }
+    email:
+      title: 'The email has a button and a code'
+      image: ./email.png
+      resize: { width: 300, fillType: Fit }
+    code:
+      title: 'AuthPass waits for the link or the code'
+      image: ./code.png
+      resize: { width: 300, fillType: Fit }
+    account:
+      title: 'Your account in the settings'
+      image: ./account.png
+      resize: { width: 300, fillType: Fit }
