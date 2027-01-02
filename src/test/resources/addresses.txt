@@ -30,6 +30,7 @@
 /docs/chrome-autofill/
 /docs/firefox-autofill/
 /docs/cloud-attachments/
+/docs/authpass-cloud-sign-in/
 /filecloud/
 /docs/contact/
 /docs/newsletter/

@@ -14,16 +14,14 @@ Your vault is encrypted on your device before it’s uploaded. The server stores
 
 {{render content=node.embed.figures.where /}}
 
-3. Tap **Login to AuthPass Cloud** and enter your email address.
-4. Open the link in the email you get and confirm that you’re a person. You can do that on another device. Keep AuthPass open meanwhile.
+3. Enter your email address and choose **Send the email**.
+4. Open the link in the email you get, or type the code from there into AuthPass.
 
-{{render content=node.embed.figures.email /}}
-
-AuthPass then shows your vaults in AuthPass Cloud. The list is empty at first.
+You don’t need a separate account or password for that. [All steps with pictures, and what to do if no email arrives](/docs/authpass-cloud-sign-in/).
 
 ## 2. Create a vault there
 
-1. Tap **+** below the list.
+1. AuthPass says that there is no vault yet. Choose **Create a vault here**.
 2. Write down the five words AuthPass suggests as your master password, and type them once. Or tap **I’d rather use my own** and enter a password of your own twice.
 3. Create the vault.
 
@@ -34,11 +32,11 @@ AuthPass then shows your vaults in AuthPass Cloud. The list is empty at first.
 
 From now on, AuthPass uploads the vault every time you save.
 
-**Do you have a vault on your device already?** Open it, then choose **Settings → Vaults**. Tap **Details of** followed by its name. In the row **Path**, open the menu and choose **AuthPass Cloud**.
+**Do you have a vault on your device already?** Open it, then choose **Settings → Vaults**. Tap **Details of** followed by its name. In the row **Where it is**, open the menu and choose **AuthPass Cloud**.
 
 ## 3. Open it on your other devices
 
-Install [AuthPass](/download/) there and sign in the same way with the same email address. Then choose your vault from the list and enter its master password.
+Install [AuthPass](/download/) there and sign in the same way with the same email address. AuthPass opens your vault, or lets you choose if you have several. Enter its master password.
 
 If two devices change the vault, AuthPass merges the changes when it saves.
 

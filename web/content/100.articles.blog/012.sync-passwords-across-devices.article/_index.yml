@@ -14,10 +14,6 @@ embed:
       title: 'AuthPass asks where your vault is'
       image: ./where.png
       resize: { width: 720, fillType: Fit }
-    email:
-      title: 'Enter your email address to sign up or sign in'
-      image: ./email.png
-      resize: { width: 720, fillType: Fit }
     create:
       title: 'With a master password of your own'
       image: ./create.png
