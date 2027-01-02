@@ -6,7 +6,7 @@ Signing up and signing in are the same steps. You enter your email address, and 
 
 ## Sign up or sign in
 
-1. On the first screen of AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. Then choose **AuthPass Cloud**. If you already use AuthPass, choose **Settings → AuthPass Cloud** instead, then **Sign in**.
+1. On the first screen of AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. Then choose **AuthPass Cloud**. If you already use AuthPass, choose **Settings → AuthPass Cloud** instead.
 2. Enter your email address and choose **Send the email**.
 
 {{render content=node.embed.figures.address /}}
@@ -15,7 +15,7 @@ Signing up and signing in are the same steps. You enter your email address, and 
 
 {{render content=node.embed.figures.email /}}
 
-4. If you read it on another device, or if you use Windows, Linux or the web app, type the code from the email into AuthPass instead.
+4. If you read it on another device, or if you use Windows or Linux, type the code from the email into AuthPass instead.
 
 {{render content=node.embed.figures.code /}}
 
@@ -76,8 +76,8 @@ If you can’t open the old mailbox, choose **I can’t open the old one**. Then
 
 If you can’t open your email, the account closes after 3 days, and you can’t take it back without that email.
 
-## Before AuthPass 2.0.0
+## Web app and versions before 2.0.0
 
-Older versions look different and only use the link. Choose **Login to AuthPass Cloud** and enter your email address. Open the link in the email and confirm on the page that you want to sign in. Keep AuthPass open meanwhile. [Get the current version](/download/) to use the code and to see your devices.
+The web app and older versions look different and only use the link. Choose **Login to AuthPass Cloud** and enter your email address. Open the link in the email and confirm on the page that you want to sign in. Keep AuthPass open meanwhile. To use the code and to see your devices, [get the current version](/download/).
 
 Do you need help? [Ask in the forum](https://forum.authpass.app/) or [write to us](/docs/contact/). Don’t post your code or the link.
