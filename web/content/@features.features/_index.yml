@@ -453,14 +453,19 @@ groups:
         cells:
           android:
             works: 'yes'
+            detail: 'You can use several servers at once, from AuthPass 2.0.1.'
           iphone:
             works: 'yes'
+            detail: 'You can use several servers at once, from AuthPass 2.0.1.'
           mac:
             works: 'yes'
+            detail: 'You can use several servers at once, from AuthPass 2.0.1.'
           windows:
             works: 'yes'
+            detail: 'You can use several servers at once, from AuthPass 2.0.1.'
           linux:
             works: 'yes'
+            detail: 'You can use several servers at once, from AuthPass 2.0.1.'
           web:
             works: 'no'
             short: 'Use AuthPass Cloud'

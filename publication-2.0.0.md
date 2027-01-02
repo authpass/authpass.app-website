@@ -24,6 +24,14 @@ only once the phone scenes are complete and reviewed. Keep the import
 video with post 02. Use synthetic accounts and check all media for
 notifications, secrets and personal details.
 
+## After the five posts
+
+These wait behind the posts above. Keep the four days between posts here, too.
+
+| Target | Post and purpose | Check before publishing |
+| --- | --- | --- |
+| Day 20 | [Two servers, one AuthPass](https://authpass-new.codeux.design/articles/several-servers/) shows how to add a second WebDAV or Nextcloud server and what to do if one moves. | Wait until the version with **Settings → Storage accounts** is in all stores, and compare its number with the post and the help pages. If Google Drive, OneDrive or Dropbox take several accounts by then, say so. |
+
 ## Publish one article
 
 1. Review the [blog index](https://authpass-new.codeux.design/articles/)

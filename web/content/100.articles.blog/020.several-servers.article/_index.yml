@@ -1,0 +1,20 @@
+draft: true
+seo:
+  title: 'Use several Nextcloud or WebDAV servers with AuthPass'
+  description: 'Keep a private vault on your own server and a shared one at work. Add a second WebDAV or Nextcloud server to AuthPass, or change the address of one that moved.'
+date: 2027-01-21
+slug: several-servers
+categories: ['Product']
+author: 'AuthPass Team'
+teaser: series.png
+title: 'Two servers, one AuthPass'
+embed:
+  figures:
+    accounts:
+      title: 'All your accounts in one place. The one that needs you comes first.'
+      image: ./accounts.png
+      resize: { width: 300, fillType: Fit }
+    signout:
+      title: 'Signing out asks what should happen to your vaults.'
+      image: ./sign-out.png
+      resize: { width: 300, fillType: Fit }
