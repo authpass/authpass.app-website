@@ -24,6 +24,18 @@ only once the phone scenes are complete and reviewed. Keep the import
 video with post 02. Use synthetic accounts and check all media for
 notifications, secrets and personal details.
 
+## After the five posts
+
+These wait behind the posts above. Keep the four days between posts here, too.
+
+The help and features pages already mention several servers and **Settings →
+Storage accounts** “from 2.0.1”, and they aren’t drafts. Don’t deploy the site
+before AuthPass 2.0.1 is in the stores.
+
+| Target | Post and purpose | Check before publishing |
+| --- | --- | --- |
+| Day 20 | [Two servers, one AuthPass](https://authpass-new.codeux.design/articles/several-servers/) shows how to add a second WebDAV or Nextcloud server and what to do if one moves. | Wait until the version with **Settings → Storage accounts** is in all stores, and compare its number with the post and the help pages. If Google Drive, OneDrive or Dropbox take several accounts by then, say so. |
+
 ## Publish one article
 
 1. Review the [blog index](https://authpass-new.codeux.design/articles/)
