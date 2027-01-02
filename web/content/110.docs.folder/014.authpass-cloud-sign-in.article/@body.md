@@ -6,12 +6,12 @@ Signing up and signing in are the same steps. You enter your email address, and 
 
 ## Sign up or sign in
 
-1. On the first screen of AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. Then choose **AuthPass Cloud**. If you already use AuthPass, choose **Settings → AuthPass Cloud** instead.
+1. On the first screen of AuthPass, choose **Open an existing vault**, even if you don’t have a vault yet. Then choose **AuthPass Cloud**. If you already use AuthPass, choose **Settings → AuthPass Cloud** instead, then **Sign in**.
 2. Enter your email address and choose **Send the email**.
 
 {{render content=node.embed.figures.address /}}
 
-3. Open the email. If you read it on the same phone or Mac, tap **Sign in here**. AuthPass opens, and you are signed in.
+3. Open the email. If you read it on the same phone, tap **Sign in here**. AuthPass opens, and you are signed in. On a Mac, the button opens a page in your browser first. Choose **Open AuthPass on this device** there.
 
 {{render content=node.embed.figures.email /}}
 
@@ -24,7 +24,7 @@ The link and the code work once, for 10 minutes.
 !!! warning "Keep the code to yourself"
     If you pass the code on, somebody else can use it to sign in to your account. Nobody from AuthPass will ask you for it. If you get an email you didn’t ask for, ignore it, and nobody gets in.
 
-If there is no vault in your account yet, AuthPass offers **Create a vault here**.
+If you came from the first screen and there is no vault in your account yet, AuthPass offers **Create a vault here**. Do you have a vault on your device already? [Move it to AuthPass Cloud](/articles/sync-passwords-across-devices/).
 
 ## On your second device
 

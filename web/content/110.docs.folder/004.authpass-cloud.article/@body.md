@@ -17,7 +17,7 @@ Mail that arrives there isn’t encrypted like your vault. Our server receives i
 
 ## Sign in
 
-1. Open **Settings → AuthPass Cloud**. If you don’t have a vault open, choose **Open an existing vault** on the first screen, then **AuthPass Cloud**.
+1. Open **Settings → AuthPass Cloud** and choose **Sign in**. If you don’t have a vault open, choose **Open an existing vault** on the first screen, then **AuthPass Cloud**.
 2. Enter your email address. We use it to sign you in and to prevent abuse.
 3. Open the link in the email you get, or type the code from there into AuthPass.
 
