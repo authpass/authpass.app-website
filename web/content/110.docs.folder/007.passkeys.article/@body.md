@@ -10,7 +10,7 @@ can’t use it.
 You need AuthPass 1.10.0 on **Android 14 or later**, and a screen lock on your
 phone. For other devices, see [iPhone and iPad](/docs/iphone-autofill/),
 [Mac](/docs/mac-autofill/) or [Chrome on Windows and Linux](/docs/passkeys-desktop/).
-Chrome passkeys need the upcoming extension 0.8.0.
+Chrome passkeys need AuthPass 2.0.0 and extension 0.8.0 or later.
 
 ## 1. Turn on passkeys
 

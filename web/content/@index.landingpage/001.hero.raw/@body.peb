@@ -7,7 +7,7 @@
         <a class="btn big get" href="/download/">Download AuthPass</a>
         <p class="h-small h-soft" id="get-note" data-android="{{ renderContext.rootNode.releases.play.version }}" data-iphone="{{ renderContext.rootNode.releases.ios.version }}" data-mac="{{ renderContext.rootNode.releases.macStore.version }}">For Android, iPhone, Mac, Windows and Linux. Free, no ads, no account needed.</p>
       </div>
-      <p class="h-plan-link"><a href="/download/#all-downloads">All downloads</a><a href="/download/#plan">Set up in three steps</a><a href="/docs/whats-new-2/">What’s new in 2.0.0 beta</a></p>
+      <p class="h-plan-link"><a href="/download/#all-downloads">All downloads</a><a href="/download/#plan">Set up in three steps</a><a href="/docs/whats-new-2/">What’s new in 2.0.0</a></p>
     </div>
   </div>
   <figure class="h-stage"><div class="wrap">

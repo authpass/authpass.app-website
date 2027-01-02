@@ -31,7 +31,7 @@ From version 2.0.0, AuthPass fills your logins in Google Chrome. You need:
 * Chrome from [google.com/chrome](https://www.google.com/chrome/), not a Snap or Flatpak
 * a desktop that tells AuthPass when the screen is locked, such as GNOME, KDE Plasma or Xfce. AuthPass doesn’t offer this on Sway or i3.
 
-In AuthPass, choose **Settings → AutoFill → Pair Chrome**. The steps are the same as in the [Windows guide](/docs/chrome-extension-windows/), but AuthPass asks for the password of your computer instead of Windows Hello.
+In AuthPass, choose **Settings → AutoFill**, select Chrome and click **Pair browser**. Follow the [Windows guide](/docs/chrome-extension-windows/) to compare the codes. On Linux, confirm with your computer password.
 
 Two things are different from Windows:
 

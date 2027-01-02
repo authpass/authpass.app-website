@@ -6,9 +6,9 @@ Click into a login field in Chrome, choose the login in AuthPass, and it fills t
 
 * Windows 11 (64-bit) with [Windows Hello](https://support.microsoft.com/windows/configure-windows-hello-dae28983-8242-bb2a-d3d1-87c9d265a5f0) set up, for example with a PIN
 * Google Chrome, installed for all users
-* AuthPass for Windows, version 1.10.0 or later from the [installer](/download/#dl-windows). The version from the Microsoft Store can’t connect to Chrome yet.
+* AuthPass for Windows from the [standalone installer](/download/#dl-windows). The public Microsoft Store build (3173) can’t pair with a browser extension.
 
-The current installer is an unsigned 2.0.0 beta. Back up your vault first. If you need a signed app, use the Microsoft Store and copy your logins instead.
+The installer is unsigned. Back up your vault and key file first. If you need a signed app, use the Microsoft Store and copy your logins instead.
 
 ## 1. Open the Chrome settings in AuthPass
 
@@ -20,7 +20,7 @@ If you don’t have the extension yet, [add it from the Chrome Web Store](https:
 
 ## 2. Pair Chrome
 
-Click **Pair Chrome** in AuthPass. Chrome opens the AuthPass page. Click **Compare codes** there within 90 seconds.
+Select Chrome and click **Pair browser** in AuthPass (**Pair Chrome** in older versions). In Chrome, click **Compare codes** within 90 seconds.
 
 {{render content=node.embed.figures.chromeCode/}}
 
@@ -83,7 +83,7 @@ Before you uninstall AuthPass or move the portable version, choose **Disconnect 
 ## If something doesn’t work
 
 **“Pairing took too long”**\
-Click **Pair Chrome** again, then **Compare codes** in Chrome within 90 seconds.
+Click **Pair browser** again, then **Compare codes** in Chrome within 90 seconds.
 
 **“This version of the AuthPass extension can’t pair with AuthPass any more”**\
 You probably installed the extension by hand. [Move to the Chrome Web Store version](../chrome-extension-manual#move-to-the-chrome-web-store-version), which Chrome keeps up to date.

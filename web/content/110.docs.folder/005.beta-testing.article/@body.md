@@ -11,9 +11,13 @@ With a test version you get new features early and help us find bugs before ever
 
 [Check beta enrollment on Google Play](https://play.google.com/apps/testing/design.codeux.authpass) for the regular app. This updates your existing installation. The [development app](https://play.google.com/apps/testing/design.codeux.authpass.dev) installs separately.
 
-## Mac, Windows and Linux
+## Mac
 
-Download the newest build from [data.authpass.app](https://data.authpass.app/data/artifacts/). These builds don’t update by themselves.
+[Join the Mac beta with TestFlight](https://testflight.apple.com/join/yy6jRh83). The public Mac downloads still have earlier versions.
+
+## Windows and Linux
+
+[Compare Windows and Linux downloads](/download/#dl-windows) or [browse desktop builds](https://data.authpass.app/data/artifacts/). On Linux, check the candidate version before installing from the apt repository.
 
 ## Tell us how it went
 

@@ -19,47 +19,50 @@ storeUrls:
   macos: 'https://apps.apple.com/app/authpass-password-manager/id1478552452?ls=1&mt=12&ct=website&at=11l8ru'
 
 # Shown on the download page. Compare them with the stores after each release.
-releasesChecked: '29 December 2026'
+releasesChecked: '31 December 2026'
 releases:
   play:
-    version: '1.10.0'
-    note: '25 December 2026'
+    version: '2.0.0'
+    note: 'Rolling out gradually'
   fdroid:
     version: '1.9.10'
-    note: 'behind Google Play'
+    note: 'Older release'
   ios:
-    version: '1.10.0'
-    note: '26 December 2026'
+    version: '2.0.0'
+    note: 'Phased updates'
   macStore:
     version: '1.9.13'
-    note: '22 December 2026'
+    note: '2.0.0 in review'
   github:
     version: '1.9.14'
     note: '21 December 2026'
   windowsStore:
-    version: 'Store'
-    note: 'Check the listing'
+    version: '2.0.0'
+    note: 'Build 3173'
   windows:
-    version: '2.0.0 beta'
-    note: 'Build 3111 when checked'
+    version: '2.0.0'
+    note: 'Build 3210'
   chocolatey:
     version: '1.9.14'
-    note: 'before 1.10.0'
+    note: 'Older release'
   apt:
     version: '2.0.0 beta'
-    note: 'Also lists 1.10.0'
+    note: 'Build 3210'
   flathub:
-    version: 'Flatpak'
-    note: 'Check the installed version'
+    version: '1.9.6'
+    note: 'Build 1904'
   snap:
     version: '1.9.7'
     note: 'June 2022'
   web:
     version: '1.10.0'
-    note: 'nothing to install'
+    note: 'Runs in your browser'
   chrome:
-    version: '0.7.0'
-    note: '28 December 2026'
+    version: '0.9.0'
+    note: '30 December 2026'
+  firefox:
+    version: '1.0.0'
+    note: 'Awaiting review'
 
 embed:
   references:

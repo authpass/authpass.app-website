@@ -21,7 +21,7 @@
       <div><dt>iPhone and iPad</dt><dd>In Safari and other apps, on iOS 17 or later. <a href="/docs/iphone-autofill/">Set it up</a></dd></div>
       <div><dt>Mac</dt><dd>With Touch ID, macOS 14 or later and AuthPass 1.10.0 or later. <a href="/docs/mac-autofill/">Check availability</a></dd></div>
       <div><dt>Chrome</dt><dd>With the AuthPass extension, on Windows 11, on Macs with Apple silicon and, from 2.0.0, on Linux. <a href="/docs/chrome-autofill/">Connect Chrome</a></dd></div>
-      <div><dt>Codes, passkeys</dt><dd>Keep one-time codes (TOTP) with each login. Passkeys work on Android 14 or later. On iPhone and iPad they need AuthPass 2.0.0. Chrome on Windows and Linux needs the upcoming extension 0.8.0. <a href="/features/">Check your devices</a></dd></div>
+      <div><dt>Codes, passkeys</dt><dd>Keep one-time codes with each login. Passkeys work on Android 14 or later. On iPhone and iPad they need AuthPass 2.0.0. Chrome on Windows and Linux needs AuthPass 2.0.0 and extension 0.8.0 or later. <a href="/features/">Check your devices</a></dd></div>
     </dl>
   </div>
 </div></section>
