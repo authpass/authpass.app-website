@@ -16,9 +16,9 @@ with two accounts on the same server.
 
 {{render content=node.embed.figures.accounts /}}
 
-The new page shows where you are signed in and which vaults are there. If a
-server no longer accepts your password, it moves to the top with a button to
-sign in again. Until you do, your vaults open with the copies on your device.
+The new page shows where you are signed in and which vaults are there. If one
+needs you to sign in again, it is at the top with a button for that. Until you
+do, your vaults open with the copies on your device.
 
 ## Your server has a new address?
 
@@ -32,12 +32,12 @@ same vault. If one is missing, you keep the copy on your device.
 When you sign out of a server, AuthPass asks what should happen to its
 vaults. Keep them in the list, or remove them from this device. Nothing is
 deleted on the server. If you have changes that aren’t saved yet, AuthPass
-saves them first.
+asks you to save them first.
 
 {{render content=node.embed.figures.signout /}}
 
-Google Drive, OneDrive and Dropbox are on the same page, with one account
-each.
+Your Google Drive, OneDrive or Dropbox account is on the same page. AuthPass
+still works with one account of each.
 
 [Connect your Nextcloud, step by step](/docs/store-passwords-nextcloud)
 

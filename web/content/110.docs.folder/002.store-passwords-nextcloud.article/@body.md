@@ -55,7 +55,7 @@ AuthPass copies the vault there and opens the copy. The old file stays on your d
 
 From AuthPass 2.0.1, you can stay signed in to several servers, for example your own and the one at work. Two accounts on the same server work, too.
 
-1. Open **Settings → Storage accounts** and choose **Add an account**, then **WebDAV or Nextcloud**.
+1. Open **Settings → Storage accounts** and choose **Add an account**, then **WebDAV or Nextcloud** if it asks.
 2. Enter the address, username and password as described above.
 3. Choose a vault from the list of files, or go back if you only wanted to add the server.
 
@@ -71,18 +71,20 @@ You don’t have to add your vaults again after your server moved to another dom
 
 AuthPass looks for each vault in the same folder at the new address. It only saves there after it found the same vault. Vaults you have open are checked right away, the others the next time you open them.
 
-**A vault isn’t there?** AuthPass keeps the copy on your device and tells you. Move the file to the same folder on the new server, then choose **Try again**.
+**A vault isn’t there?** AuthPass keeps the copy on your device and says so above your logins. Put the file into the same folder on the new server and choose **Try again** there. If it is in another folder, open it from the list of files on the new server.
+
+Until AuthPass has found the vault, don’t remove it from the list: the copy on your device may be the only current one.
 
 ## Sign in again or sign out
 
-If your server no longer accepts the password, for example because you removed the app password, AuthPass lists it first under **Settings → Storage accounts**. Choose **Sign in** and enter the new one. Until then, your vaults still open with the copies on your device.
+Once AuthPass notices that your server no longer accepts the password, for example because you removed the app password, it lists the server first under **Settings → Storage accounts**. Choose **Sign in** and enter the new one. Until then, your vaults still open with the copies on your device.
 
 To sign out, choose the server on the same page, then **Sign out**. AuthPass asks what should happen to your vaults:
 
 * **Keep them in the list:** they still open with the copies on this device. To save changes, sign in again.
 * **Remove them from the list:** AuthPass closes them and deletes the copies on this device. Nothing is deleted on your server.
 
-If a vault has changes that aren’t saved yet, AuthPass saves them first.
+If a vault has changes that aren’t saved yet, AuthPass asks you to save them first.
 
 ## If something goes wrong
 
